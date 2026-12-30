@@ -25,3 +25,7 @@ Beat: `set`, `cast`, `say`, `gap` (seconds of silence after speech), and optiona
 - Positions that work: bed `x 380, y -205, size .62` with sleep/situp; sit on bed `x 420, y -60`; car driver `do drive, x 620, y -95, size .62`; car back seat `do sit, x 385, y -95, size .66`; desk chair `do type, x 410`; far end of hall `x 540, y -300, size .3` (list far actors first); in mirror `x 760, y -300, size .5`; stairs, each step is 92 right and 82 up from x 340.
 
 See `stories/the-knock.json` for a full example.
+
+## Captions
+- YouTube description: teaser, then "Original fiction, made with AI narration.", then three hashtags.
+- TikTok caption: teaser, then "Original fiction.", then hashtags. Do not mention AI narration in the caption; TikTok's own AI-generated label is used for that and is switched on by the owner when posting.
