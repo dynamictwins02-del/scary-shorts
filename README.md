@@ -16,7 +16,7 @@ Add `--stills` to draw one picture per beat (`still0.png` ...) without rendering
 Beat: `set`, `cast`, `say`, `gap` (seconds of silence after speech), and optionally `msgs`, `pop`, `sfx`, `light`, `cam`, `blackout`, `still`.
 - **set**: dorm door hall woods car stairs street library bathroom desk black
 - **cast** item: `who` hero | friend | other | it (the black figure); `do` an action; `x` 0-1080; `to_x`; `y` offset from the floor (negative is up); `to_y`; `size` (0.8 normal); `to_size`; `face` 1 right, -1 left; `then` [[time, action], ...]; `from`/`until` movement times; `enter`/`exit` times
-- **actions**: stand walk creep run back(walk backwards) phone reach knock scared look(over shoulder) crouch sit drive type sleep situp bedphone(sitting up in bed texting) wave point talk loom crawl reachout fall
+- **actions**: stand walk creep run back(walk backwards) phone reach knock scared look(over shoulder) crouch sit drive type sleep situp hide(lying flat, eyes wide; under the bed: x 380, y 0, size .5) bedphone(sitting up in bed texting) wave point talk loom crawl reachout fall
 - **times** are seconds, or text such as "end+0.3", counted from the end of the speech
 - **msgs**: [["them"|"me", text], ..., optionally ["typing",""]]. At most two short ones, or they cover the actors. The last appears at `pop`.
 - **sfx**: [[name, time]]: buzz creak knock(three knocks after speech, use -1) step steps heart sting bang wind static

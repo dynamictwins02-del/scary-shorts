@@ -27,6 +27,7 @@ def a_type(t): return P(lean=8,lL=(90,2),lR=(86,-4),aL=(30,88+7*S(t,3)),aR=(26,8
 def a_sleep(t): return P(lean=-88+.8*S(t,.25),lL=(90,90),lR=(90,88),aL=(88,95),aR=(82,92),eyes='shut')
 def a_situp(t): k=ease((t-.2)/.9);return P(lean=-88+82*k,lL=(90,90),lR=(90,88),aL=(88-50*k,95-10*k),aR=(82-90*k,92-92*k),eyes='wide' if k>.2 else 'shut',mouth='open' if k>.8 else 'flat')
 def a_bedphone(t): return P(lean=-5+S(t,.2),lL=(90,90),lR=(90,88),aL=(30,126+2*S(t,3)),aR=(-6,4),head=8*ease(t),look=.5,mouth='grin',phone=1)
+def a_hide(t): return P(lean=-88,lL=(90,90),lR=(90,88),aL=(88,95),aR=(82,92),eyes='wide',mouth='open',dx=.003*S(t,9))
 def a_wave(t): return P(aL=(150,172+20*S(t,1.3)),mouth='smile')
 def a_point(t): k=ease(t/.5);return P(lean=2,aL=(88*k,90*k),eyes='wide',mouth='open')
 def a_talk(t): return P(aL=(30+14*S(t,.8),86+18*S(t,1.1)),aR=(-10,14),mouth='open' if S(t,3.2)>0 else 'flat')
