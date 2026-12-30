@@ -1,0 +1,289 @@
+{
+ "slug": "the-knock",
+ "title": "My roommate texted me at 3:12 a.m. #shorts",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "beats": [
+  {
+   "set": "dorm",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "then": [
+      [
+       0.5,
+       "situp"
+      ]
+     ]
+    }
+   ],
+   "msgs": [
+    [
+     "them",
+     "let me in, i forgot my key"
+    ]
+   ],
+   "pop": 0.35,
+   "sfx": [
+    [
+     "buzz",
+     0.0
+    ]
+   ],
+   "say": "My roommate texted me at three twelve a.m. Let me in. I forgot my key.",
+   "gap": 0.25
+  },
+  {
+   "set": "door",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "x": 120,
+     "to_x": 500,
+     "until": 2.0,
+     "then": [
+      [
+       2.0,
+       "reach"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "steps",
+     0.1
+    ]
+   ],
+   "say": "I was half asleep. I got up, and I reached for the door.",
+   "gap": 0.3
+  },
+  {
+   "set": "door",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "reach",
+     "x": 500,
+     "then": [
+      [
+       0.3,
+       "phone"
+      ],
+      [
+       "end-0.4",
+       "back"
+      ]
+     ]
+    }
+   ],
+   "msgs": [
+    [
+     "them",
+     "let me in, i forgot my key"
+    ],
+    [
+     "them",
+     "are you at the door?? DON'T open it"
+    ]
+   ],
+   "pop": 0.2,
+   "sfx": [
+    [
+     "buzz",
+     0.0
+    ]
+   ],
+   "say": "Then my phone buzzed again. Are you at the door? Don't open it.",
+   "gap": 0.4
+  },
+  {
+   "set": "door",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 430,
+     "then": [
+      [
+       "end-0.3",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "msgs": [
+    [
+     "me",
+     "what do you mean"
+    ],
+    [
+     "them",
+     "i'm at my mom's. i never sent that first one"
+    ]
+   ],
+   "pop": 1.7,
+   "say": "I asked what she meant. She said, I'm at my mom's. I never sent that first one.",
+   "gap": 0.5
+  },
+  {
+   "scene": "door_feet",
+   "say": "Then, something knocked. Three times. Slow.",
+   "sfx": [
+    [
+     "knock",
+     -1
+    ]
+   ],
+   "gap": 2.5
+  },
+  {
+   "set": "door",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "creep",
+     "x": 330,
+     "to_x": 590,
+     "until": 1.5,
+     "then": [
+      [
+       1.4,
+       "reach"
+      ]
+     ]
+    }
+   ],
+   "say": "I looked through the peephole.",
+   "gap": 0.15
+  },
+  {
+   "scene": "peephole",
+   "say": "The hallway was empty. Every light was on.",
+   "gap": 0.4
+  },
+  {
+   "set": "door",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "back",
+     "x": 560,
+     "to_x": 400,
+     "until": 1.0,
+     "then": [
+      [
+       1.0,
+       "phone"
+      ]
+     ]
+    }
+   ],
+   "msgs": [
+    [
+     "me",
+     "there's nobody out there"
+    ],
+    [
+     "typing",
+     ""
+    ]
+   ],
+   "say": "I texted her, there's nobody out there. The dots appeared. Then stopped. Then appeared again.",
+   "sfx": [
+    [
+     "heart",
+     3.2
+    ]
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "door",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 400,
+     "size": 0.8,
+     "to_size": 0.9
+    }
+   ],
+   "msgs": [
+    [
+     "me",
+     "there's nobody out there"
+    ],
+    [
+     "them",
+     "i know. it only knocks so you'll look at the door"
+    ]
+   ],
+   "pop": 0.1,
+   "sfx": [
+    [
+     "buzz",
+     0.0
+    ]
+   ],
+   "say": "I know, she wrote. It only knocks, so you'll look at the door.",
+   "gap": 0.8
+  },
+  {
+   "set": "dorm",
+   "light": "dim",
+   "cast": [
+    {
+     "who": "it",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.68,
+     "enter": "end+0.2",
+     "then": [
+      [
+       "end+0.3",
+       "situp"
+      ]
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 830,
+     "size": 0.95,
+     "y": 40,
+     "then": [
+      [
+       "end+1.1",
+       "look"
+      ],
+      [
+       "end+1.7",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "say": "And behind me, her bed creaked.",
+   "sfx": [
+    [
+     "creak",
+     -1
+    ],
+    [
+     "sting",
+     "end+1.7"
+    ]
+   ],
+   "gap": 2.9,
+   "blackout": "end+2.5",
+   "still": "end+2.1"
+  }
+ ]
+}
