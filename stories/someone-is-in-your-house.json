@@ -1,0 +1,202 @@
+{
+ "slug": "someone-is-in-your-house",
+ "title": "My thermostat says 2 people are home. I live alone. #shorts",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "living",
+   "say": "My thermostat app shows how many people are home. Tonight, it said two.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 540,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "msgs": [
+    [
+     "them",
+     "People home: 2"
+    ]
+   ],
+   "sfx": [
+    [
+     "buzz",
+     2.2
+    ]
+   ],
+   "pop": 2.2
+  },
+  {
+   "set": "living",
+   "say": "I live alone.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 540,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.2",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.6,
+   "light": "dim"
+  },
+  {
+   "set": "closet",
+   "say": "I checked every closet. Every lock. Under every bed.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "creep",
+     "x": 120,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 480
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "steps",
+     0.1
+    ]
+   ]
+  },
+  {
+   "set": "living",
+   "say": "Then the number changed. People home. One.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "msgs": [
+    [
+     "them",
+     "People home: 1"
+    ]
+   ],
+   "sfx": [
+    [
+     "buzz",
+     1.4
+    ]
+   ],
+   "pop": 1.4
+  },
+  {
+   "set": "living",
+   "say": "I was so relieved. It had left.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "street",
+   "say": "I texted my sister about it, while I took out the trash.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "x": 850,
+     "y": 0,
+     "size": 0.8,
+     "face": -1,
+     "then": [
+      [
+       "end-0.6",
+       "phone"
+      ]
+     ],
+     "to_x": 600,
+     "until": "end"
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "set": "street",
+   "say": "And then I realized. I'm outside.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 600,
+     "y": 0,
+     "size": 0.8,
+     "face": -1,
+     "then": [
+      [
+       "end-0.3",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 1.1,
+   "sfx": [
+    [
+     "heart",
+     "end-0.6"
+    ]
+   ]
+  },
+  {
+   "set": "building",
+   "say": "So who's the one?",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 540,
+     "y": -120,
+     "size": 0.8,
+     "face": 1,
+     "clip": [
+      325,
+      445,
+      755,
+      1015
+     ]
+    }
+   ],
+   "gap": 2.0,
+   "sfx": [
+    [
+     "sting",
+     "end+0.2"
+    ]
+   ],
+   "blackout": "end+1.7",
+   "still": "end+1.2"
+  }
+ ]
+}

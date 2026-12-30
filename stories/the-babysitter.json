@@ -1,0 +1,141 @@
+{
+ "slug": "the-babysitter",
+ "title": "The baby monitor has a second channel #shorts",
+ "voice": "af_bella",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "living",
+   "say": "I was babysitting for a new family. The baby monitor had two channels.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "dorm",
+   "say": "Channel one was the nursery. Fast asleep.",
+   "cast": [
+    {
+     "who": "other",
+     "do": "sleep",
+     "x": 330,
+     "y": -205,
+     "size": 0.36,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "cctv": "CH 1"
+  },
+  {
+   "set": "living",
+   "say": "I got bored. I switched to channel two.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "static",
+     "end-0.3"
+    ]
+   ]
+  },
+  {
+   "set": "living",
+   "say": "It was another babysitter, on another couch, watching a monitor.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "cctv": "CH 2",
+   "cam": "still"
+  },
+  {
+   "set": "living",
+   "say": "I laughed, and I waved. She waved too.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "wave",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end+0.2",
+       "stand"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.7,
+   "cctv": "CH 2",
+   "cam": "still"
+  },
+  {
+   "set": "living",
+   "say": "Then she kept waving.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "set": "living",
+   "say": "I wasn't waving anymore.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "wave",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_size": 1.25
+    }
+   ],
+   "gap": 1.7,
+   "sfx": [
+    [
+     "sting",
+     "end-0.1"
+    ]
+   ],
+   "cctv": "CH 2",
+   "cam": "still",
+   "blackout": "end+1.4",
+   "still": "end+0.6"
+  }
+ ]
+}

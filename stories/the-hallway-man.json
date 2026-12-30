@@ -1,0 +1,163 @@
+{
+ "slug": "the-hallway-man",
+ "title": "The Hallway Man always stands at the far end of your hall #shorts",
+ "voice": "bm_george",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "hall",
+   "say": "The Hallway Man always stands at the far end of your hallway. That's all he does.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "stand",
+     "x": 540,
+     "y": -290,
+     "size": 0.3,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "THE HALLWAY MAN",
+     "x": 540,
+     "y": 500,
+     "size": 1,
+     "at": 0,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "hall",
+   "say": "If your hallway is long, you're safe. He can't come any closer than the end.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "stand",
+     "x": 540,
+     "y": -290,
+     "size": 0.3,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 420,
+     "y": 110,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "hall",
+   "say": "That's why he likes small apartments.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 540,
+     "y": -200,
+     "size": 0.45,
+     "face": 1,
+     "to_size": 0.6
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "set": "living",
+   "say": "I learned that in a one bedroom. He was nine feet away.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "stand",
+     "x": 900,
+     "y": -10,
+     "size": 1.0,
+     "face": -1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "light": "dim"
+  },
+  {
+   "set": "dorm",
+   "say": "So last week, I moved. I got the cheapest place I could find.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "x": 250,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 600
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "dorm",
+   "say": "A studio. No hallway at all. I thought that was the trick.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 470,
+     "y": 0,
+     "size": 0.75,
+     "face": 1
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "set": "dorm",
+   "say": "But he still has to stand at the end of it.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 660,
+     "y": 30,
+     "size": 1.45,
+     "face": -1
+    }
+   ],
+   "gap": 1.9,
+   "sfx": [
+    [
+     "sting",
+     "end-0.2"
+    ]
+   ],
+   "light": "dim",
+   "blackout": "end+1.6",
+   "still": "end+0.8"
+  }
+ ]
+}

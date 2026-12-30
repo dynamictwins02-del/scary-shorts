@@ -1,0 +1,175 @@
+{
+ "slug": "someone-is-watching-you-sleep",
+ "title": "My snoring app recorded 42 clips. I listened to all of them. #shorts",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "dorm",
+   "say": "I have an app that records me when I snore. Last night, forty two clips.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "42 clips",
+     "x": 760,
+     "y": 820,
+     "size": 56,
+     "at": 2.6,
+     "color": [
+      235,
+      232,
+      220
+     ]
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "say": "Clip one. Me, snoring. Clip two. Me, snoring.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "type",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "desk",
+   "say": "Clip nine. Someone else, saying. Shhh.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "type",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.8,
+   "sfx": [
+    [
+     "static",
+     0.6
+    ]
+   ]
+  },
+  {
+   "set": "dorm",
+   "say": "Clip twenty. Humming. Right next to the phone.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 760,
+     "y": 0,
+     "size": 1.0,
+     "face": -1
+    }
+   ],
+   "gap": 0.6,
+   "light": "dim"
+  },
+  {
+   "set": "dorm",
+   "say": "Clip forty one. A whisper. He's going to wake up soon.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "crouch",
+     "x": 720,
+     "y": 0,
+     "size": 1.0,
+     "face": -1
+    }
+   ],
+   "gap": 0.5,
+   "light": "dim"
+  },
+  {
+   "set": "dorm",
+   "say": "Clip forty two was my own voice, saying good morning.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "situp",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "desk",
+   "say": "Then I heard it answer.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 150,
+     "y": 0,
+     "size": 1.1,
+     "face": 1,
+     "enter": "end+0.2"
+    }
+   ],
+   "gap": 1.9,
+   "sfx": [
+    [
+     "sting",
+     "end+0.3"
+    ]
+   ],
+   "light": "dim",
+   "blackout": "end+1.6",
+   "still": "end+0.9"
+  }
+ ]
+}

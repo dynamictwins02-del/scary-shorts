@@ -1,0 +1,236 @@
+{
+ "slug": "your-reflection-is-delayed",
+ "title": "I edit videos, so I noticed my reflection has lag #shorts",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "desk",
+   "say": "I edit videos for a living. So I notice lag.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "type",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "bathroom",
+   "say": "My reflection was four frames late.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 770,
+     "y": -70,
+     "size": 0.8,
+     "face": -1,
+     "clip": [
+      580,
+      420,
+      940,
+      880
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       1.5,
+       "stand"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "bathroom",
+   "say": "By Friday, it was two whole seconds. I'd wave. Wait. Then it would wave.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 770,
+     "y": -70,
+     "size": 0.8,
+     "face": -1,
+     "then": [
+      [
+       3.4,
+       "wave"
+      ]
+     ],
+     "clip": [
+      580,
+      420,
+      940,
+      880
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "wave",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       3.0,
+       "stand"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "bathroom",
+   "say": "On Sunday I waved, and it just watched me.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "stand",
+     "x": 770,
+     "y": -70,
+     "size": 0.8,
+     "face": -1,
+     "clip": [
+      580,
+      420,
+      940,
+      880
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "wave",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.2",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.8,
+   "sfx": [
+    [
+     "heart",
+     "end-0.6"
+    ]
+   ]
+  },
+  {
+   "set": "bathroom",
+   "say": "This morning, there was no lag at all.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "stand",
+     "x": 770,
+     "y": -70,
+     "size": 0.8,
+     "face": -1,
+     "clip": [
+      580,
+      420,
+      940,
+      880
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "bathroom",
+   "say": "It raised its hand first.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "wave",
+     "x": 770,
+     "y": -70,
+     "size": 0.8,
+     "face": -1,
+     "clip": [
+      580,
+      420,
+      940,
+      880
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "set": "bathroom",
+   "say": "And mine followed.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "wave",
+     "x": 770,
+     "y": -70,
+     "size": 0.8,
+     "face": -1,
+     "clip": [
+      580,
+      420,
+      940,
+      880
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "wave",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.7,
+   "sfx": [
+    [
+     "sting",
+     "end-0.2"
+    ]
+   ],
+   "light": "flicker",
+   "blackout": "end+1.4",
+   "still": "end+0.7"
+  }
+ ]
+}

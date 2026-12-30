@@ -1,0 +1,167 @@
+{
+ "slug": "never-check-camera-13",
+ "title": "We have 12 cameras. Never check camera 13. #shorts",
+ "voice": "bm_george",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "guard",
+   "say": "I watch the cameras at a storage facility. There are twelve.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "type",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "guard",
+   "say": "The training sheet has one rule. Never check camera thirteen.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "NEVER CHECK 13",
+     "x": 620,
+     "y": 330,
+     "size": 50,
+     "at": 1.6,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "guard",
+   "say": "At two a.m., it turned itself on.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "sfx": [
+    [
+     "static",
+     "end-0.6"
+    ]
+   ]
+  },
+  {
+   "set": "guard",
+   "say": "It showed this room. My desk. My chair. Empty.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 0,
+     "y": 0,
+     "size": 0.01,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "cctv": "CAM 13",
+   "cam": "still"
+  },
+  {
+   "set": "guard",
+   "say": "But I was sitting in it.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "set": "guard",
+   "say": "On the screen, someone walked in, wearing my uniform.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "walk",
+     "x": 60,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 380,
+     "until": "end"
+    }
+   ],
+   "gap": 0.35,
+   "cctv": "CAM 13",
+   "cam": "still"
+  },
+  {
+   "set": "guard",
+   "say": "He sat down. And I felt the chair sink.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "sit",
+     "x": 330,
+     "y": 0,
+     "size": 1.2,
+     "face": 1,
+     "enter": "end-0.5"
+    },
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.4",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 1.8,
+   "sfx": [
+    [
+     "creak",
+     "end-0.5"
+    ],
+    [
+     "sting",
+     "end+0.3"
+    ]
+   ],
+   "light": "flicker",
+   "blackout": "end+1.5",
+   "still": "end+0.8"
+  }
+ ]
+}

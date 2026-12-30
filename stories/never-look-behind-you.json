@@ -1,0 +1,176 @@
+{
+ "slug": "never-look-behind-you",
+ "title": "At my coffee shop, never turn around if you hear your name #shorts",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "lobby",
+   "say": "I call out names all day at a coffee shop. Anna. Marcus. Lee.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "x": 480,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    },
+    {
+     "who": "friend",
+     "do": "stand",
+     "x": 830,
+     "y": -30,
+     "size": 0.8,
+     "face": -1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "lobby",
+   "say": "My manager has one rule for closing. If you hear your own name, don't turn around.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 480,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "lobby",
+   "say": "At nine fifty eight, I heard mine.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 520,
+     "y": -30,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.7,
+   "light": "dim"
+  },
+  {
+   "set": "lobby",
+   "say": "I kept wiping the counter.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "reach",
+     "x": 480,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "set": "lobby",
+   "say": "It said it again. Closer. In my mom's voice.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "stand",
+     "x": 220,
+     "y": -30,
+     "size": 1.0,
+     "face": 1,
+     "enter": "end-1.0"
+    },
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 560,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "sfx": [
+    [
+     "heart",
+     "end-0.9"
+    ]
+   ]
+  },
+  {
+   "set": "lobby",
+   "say": "I didn't turn around. It sighed. And it tried the next name on the schedule.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 240,
+     "y": -30,
+     "size": 1.05,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 560,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "lobby",
+   "say": "Behind me, I heard my coworker say. Yeah?",
+   "cast": [
+    {
+     "who": "it",
+     "do": "reachout",
+     "x": 330,
+     "y": -30,
+     "size": 1.15,
+     "face": 1
+    },
+    {
+     "who": "friend",
+     "do": "stand",
+     "x": 620,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 850,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.7,
+   "sfx": [
+    [
+     "sting",
+     "end"
+    ]
+   ],
+   "light": "flicker",
+   "blackout": "end+1.4",
+   "still": "end+0.7"
+  }
+ ]
+}

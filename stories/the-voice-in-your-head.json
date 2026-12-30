@@ -1,0 +1,175 @@
+{
+ "slug": "the-voice-in-your-head",
+ "title": "My earbuds read me a text I never got #shorts",
+ "voice": "bf_emma",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "bus",
+   "say": "My earbuds read my texts to me, on the ride home.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "bus",
+   "say": "Message from Mom. Buy milk.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "msgs": [
+    [
+     "them",
+     "buy milk"
+    ]
+   ],
+   "sfx": [
+    [
+     "buzz",
+     0.0
+    ]
+   ],
+   "pop": 0.5,
+   "voice": "bm_george"
+  },
+  {
+   "set": "bus",
+   "say": "Message from unknown. Don't get off at your stop.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.3",
+       "look"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.6,
+   "voice": "bm_george"
+  },
+  {
+   "set": "bus",
+   "say": "I checked my phone. There was no message.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "bus",
+   "say": "So I took the earbuds out.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "set": "bus",
+   "say": "Good. Now we don't need those.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.2,
+   "sfx": [
+    [
+     "heart",
+     "end-0.2"
+    ]
+   ],
+   "light": "flicker",
+   "voice": "bm_george"
+  },
+  {
+   "set": "bus",
+   "say": "Everyone on the bus was looking at me. Every mouth was moving.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "sit",
+     "x": 160,
+     "y": 0,
+     "size": 0.85,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "sit",
+     "x": 700,
+     "y": 0,
+     "size": 0.85,
+     "face": -1
+    },
+    {
+     "who": "it",
+     "do": "sit",
+     "x": 950,
+     "y": 0,
+     "size": 0.85,
+     "face": -1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.5,
+   "sfx": [
+    [
+     "sting",
+     "end-0.5"
+    ]
+   ],
+   "light": "dim",
+   "blackout": "end+1.2",
+   "still": "end+0.5"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "slug": "you-werent-alone-in-your-room",
+ "title": "My robot vacuum mapped my bedroom. It marked 4 feet. #shorts",
+ "voice": "af_bella",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "living",
+   "say": "My robot vacuum makes a map of everything it bumps into.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "desk",
+   "say": "Bed. Desk. Chair. And two small ovals, by the wall.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 420,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "0 0",
+     "x": 250,
+     "y": 860,
+     "size": 90,
+     "at": 2.2,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "closet",
+   "say": "I checked. There's nothing by the wall.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 360,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "desk",
+   "say": "The map updates every night. Every night, the ovals were closer to the bed.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 420,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "0 0",
+     "x": 250,
+     "y": 860,
+     "size": 90,
+     "at": 0,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "say": "It took me a week to see it. They're feet.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 420,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.1",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 1.0,
+   "sfx": [
+    [
+     "heart",
+     "end-0.5"
+    ]
+   ]
+  },
+  {
+   "set": "dorm",
+   "say": "This morning there were four, beside the bed.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 470,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "labels": [
+    {
+     "text": "0 0  0 0",
+     "x": 540,
+     "y": 1400,
+     "size": 1,
+     "at": 0,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "dorm",
+   "say": "Two of them were mine.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "sit",
+     "x": 250,
+     "y": 0,
+     "size": 0.9,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 760,
+     "y": 20,
+     "size": 0.9,
+     "face": 1
+    }
+   ],
+   "gap": 1.7,
+   "sfx": [
+    [
+     "sting",
+     "end-0.1"
+    ]
+   ],
+   "light": "dim",
+   "blackout": "end+1.4",
+   "still": "end+0.7"
+  }
+ ]
+}

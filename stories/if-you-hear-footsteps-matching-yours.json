@@ -1,0 +1,161 @@
+{
+ "slug": "if-you-hear-footsteps-matching-yours",
+ "title": "Nurses learn this rule before they use the tunnel #shorts",
+ "voice": "af_bella",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "hall",
+   "say": "There's a tunnel under our hospital. Every new nurse learns one rule.",
+   "cast": [
+    {
+     "who": "friend",
+     "do": "walk",
+     "x": 430,
+     "y": 90,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 560
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "hall",
+   "say": "If you hear footsteps matching yours, stop walking.",
+   "cast": [
+    {
+     "who": "friend",
+     "do": "walk",
+     "x": 540,
+     "y": 90,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.3",
+       "stand"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "steps",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "hall",
+   "say": "If they stop too, you're fine. That's just an echo.",
+   "cast": [
+    {
+     "who": "friend",
+     "do": "look",
+     "x": 540,
+     "y": 90,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "set": "hall",
+   "say": "If they take one more step, don't turn around.",
+   "cast": [
+    {
+     "who": "friend",
+     "do": "stand",
+     "x": 540,
+     "y": 90,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.1,
+   "sfx": [
+    [
+     "step",
+     "end+0.4"
+    ]
+   ]
+  },
+  {
+   "set": "hall",
+   "say": "Last night, I stopped. They stopped. I was so relieved, I laughed.",
+   "cast": [
+    {
+     "who": "friend",
+     "do": "walk",
+     "x": 540,
+     "y": 90,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       1.2,
+       "stand"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "hall",
+   "say": "And my echo laughed.",
+   "cast": [
+    {
+     "who": "friend",
+     "do": "stand",
+     "x": 540,
+     "y": 90,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.9
+  },
+  {
+   "set": "hall",
+   "say": "It laughed first.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 400,
+     "y": 40,
+     "size": 0.95,
+     "face": 1
+    },
+    {
+     "who": "friend",
+     "do": "scared",
+     "x": 620,
+     "y": 100,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.7,
+   "sfx": [
+    [
+     "sting",
+     "end-0.1"
+    ]
+   ],
+   "light": "flicker",
+   "blackout": "end+1.4",
+   "still": "end+0.7"
+  }
+ ]
+}

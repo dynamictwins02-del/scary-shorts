@@ -1,0 +1,196 @@
+{
+ "slug": "the-last-person-awake",
+ "title": "One viewer never leaves my 24-hour study stream #shorts",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "desk",
+   "say": "I run a late night study stream. By four a.m., there's always one viewer left.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "type",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "1 watching",
+     "x": 790,
+     "y": 330,
+     "size": 48,
+     "at": 0,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "desk",
+   "say": "Same name. Every night. So tonight I asked. Why are you always awake?",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "msgs": [
+    [
+     "me",
+     "why are you always awake?"
+    ]
+   ],
+   "pop": 2.6
+  },
+  {
+   "set": "desk",
+   "say": "They wrote back. I'm not. I'm asleep.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "type",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.8,
+   "msgs": [
+    [
+     "me",
+     "why are you always awake?"
+    ],
+    [
+     "them",
+     "i'm not. i'm asleep"
+    ]
+   ],
+   "sfx": [
+    [
+     "buzz",
+     0.6
+    ]
+   ],
+   "pop": 0.6
+  },
+  {
+   "set": "desk",
+   "say": "I laughed. I asked, then how are you typing?",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "type",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "desk",
+   "say": "You're my dream. Please don't log off.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.8,
+   "msgs": [
+    [
+     "them",
+     "you're my dream"
+    ],
+    [
+     "them",
+     "please don't log off"
+    ]
+   ],
+   "sfx": [
+    [
+     "heart",
+     "end-0.6"
+    ]
+   ],
+   "pop": 1.2,
+   "light": "dim"
+  },
+  {
+   "set": "desk",
+   "say": "I tried to remember yesterday. I couldn't. I tried to remember my mom's name.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "cam": "shake"
+  },
+  {
+   "set": "desk",
+   "say": "Then they typed. Oh no. My alarm.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.5,
+   "msgs": [
+    [
+     "them",
+     "oh no"
+    ],
+    [
+     "them",
+     "my alarm"
+    ]
+   ],
+   "sfx": [
+    [
+     "buzz",
+     "end+0.2"
+    ]
+   ],
+   "pop": 1.5,
+   "light": "flicker",
+   "blackout": "end+0.8",
+   "still": "end+0.3"
+  }
+ ]
+}

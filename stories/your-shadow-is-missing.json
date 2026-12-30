@@ -1,0 +1,175 @@
+{
+ "slug": "your-shadow-is-missing",
+ "title": "I count my shadows on the walk home. Tonight there were 2. #shorts",
+ "voice": "am_fenrir",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "street",
+   "say": "There are eleven street lights between my job and my house.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "x": 150,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 420
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "street",
+   "say": "Under every one, my shadow catches up with me. I count them. It's a habit.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 300,
+     "y": 30,
+     "size": 0.7,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "walk",
+     "x": 420,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 520
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "street",
+   "say": "Under the sixth, I didn't have one.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 470,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.1",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "set": "street",
+   "say": "Seventh. Nothing. Eighth. Nothing.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "run",
+     "x": 250,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 650
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "steps",
+     0.0
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "say": "Ninth. It was back.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 330,
+     "y": 20,
+     "size": 0.85,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 500,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "street",
+   "say": "I was so happy to see it, that I didn't check the shape.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "loom",
+     "x": 300,
+     "y": 10,
+     "size": 1.05,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 520,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "sfx": [
+    [
+     "heart",
+     1.0
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "say": "I don't have fingers that long.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "reachout",
+     "x": 290,
+     "y": 0,
+     "size": 1.2,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 560,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.7,
+   "sfx": [
+    [
+     "sting",
+     "end-0.2"
+    ]
+   ],
+   "light": "dim",
+   "blackout": "end+1.4",
+   "still": "end+0.8"
+  }
+ ]
+}

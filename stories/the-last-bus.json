@@ -1,0 +1,175 @@
+{
+ "slug": "the-last-bus",
+ "title": "The campus shuttle driver asked if my friend was getting off too #shorts",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "bus",
+   "say": "The last campus shuttle leaves at one fifteen. I'm always the only rider.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "bus",
+   "say": "Tonight the driver asked me, is your friend getting off too?",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.8",
+       "look"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "bus",
+   "say": "I said, what friend?",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "bus",
+   "say": "He checked his mirror. He stopped smiling. He said, get off. Now.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "sit",
+     "x": 160,
+     "y": 0,
+     "size": 0.85,
+     "face": 1,
+     "enter": "end-1.6"
+    },
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "heart",
+     "end-1.4"
+    ]
+   ],
+   "light": "flicker"
+  },
+  {
+   "set": "street",
+   "say": "So I ran. I watched it drive away, with every seat empty.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "run",
+     "x": 300,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       1.4,
+       "look"
+      ]
+     ],
+     "to_x": 620,
+     "until": 1.4
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "steps",
+     0.0
+    ]
+   ]
+  },
+  {
+   "set": "street",
+   "say": "And right beside me, someone sighed.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 620,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "stand",
+     "x": 380,
+     "y": 0,
+     "size": 0.95,
+     "face": 1,
+     "enter": "end-0.2"
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "street",
+   "say": "I hate that driver.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 400,
+     "y": 0,
+     "size": 1.05,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 680,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.4,
+   "sfx": [
+    [
+     "sting",
+     0.0
+    ]
+   ],
+   "blackout": "end+1.1",
+   "still": "end+0.5",
+   "voice": "bm_george"
+  }
+ ]
+}

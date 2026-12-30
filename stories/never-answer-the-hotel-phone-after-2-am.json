@@ -1,0 +1,169 @@
+{
+ "slug": "never-answer-the-hotel-phone-after-2-am",
+ "title": "Never answer the front desk phone after 2 a.m. #shorts",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "lobby",
+   "say": "I work the night desk at a hotel. Never answer the phone after two a.m.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 520,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "lobby",
+   "say": "It's always the same room. Three oh nine.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 520,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "buzz",
+     0.0
+    ]
+   ],
+   "labels": [
+    {
+     "text": "309",
+     "x": 540,
+     "y": 330,
+     "size": 100,
+     "at": "end-0.7",
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "lobby",
+   "say": "We only have two floors.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 520,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "set": "lobby",
+   "say": "Last night I was new, and I was bored. I picked up.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 620,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "buzz",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "lobby",
+   "say": "A man said. Hi, this is the front desk. We've had complaints about the screaming.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 620,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "static",
+     0.4
+    ]
+   ]
+  },
+  {
+   "set": "lobby",
+   "say": "I said, sir, nobody's screaming.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "x": 620,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "set": "lobby",
+   "say": "He said, sorry. I'm early.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 300,
+     "y": -30,
+     "size": 1.1,
+     "face": 1,
+     "enter": "end-0.3"
+    },
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 640,
+     "y": -30,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 1.7,
+   "sfx": [
+    [
+     "sting",
+     "end+0.1"
+    ]
+   ],
+   "light": "flicker",
+   "blackout": "end+1.4",
+   "still": "end+0.8"
+  }
+ ]
+}

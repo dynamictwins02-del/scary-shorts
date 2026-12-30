@@ -1,0 +1,241 @@
+{
+ "slug": "the-man-in-apartment-0",
+ "title": "I deliver food to apartment 0. It always orders for one. #shorts",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "street",
+   "say": "I deliver food at night. My best tipper lives in apartment zero.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "x": 250,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 600
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "aptdoor",
+   "say": "There isn't supposed to be an apartment zero. But there's the door.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 360,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "0",
+     "x": 760,
+     "y": 580,
+     "size": 110,
+     "at": 0,
+     "color": [
+      235,
+      232,
+      220
+     ]
+    }
+   ]
+  },
+  {
+   "set": "aptdoor",
+   "say": "Same order every night. One soup. Leave it, and don't knock.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "crouch",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "msgs": [
+    [
+     "them",
+     "leave it. don't knock"
+    ]
+   ],
+   "labels": [
+    {
+     "text": "0",
+     "x": 760,
+     "y": 580,
+     "size": 110,
+     "at": 0,
+     "color": [
+      235,
+      232,
+      220
+     ]
+    }
+   ],
+   "pop": 1.4
+  },
+  {
+   "set": "aptdoor",
+   "say": "Tonight, the order was for two.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "msgs": [
+    [
+     "them",
+     "2 soups"
+    ]
+   ],
+   "sfx": [
+    [
+     "buzz",
+     0.6
+    ]
+   ],
+   "labels": [
+    {
+     "text": "0",
+     "x": 760,
+     "y": 580,
+     "size": 110,
+     "at": 0,
+     "color": [
+      235,
+      232,
+      220
+     ]
+    }
+   ],
+   "pop": 0.6
+  },
+  {
+   "set": "aptdoor",
+   "say": "I was glad. I figured he'd finally made a friend.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "0",
+     "x": 760,
+     "y": 580,
+     "size": 110,
+     "at": 0,
+     "color": [
+      235,
+      232,
+      220
+     ]
+    }
+   ]
+  },
+  {
+   "set": "aptdoor",
+   "say": "Then I read the note.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end+0.9",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 1.9,
+   "msgs": [
+    [
+     "them",
+     "come in. yours is getting cold"
+    ]
+   ],
+   "sfx": [
+    [
+     "heart",
+     "end+0.3"
+    ]
+   ],
+   "labels": [
+    {
+     "text": "0",
+     "x": 760,
+     "y": 580,
+     "size": 110,
+     "at": 0,
+     "color": [
+      235,
+      232,
+      220
+     ]
+    }
+   ],
+   "pop": "end"
+  },
+  {
+   "set": "hall",
+   "say": "There were no other doors in the hallway anymore.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 540,
+     "y": -60,
+     "size": 0.75,
+     "face": 1,
+     "to_size": 1.0
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 330,
+     "y": 90,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.7,
+   "sfx": [
+    [
+     "sting",
+     "end-0.2"
+    ]
+   ],
+   "light": "flicker",
+   "blackout": "end+1.4",
+   "still": "end+0.7"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "slug": "never-answer-your-own-voice",
+ "title": "Fire lookouts are told never to answer this radio call #shorts",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "woods",
+   "say": "I work in a fire lookout. Alone. Forty miles from anyone.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "desk",
+   "say": "Every night at two, the radio clicks on. And I hear my own voice.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "type",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "static",
+     1.9
+    ]
+   ]
+  },
+  {
+   "set": "desk",
+   "say": "Hello? Is anyone there?",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "static",
+     0.0
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "desk",
+   "say": "The logbook only has one rule, on every page. Don't answer yourself.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "desk",
+   "say": "But on night sixty, I was so lonely, I answered.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "desk",
+   "say": "It said, finally. Now it's your turn to ask.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "type",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.3",
+       "look"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.7,
+   "sfx": [
+    [
+     "static",
+     0.0
+    ]
+   ],
+   "light": "flicker"
+  },
+  {
+   "set": "woods",
+   "say": "That was nine years ago.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 540,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_size": 0.55
+    }
+   ],
+   "gap": 0.7,
+   "light": "dim",
+   "cam": "pull"
+  },
+  {
+   "set": "black",
+   "say": "Hello? Is anyone there?",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "x": 540,
+     "y": -100,
+     "size": 0.8,
+     "face": 1,
+     "lit": 0.55
+    }
+   ],
+   "gap": 1.3,
+   "sfx": [
+    [
+     "static",
+     0.0
+    ],
+    [
+     "static",
+     "end+0.5"
+    ]
+   ],
+   "blackout": "end+1.0"
+  }
+ ]
+}

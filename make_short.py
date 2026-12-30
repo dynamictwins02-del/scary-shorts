@@ -3,6 +3,7 @@ import sys,json,math,subprocess,os,re
 import numpy as np,cv2
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 W,H,FPS,SR=1080,1920,30,24000
+TMP='/tmp/short%d'%os.getpid()
 HERE=os.path.dirname(os.path.abspath(__file__))
 INTER='/usr/share/fonts/opentype/inter/Inter-%s.otf'
 F=lambda n,s:ImageFont.truetype(INTER%n,s)
@@ -175,6 +176,11 @@ def stage(b):
     if n not in _sets: _sets[n]=np.clip(AC.SETS[n](),0,255).astype(np.uint8)
     bg=_sets[n];cast=b.get('cast',[]);m=b.get('msgs',[]);typing=bool(m) and m[-1][0]=='typing'
     bub=[bubbles(m[:-1])]+([bubbles(m,k) for k in(1,2,3)] if typing else [bubbles(m)]) if m else []
+    lab=[]
+    for L_ in b.get('labels',[]):
+        ft=F('Bold',L_.get('size',70));d_=ImageDraw.Draw(Image.new('RGB',(9,9)));bb=d_.multiline_textbbox((0,0),L_['text'],font=ft,align='center',spacing=14);w_,h_=int(bb[2]-bb[0])+12,int(bb[3]-bb[1])+12
+        im_=Image.new('RGBA',(w_,h_));ImageDraw.Draw(im_).multiline_text((6-bb[0],6-bb[1]),L_['text'],font=ft,fill=tuple(L_.get('color',[235,232,220]))+(255,),align='center',spacing=14)
+        a_=np.asarray(im_).astype(np.float32);x0=max(0,int(L_['x']-w_/2));y0=max(0,int(L_['y']-h_/2));a_=a_[:H-y0,:W-x0];lab.append(((x0,y0,a_[...,:3],a_[...,3:]/255*.92),when(L_.get('at',0),b)))
     tl=[]
     for c in cast:
         tl.append([(0.,c['do'])]+[(when(t,b),a) for t,a in c.get('then',[])])
@@ -187,18 +193,28 @@ def stage(b):
             if i and t-q<.22: p=AC.mix(AC.ACTS[L[i-1][1]](t-L[i-1][0]),p,AC.ease((t-q)/.22))
             s0=when(c.get('from',0),b);s1=when(c.get('until',dur),b);k=min(1,max(0,(t-s0)/max(.01,s1-s0)))
             g=lambda a,z,dv: c.get(a,dv)+(c.get(z,c.get(a,dv))-c.get(a,dv))*k
-            AC.draw(img,c['who'],p,g('x','to_x',540),AC.FLOOR+g('y','to_y',0),g('size','to_size',.8),c.get('face',1),c.get('lit',.95))
-        if n=='car': AC.car_front(img,t)
+            tgt=img.copy() if 'clip' in c else img
+            AC.draw(tgt,c['who'],p,g('x','to_x',540),AC.FLOOR+g('y','to_y',0),g('size','to_size',.8),c.get('face',1),c.get('lit',.95))
+            if 'clip' in c: x0,y0,x1,y1=c['clip'];img[y0:y1,x0:x1]=tgt[y0:y1,x0:x1]
+        if n in AC.FRONT: AC.FRONT[n](img,t)
+        for l,q0 in lab:
+            if t>=q0: x0,y0,rgb,al=l;h_,w_=al.shape[:2];r_=img[y0:y0+h_,x0:x0+w_];r_[:]=(r_*(1-al)+rgb*al).astype(np.uint8)
         cam_=b.get('cam','push');u=t/dur;dx=dy=0;z=1.02+.05*u
         if cam_=='pull': z=1.09-.06*u
         if cam_=='still': z=1.02
         if cam_=='shake': dx=math.sin(t*41)*7;dy=math.sin(t*53)*5
         for q in b['_knocks']+b['_hits']:
             if 0<=t-q<.25: dx+=math.sin((t-q)*110)*14*(1-(t-q)/.25)
-        o=cam(img,z,dx,dy).astype(np.float32)*VIG
+        o=np.ascontiguousarray(cam(img,z,dx,dy).astype(np.float32)*VIG)
         L=b.get('light')
         if L=='flicker' and (t%1.9<.07 or .16<t%1.9<.22 or 1.1<t%1.9<1.15): o*=.22
         if L=='dim': o*=.6
+        if b.get('cctv'):
+            g_=o.mean(2,keepdims=True)*1.25+10;o=np.concatenate([g_*.72,g_*1.02,g_*.84],2);o[::6]*=.72;yb=int(t*420)%H;o[yb:yb+50]*=1.25
+            o=np.ascontiguousarray(np.clip(o,0,255).astype(np.uint8))
+            cv2.putText(o,str(b['cctv']),(60,190),cv2.FONT_HERSHEY_DUPLEX,1.7,(225,240,230),3,cv2.LINE_AA)
+            if t%1<.6: cv2.circle(o,(985,172),18,(235,60,50),-1,cv2.LINE_AA)
+            o=o.astype(np.float32)
         if 'blackout' in b and t>=when(b['blackout'],b): o*=0
         if m:
             i=(1+int(t*3.2)%3 if (.38<u<.62 or u>.78) else 0) if typing else (1 if t>when(b.get('pop',.12),b) else 0)
@@ -279,7 +295,7 @@ def main():
     for at,a in V:add(at,a,.95)
     for at,nm in fx:add(at,sfx(nm))
     q=int((t0-.35)*SR);mix[q:]*=0
-    import soundfile as sf;sf.write('/tmp/a.wav',mix/max(1,np.abs(mix).max()/.95),SR)
+    import soundfile as sf;sf.write(TMP+'.wav',mix/max(1,np.abs(mix).max()/.95),SR)
     print('length %.1fs'%t0);assert t0<59.5,'too long for a Short under 60s'
     cc={}
     def cap(txt):
@@ -299,13 +315,13 @@ def main():
     if stills:
         for j,b in enumerate(beats):
             t=when(b['still'],b) if 'still' in b else b['_end']*.93
-            Image.fromarray(frame(b,scene(b),t,0)).save(f'still{j}.png')
+            Image.fromarray(frame(b,scene(b),t,0)).save((out[:-4] if out.endswith('.png') else 'still')+f'{j}.png')
         return
-    p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i','/tmp/a.wav','-af','loudnorm=I=-15:TP=-1.5','-c:v','libx264','-vf','hqdn3d=3:2:4:3','-crf','25','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-ar','48000','-movflags','+faststart','-shortest','/tmp/o.mp4'],stdin=subprocess.PIPE)
+    p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',TMP+'.wav','-af','loudnorm=I=-15:TP=-1.5','-c:v','libx264','-vf','hqdn3d=3:2:4:3','-crf','25','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-ar','48000','-movflags','+faststart','-shortest',TMP+'.mp4'],stdin=subprocess.PIPE)
     i=0
     for b in beats:
         fn=scene(b)
         while i/FPS<b['_t0']+b['_dur']:
             p.stdin.write(frame(b,fn,i/FPS-b['_t0'],i).tobytes());i+=1
-    p.stdin.close();assert p.wait()==0;os.replace('/tmp/o.mp4',out)
+    p.stdin.close();assert p.wait()==0;__import__('shutil').move(TMP+'.mp4',out)
 main()

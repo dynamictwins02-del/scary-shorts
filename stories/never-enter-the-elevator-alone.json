@@ -1,0 +1,249 @@
+{
+ "slug": "never-enter-the-elevator-alone",
+ "title": "Hospital janitors have a rule about elevator B #shorts",
+ "voice": "bm_george",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "hall",
+   "say": "I clean a hospital at night. Rule one. Never ride the elevator alone.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "x": 420,
+     "y": 90,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 560
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "elevator",
+   "say": "It isn't haunted, they said. It's just that the scale is never wrong.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "1",
+     "x": 540,
+     "y": 258,
+     "size": 60,
+     "at": 0,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "elevator",
+   "say": "The screen counts passengers. With me, it reads one.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "1",
+     "x": 540,
+     "y": 258,
+     "size": 60,
+     "at": 0,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "elevator",
+   "say": "Last night, between floors, it read four.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.2",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 1.0,
+   "sfx": [
+    [
+     "heart",
+     "end-0.4"
+    ]
+   ],
+   "labels": [
+    {
+     "text": "4",
+     "x": 540,
+     "y": 258,
+     "size": 60,
+     "at": "end-0.6",
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "elevator",
+   "say": "Then seven.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "crouch",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "labels": [
+    {
+     "text": "7",
+     "x": 540,
+     "y": 258,
+     "size": 60,
+     "at": 0,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ],
+   "light": "flicker"
+  },
+  {
+   "set": "elevator",
+   "say": "Then it said, maximum capacity.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 420,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "labels": [
+    {
+     "text": "FULL",
+     "x": 540,
+     "y": 258,
+     "size": 56,
+     "at": 0.6,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ],
+   "light": "flicker"
+  },
+  {
+   "set": "elevator",
+   "say": "And I felt them all, breathe out.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 170,
+     "y": -20,
+     "size": 1.0,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 930,
+     "y": -20,
+     "size": 1.0,
+     "face": -1
+    },
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 700,
+     "y": -40,
+     "size": 0.95,
+     "face": -1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 470,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.9,
+   "sfx": [
+    [
+     "wind",
+     "end-0.8"
+    ],
+    [
+     "sting",
+     "end+0.4"
+    ]
+   ],
+   "labels": [
+    {
+     "text": "FULL",
+     "x": 540,
+     "y": 258,
+     "size": 56,
+     "at": 0,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ],
+   "light": "dim",
+   "blackout": "end+1.6",
+   "still": "end+0.8"
+  }
+ ]
+}

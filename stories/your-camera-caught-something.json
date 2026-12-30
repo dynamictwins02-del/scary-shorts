@@ -1,0 +1,171 @@
+{
+ "slug": "your-camera-caught-something",
+ "title": "My trail camera took 5 photos. The last one was inside. #shorts",
+ "voice": "am_fenrir",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "woods",
+   "say": "I put up a trail camera behind my cabin. For deer.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "reach",
+     "x": 470,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "woods",
+   "say": "Photo one. Trees. Photo two. Trees.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 0,
+     "y": 0,
+     "size": 0.01,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "cctv": "PHOTO 2",
+   "cam": "still"
+  },
+  {
+   "set": "woods",
+   "say": "Photo three. Something tall. Facing away.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 620,
+     "y": -60,
+     "size": 1.0,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "cctv": "PHOTO 3",
+   "cam": "still"
+  },
+  {
+   "set": "woods",
+   "say": "Photo four. It had found the camera.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 560,
+     "y": 60,
+     "size": 1.45,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "sfx": [
+    [
+     "sting",
+     0.4
+    ]
+   ],
+   "cctv": "PHOTO 4",
+   "cam": "still"
+  },
+  {
+   "set": "dorm",
+   "say": "Photo five was me. In bed. Asleep.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "sfx": [
+    [
+     "static",
+     0.0
+    ]
+   ],
+   "cctv": "PHOTO 5",
+   "cam": "still"
+  },
+  {
+   "set": "living",
+   "say": "I checked the time stamp. Eleven forty, tonight.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "labels": [
+    {
+     "text": "11:40 PM",
+     "x": 540,
+     "y": 260,
+     "size": 90,
+     "at": 1.4,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "living",
+   "say": "It's only nine.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "stand",
+     "x": 190,
+     "y": 0,
+     "size": 1.0,
+     "face": 1,
+     "enter": "end+0.5"
+    },
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 520,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end+0.1",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 1.9,
+   "sfx": [
+    [
+     "sting",
+     "end+0.5"
+    ]
+   ],
+   "light": "dim",
+   "blackout": "end+1.6",
+   "still": "end+1.0"
+  }
+ ]
+}

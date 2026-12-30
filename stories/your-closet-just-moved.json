@@ -1,0 +1,143 @@
+{
+ "slug": "your-closet-just-moved",
+ "title": "My closet moves one inch closer every night #shorts",
+ "voice": "bf_emma",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "closet",
+   "say": "My landlord sent me the listing photos. In his, my closet is on the far wall.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "closet",
+   "say": "In my room, it's right beside the bed.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": -1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "closet",
+   "say": "So I started measuring. Every morning, it was one inch closer.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "reach",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "closet",
+   "say": "I pushed it back. It was warm.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "reach",
+     "x": 470,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       1.2,
+       "back"
+      ],
+      [
+       "end",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "set": "dorm",
+   "say": "Last night I set an alarm for every hour.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "light": "dim"
+  },
+  {
+   "set": "dorm",
+   "say": "At four, I woke up, and it was gone. Just an empty wall.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "situp",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "light": "dim"
+  },
+  {
+   "set": "black",
+   "say": "I reached for the lamp. And I felt coats.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "reach",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.1",
+       "scared"
+      ]
+     ],
+     "lit": 0.4
+    }
+   ],
+   "gap": 1.9,
+   "sfx": [
+    [
+     "creak",
+     "end+0.2"
+    ],
+    [
+     "bang",
+     "end+1.3"
+    ]
+   ],
+   "still": "end+0.5"
+  }
+ ]
+}

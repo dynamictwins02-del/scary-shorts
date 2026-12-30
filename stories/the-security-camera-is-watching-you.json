@@ -1,0 +1,155 @@
+{
+ "slug": "the-security-camera-is-watching-you",
+ "title": "My pet camera keeps turning to look at a blank wall #shorts",
+ "voice": "af_bella",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "desk",
+   "say": "I bought a pet camera, so I could watch my cat from work.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "type",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "living",
+   "say": "I turned it left. It turned itself back.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 0,
+     "y": 0,
+     "size": 0.01,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "cctv": "PET CAM",
+   "cam": "shake"
+  },
+  {
+   "set": "desk",
+   "say": "It kept staring at the same blank wall. So I turned on the microphone, and said hello.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "type",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "living",
+   "say": "My cat looked up. Not at the camera.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 0,
+     "y": 0,
+     "size": 0.01,
+     "face": 1
+    }
+   ],
+   "gap": 0.4,
+   "cctv": "PET CAM"
+  },
+  {
+   "set": "living",
+   "say": "Above it.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "reachout",
+     "x": 870,
+     "y": -230,
+     "size": 0.7,
+     "face": -1
+    }
+   ],
+   "gap": 0.8,
+   "sfx": [
+    [
+     "static",
+     0.0
+    ]
+   ],
+   "cctv": "PET CAM",
+   "light": "flicker"
+  },
+  {
+   "set": "desk",
+   "say": "Then the app sent me a notification.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "msgs": [
+    [
+     "them",
+     "2 people are viewing this camera"
+    ]
+   ],
+   "sfx": [
+    [
+     "buzz",
+     0.8
+    ]
+   ],
+   "pop": 0.8
+  },
+  {
+   "set": "living",
+   "say": "One was me. The other was already in the room.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "walk",
+     "x": 900,
+     "y": 0,
+     "size": 0.9,
+     "face": -1,
+     "then": [
+      [
+       "end+0.8",
+       "loom"
+      ]
+     ],
+     "to_x": 600,
+     "to_size": 1.35,
+     "until": "end+1"
+    }
+   ],
+   "gap": 1.8,
+   "sfx": [
+    [
+     "sting",
+     "end+0.6"
+    ]
+   ],
+   "cctv": "PET CAM",
+   "blackout": "end+1.5",
+   "still": "end+0.9"
+  }
+ ]
+}

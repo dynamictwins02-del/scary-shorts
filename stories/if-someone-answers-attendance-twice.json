@@ -1,0 +1,245 @@
+{
+ "slug": "if-someone-answers-attendance-twice",
+ "title": "A substitute teacher's note: if someone answers twice, leave #shorts",
+ "voice": "bm_george",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "classroom",
+   "say": "I'm a substitute teacher. The note on the desk had one line.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 300,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "classroom",
+   "say": "If someone answers attendance twice, leave.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 300,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "labels": [
+    {
+     "text": "IF SOMEONE\nANSWERS TWICE\nLEAVE",
+     "x": 540,
+     "y": 560,
+     "size": 74,
+     "at": 0.3,
+     "color": [
+      235,
+      232,
+      220
+     ]
+    }
+   ]
+  },
+  {
+   "set": "classroom",
+   "say": "I thought it was a prank. Adams? Here. Baker? Here.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "x": 300,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    },
+    {
+     "who": "other",
+     "do": "stand",
+     "x": 600,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    },
+    {
+     "who": "friend",
+     "do": "stand",
+     "x": 760,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    },
+    {
+     "who": "other",
+     "do": "stand",
+     "x": 920,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "classroom",
+   "say": "Miller? Here.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "x": 300,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    },
+    {
+     "who": "other",
+     "do": "stand",
+     "x": 600,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    },
+    {
+     "who": "friend",
+     "do": "wave",
+     "x": 760,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    },
+    {
+     "who": "other",
+     "do": "stand",
+     "x": 920,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "classroom",
+   "say": "Here.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 300,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    },
+    {
+     "who": "other",
+     "do": "stand",
+     "x": 600,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    },
+    {
+     "who": "friend",
+     "do": "look",
+     "x": 760,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    },
+    {
+     "who": "other",
+     "do": "look",
+     "x": 920,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    }
+   ],
+   "gap": 1.0,
+   "light": "dim",
+   "voice": "bf_emma"
+  },
+  {
+   "set": "hall",
+   "say": "I closed the book. I picked up my bag. I walked out.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "walk",
+     "x": 540,
+     "y": 90,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "steps",
+     0.2
+    ]
+   ]
+  },
+  {
+   "set": "hall",
+   "say": "Down the hall, the principal called my name. And I said, here.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "x": 540,
+     "y": 90,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end",
+       "stand"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "set": "hall",
+   "say": "So did something behind me.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 400,
+     "y": 40,
+     "size": 0.98,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 640,
+     "y": 100,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.7,
+   "sfx": [
+    [
+     "sting",
+     "end-0.1"
+    ]
+   ],
+   "light": "flicker",
+   "blackout": "end+1.4",
+   "still": "end+0.7"
+  }
+ ]
+}

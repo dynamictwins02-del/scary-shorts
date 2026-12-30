@@ -1,0 +1,203 @@
+{
+ "slug": "you-keep-waking-up-at-333",
+ "title": "A sleep study filmed me at 3:33 a.m. #shorts",
+ "voice": "af_heart",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "dorm",
+   "say": "I kept waking up at three thirty three. So I joined a sleep study.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "situp",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "3:33",
+     "x": 540,
+     "y": 260,
+     "size": 120,
+     "at": 1.2,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "hall",
+   "say": "After a week, the nurse said, you've never woken up. Not once.",
+   "cast": [
+    {
+     "who": "friend",
+     "do": "talk",
+     "x": 640,
+     "y": 90,
+     "size": 0.8,
+     "face": -1
+    },
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 400,
+     "y": 90,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "dorm",
+   "say": "She showed me the tape. I sleep right through.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "cctv": "BED 4  03:32"
+  },
+  {
+   "set": "dorm",
+   "say": "But at three thirty three, someone sits up. Out of me.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "situp",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1,
+     "enter": "end-0.9"
+    }
+   ],
+   "gap": 0.8,
+   "sfx": [
+    [
+     "static",
+     "end-1.0"
+    ]
+   ],
+   "cctv": "BED 4  03:33"
+  },
+  {
+   "set": "dorm",
+   "say": "It walks to the camera. It fixes its hair. It practices my smile.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "walk",
+     "x": 560,
+     "y": 0,
+     "size": 0.7,
+     "face": 1,
+     "then": [
+      [
+       1.8,
+       "loom"
+      ]
+     ],
+     "to_size": 1.2,
+     "to_x": 660,
+     "until": "end"
+    }
+   ],
+   "gap": 0.35,
+   "cctv": "BED 4  03:33"
+  },
+  {
+   "set": "hall",
+   "say": "I looked up at the nurse. She'd stepped back.",
+   "cast": [
+    {
+     "who": "friend",
+     "do": "back",
+     "x": 600,
+     "y": 90,
+     "size": 0.8,
+     "face": -1,
+     "to_x": 720
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 400,
+     "y": 90,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       0.8,
+       "stand"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "hall",
+   "say": "She asked, which one am I talking to?",
+   "cast": [
+    {
+     "who": "friend",
+     "do": "scared",
+     "x": 760,
+     "y": 90,
+     "size": 0.8,
+     "face": -1
+    },
+    {
+     "who": "copy",
+     "do": "stand",
+     "x": 400,
+     "y": 90,
+     "size": 0.8,
+     "face": 1,
+     "to_size": 0.95
+    }
+   ],
+   "gap": 1.7,
+   "sfx": [
+    [
+     "sting",
+     "end-0.1"
+    ]
+   ],
+   "light": "flicker",
+   "blackout": "end+1.4",
+   "still": "end+0.7"
+  }
+ ]
+}

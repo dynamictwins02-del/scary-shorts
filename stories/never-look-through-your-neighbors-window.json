@@ -1,0 +1,165 @@
+{
+ "slug": "never-look-through-your-neighbors-window",
+ "title": "I looked in my neighbor's window and saw my apartment #shorts",
+ "voice": "bf_emma",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "dorm",
+   "say": "My neighbor's window faces mine. In two years, her curtains have never been open.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 620,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "building",
+   "say": "Tonight, they were.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 0,
+     "y": 0,
+     "size": 0.01,
+     "face": 1
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "set": "building",
+   "say": "I shouldn't have looked. It was the same couch. The same lamp. The same crooked picture.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 0,
+     "y": 0,
+     "size": 0.01,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "building",
+   "say": "It was my apartment. And I was in it, looking out.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 540,
+     "y": -120,
+     "size": 0.8,
+     "face": 1,
+     "clip": [
+      325,
+      445,
+      755,
+      1015
+     ]
+    }
+   ],
+   "gap": 0.6,
+   "sfx": [
+    [
+     "heart",
+     1.0
+    ]
+   ]
+  },
+  {
+   "set": "building",
+   "say": "I waved. She didn't wave back.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 540,
+     "y": -120,
+     "size": 0.8,
+     "face": 1,
+     "clip": [
+      325,
+      445,
+      755,
+      1015
+     ]
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "building",
+   "say": "She pointed. Behind me.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "point",
+     "x": 470,
+     "y": -120,
+     "size": 0.8,
+     "face": 1,
+     "clip": [
+      325,
+      445,
+      755,
+      1015
+     ]
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "set": "building",
+   "say": "And then I saw what was behind her.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 640,
+     "y": -120,
+     "size": 0.82,
+     "face": -1,
+     "clip": [
+      325,
+      445,
+      755,
+      1015
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "x": 440,
+     "y": -120,
+     "size": 0.8,
+     "face": 1,
+     "clip": [
+      325,
+      445,
+      755,
+      1015
+     ]
+    }
+   ],
+   "gap": 1.7,
+   "sfx": [
+    [
+     "sting",
+     "end-0.2"
+    ]
+   ],
+   "blackout": "end+1.4",
+   "still": "end+0.7"
+  }
+ ]
+}

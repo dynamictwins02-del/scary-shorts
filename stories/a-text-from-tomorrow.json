@@ -1,0 +1,199 @@
+{
+ "slug": "a-text-from-tomorrow",
+ "title": "I got a text from my own number, dated tomorrow #shorts",
+ "voice": "af_bella",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "lobby",
+   "say": "I got a text from my own number. It was dated tomorrow.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 500,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "msgs": [
+    [
+     "them",
+     "don't take the stairs"
+    ]
+   ],
+   "sfx": [
+    [
+     "buzz",
+     0.2
+    ]
+   ],
+   "pop": 2.2
+  },
+  {
+   "set": "stairs",
+   "say": "Don't take the stairs. So I didn't.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 230,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "light": "dim"
+  },
+  {
+   "set": "elevator",
+   "say": "I got in the elevator instead. And my phone buzzed again.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "buzz",
+     "end-0.5"
+    ]
+   ]
+  },
+  {
+   "set": "elevator",
+   "say": "Also me. Also tomorrow.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "msgs": [
+    [
+     "them",
+     "don't listen to that"
+    ],
+    [
+     "them",
+     "it has my phone"
+    ]
+   ],
+   "pop": 0.9
+  },
+  {
+   "set": "elevator",
+   "say": "I pressed every button. The elevator kept going down.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "reach",
+     "x": 700,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "-9",
+     "x": 540,
+     "y": 258,
+     "size": 60,
+     "at": 1.2,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ],
+   "light": "flicker"
+  },
+  {
+   "set": "elevatoropen",
+   "say": "The doors opened. One last text.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 300,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "sfx": [
+    [
+     "creak",
+     0.0
+    ]
+   ]
+  },
+  {
+   "set": "elevatoropen",
+   "say": "See you yesterday.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 560,
+     "y": -60,
+     "size": 0.8,
+     "face": -1,
+     "to_size": 1.0,
+     "clip": [
+      250,
+      340,
+      830,
+      1240
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 280,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.7,
+   "msgs": [
+    [
+     "them",
+     "see you yesterday"
+    ]
+   ],
+   "sfx": [
+    [
+     "buzz",
+     0.0
+    ],
+    [
+     "sting",
+     "end"
+    ]
+   ],
+   "pop": 0.1,
+   "blackout": "end+1.4",
+   "still": "end+0.7"
+  }
+ ]
+}

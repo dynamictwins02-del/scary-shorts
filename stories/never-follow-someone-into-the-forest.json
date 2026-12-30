@@ -1,0 +1,159 @@
+{
+ "slug": "never-follow-someone-into-the-forest",
+ "title": "Search and rescue rule: never follow the one walking away #shorts",
+ "voice": "am_fenrir",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "woods",
+   "say": "I do search and rescue. If you see someone walking into the trees, don't follow them.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "walk",
+     "x": 560,
+     "y": -60,
+     "size": 0.5,
+     "face": 1,
+     "to_x": 650
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "woods",
+   "say": "They always wear what the missing person was wearing.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "woods",
+   "say": "Tonight we were looking for a red jacket.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "msgs": [
+    [
+     "them",
+     "MISSING: red jacket"
+    ]
+   ],
+   "pop": 0.8
+  },
+  {
+   "set": "woods",
+   "say": "I saw it. Forty feet ahead. I yelled, stop!",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "walk",
+     "x": 680,
+     "y": -60,
+     "size": 0.45,
+     "face": 1,
+     "to_x": 730
+    },
+    {
+     "who": "hero",
+     "do": "point",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "woods",
+   "say": "It stopped. It turned around. It looked so relieved to see me.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "wave",
+     "x": 720,
+     "y": -60,
+     "size": 0.5,
+     "face": -1
+    },
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "woods",
+   "say": "Then I looked down at my own jacket.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.0,
+   "sfx": [
+    [
+     "heart",
+     0.8
+    ]
+   ]
+  },
+  {
+   "set": "woods",
+   "say": "And my radio said. Day nine. Still no sign of him.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_size": 0.45,
+     "to_y": -80
+    }
+   ],
+   "gap": 1.6,
+   "sfx": [
+    [
+     "static",
+     0.4
+    ],
+    [
+     "static",
+     "end+0.3"
+    ]
+   ],
+   "light": "dim",
+   "cam": "pull",
+   "blackout": "end+1.3"
+  }
+ ]
+}

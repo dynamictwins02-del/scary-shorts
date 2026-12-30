@@ -49,6 +49,8 @@ LOOK={ # body, torso, outline, head, eyes
  'hero':((232,226,214),(196,52,48),(12,12,16),(240,234,222),(18,18,22)),
  'friend':((232,226,214),(66,128,176),(12,12,16),(240,234,222),(18,18,22)),
  'other':((232,226,214),(206,160,66),(12,12,16),(240,234,222),(18,18,22)),
+ 'copy':((232,226,214),(196,52,48),(12,12,16),(240,234,222),(0,0,0)),
+ 'shade':((14,16,22),(14,16,22),(14,16,22),(14,16,22),(14,16,22)),
  'it':((5,5,7),(5,5,7),(74,82,104),(5,5,7),(250,250,240))}
 def draw(img,who,p,x,y,size,face,lit=1.):
     """x,y = feet position in pixels, size 1 = 860 px tall"""
@@ -82,6 +84,8 @@ def draw(img,who,p,x,y,size,face,lit=1.):
     if who!='it': line((sh,limbs['aL'][1]),tor,int(w*1.1))
     cv2.circle(img,q(hd),int(r*16),hc,-1,cv2.LINE_AA,4)
     if who=='friend': line((hd+np.array([-face*.075*U,-.05*U]),hd+np.array([-face*.135*U,.0]),hd+np.array([-face*.125*U,.08*U])),tuple(c*lit for c in(92,58,40)),int(w*.9))
+    if who=='shade': return
+    if who=='copy': p=dict(p,mouth='grin',eyes='open')
     # face, turned with the head
     tl=math.radians(face*(p['lean'] if abs(p['lean'])>60 else p['head']))
     R=np.array([[math.cos(tl),-math.sin(tl)],[math.sin(tl),math.cos(tl)]])
@@ -89,7 +93,7 @@ def draw(img,who,p,x,y,size,face,lit=1.):
     c=face*p['look']*.32 if p['look']>=0 else face*p['look']*.38
     c+=face*.12
     er=.135 if p['eyes']=='open' else .19
-    if who=='it': er=.17
+    if who in('it','copy'): er=.17 if who=='it' else .2
     for s in(-.3,.3):
         z=F(c+s,-.08)
         if p['eyes']=='shut' and who!='it': line((F(c+s-.13,-.05),F(c+s+.13,-.05)),ec,max(2,int(w*.22)))
@@ -209,4 +213,84 @@ def car_front(img,t):
     cv2.line(img,(505,950+b),(505,1215+b),e,4,cv2.LINE_AA)
     for x in(260,840): cv2.circle(img,(x,1235),98,(10,10,12),-1,cv2.LINE_AA);cv2.circle(img,(x,1235),48,(84,86,94),-1,cv2.LINE_AA)
     cv2.ellipse(img,(1010,1030+b),(26,36),0,0,360,(255,236,180),-1,cv2.LINE_AA)
+def s_elevator(op=0):
+    im,d=new((58,60,66));d.rectangle((0,1240,W,H),fill=(34,32,36));d.rectangle((0,0,W,150),fill=(40,42,46));d.rectangle((330,40,750,96),fill=(255,250,226))
+    for x in(40,960): d.rectangle((x,170,x+80,1240),fill=(50,52,58))
+    d.rectangle((230,320,850,1240),fill=(38,40,45))
+    if op: d.rectangle((250,340,830,1240),fill=(8,8,11))
+    else:
+        d.rectangle((250,340,536,1240),fill=(92,96,104));d.rectangle((544,340,830,1240),fill=(92,96,104));d.rectangle((536,340,544,1240),fill=(20,20,24))
+    d.rectangle((430,215,650,300),fill=(14,10,12));d.rectangle((890,640,945,900),fill=(28,30,34))
+    for i in range(5): d.ellipse((906,660+i*46,930,684+i*46),fill=(210,170,90))
+    return A(blur(im,1.2))*(.35+.75*glow(540,620,620,800))
+def s_elevatoropen(): return s_elevator(1)
+def s_bus():
+    im,d=new((46,50,60));d.rectangle((0,1250,W,H),fill=(28,28,33));d.rectangle((0,0,W,210),fill=(60,64,74))
+    for x in(100,620): d.rectangle((x,120,x+360,150),fill=(240,244,236))
+    for x in(20,380,740): d.rounded_rectangle((x,400,x+320,820),26,fill=(12,15,28));d.ellipse((x+210,520,x+240,550),fill=(214,170,90))
+    for x in(60,330,600,870): d.rounded_rectangle((x,900,x+56,1180),20,fill=(38,62,104));d.rounded_rectangle((x,1130,x+200,1180),18,fill=(46,74,122));d.rectangle((x+30,1180,x+50,1290),fill=(30,30,34));d.rectangle((x+150,1180,x+170,1290),fill=(30,30,34))
+    for x in(300,840): d.rectangle((x,210,x+14,1290),fill=(170,150,70))
+    return A(blur(im,1.2))*(.4+.7*glow(540,600,700,800))
+def s_classroom():
+    im,d=room((62,62,56),(44,38,36));d.rectangle((110,330,970,800),fill=(96,70,48));d.rectangle((130,350,950,780),fill=(28,48,42));d.rectangle((110,800,970,822),fill=(110,82,56))
+    d.ellipse((490,190,590,290),fill=(214,210,196));d.line((540,240,540,205),fill=(20,20,20),width=6);d.line((540,240,566,252),fill=(20,20,20),width=6)
+    for x in(40,400,760): d.rectangle((x,1080,x+270,1104),fill=(120,88,58));d.rectangle((x+14,1104,x+28,1290),fill=(60,60,66));d.rectangle((x+240,1104,x+254,1290),fill=(60,60,66))
+    return A(blur(im,1.2))*(.35+.65*glow(540,640,640,760))
+def s_closet():
+    im,d=room((44,42,58),(30,27,33));d.rectangle((520,400,1010,1240),fill=(84,78,84));d.rectangle((540,420,990,1240),fill=(5,5,8))
+    d.rectangle((540,420,680,1240),fill=(112,104,104));d.rectangle((850,420,990,1240),fill=(112,104,104))
+    for x in(552,862):
+        for y in range(450,1220,34): d.rectangle((x,y,x+116,y+20),fill=(94,88,90))
+    d.rectangle((60,400,230,640),fill=(60,66,60));return A(blur(im,1.2))*(.42+.7*glow(420,820,600,720))
+def s_shower():
+    a=s_bathroom_wall();return a
+def s_bathroom_wall():
+    im,d=room((62,76,78),(42,46,50))
+    for x in range(0,W,108): d.line((x,0,x,1230),fill=(50,62,64),width=4)
+    for y in range(0,1230,108): d.line((0,y,W,y),fill=(50,62,64),width=4)
+    d.rectangle((400,330,1060,348),fill=(170,174,174));d.rectangle((420,348,1050,1110),fill=(150,164,160))
+    for x in range(420,1050,42): d.line((x,348,x-6,1110),fill=(126,142,140),width=9)
+    d.rounded_rectangle((390,1100,1075,1285),40,fill=(188,194,192));return A(blur(im,1.4))*(.4+.75*glow(730,740,600,700))
+def s_guard():
+    im,d=room((30,33,40),(24,23,27))
+    for r in range(2):
+        for c in range(2):
+            x=560+c*235;y=440+r*200;d.rectangle((x,y,x+220,y+180),fill=(12,12,15));d.rectangle((x+10,y+10,x+210,y+165),fill=(46,72,66));d.polygon([(x+10,y+165),(x+90,y+80),(x+130,y+80),(x+210,y+165)],fill=(62,92,84))
+    d.rectangle((540,1010,1050,1036),fill=(82,72,66))
+    for x in(560,1010): d.rectangle((x,1036,x+22,1290),fill=(52,48,48))
+    d.rectangle((330,1092,480,1112),fill=(48,50,58));d.rectangle((330,860,346,1290),fill=(40,42,50));d.rectangle((464,1112,480,1290),fill=(40,42,50))
+    return A(blur(im,1.2))*(.5+.5*glow(780,700,560,600))+glow(780,700,330,300)*np.float32([12,34,28])
+def s_garage():
+    im,d=new((44,45,48));d.rectangle((0,1150,W,H),fill=(36,36,39));d.rectangle((0,0,W,260),fill=(30,31,34))
+    for x in(90,520,950): d.rectangle((x-50,200,x+50,1200),fill=(66,67,70));d.rectangle((x-50,980,x+50,1040),fill=(150,122,50))
+    for x in(200,640): d.rectangle((x,214,x+240,236),fill=(236,246,232))
+    for x in(180,470,760): d.line((x,1160,x-120,1700),fill=(120,118,104),width=10)
+    return A(blur(im,1.4))*(.25+.85*glow(420,700,560,800))
+def s_lobby():
+    im,d=room((66,50,44),(38,28,28));d.rectangle((300,400,800,780),fill=(48,32,28))
+    for r in range(4):
+        for c in range(6): x=316+c*80;y=414+r*90;d.rectangle((x,y,x+66,y+74),fill=(22,15,14));d.ellipse((x+26,y+30,x+40,y+44),fill=(190,150,70))
+    d.rectangle((90,440,210,600),fill=(120,96,54));d.rectangle((104,454,196,586),fill=(36,44,52));d.ellipse((880,440,1000,560),fill=(226,218,196));d.line((940,500,940,456),fill=(20,20,20),width=7);d.line((940,500,966,516),fill=(20,20,20),width=7)
+    return A(blur(im,1.2))*(.4+.75*glow(540,760,600,640))
+def s_living():
+    im,d=room((48,44,50),(36,28,28));window(d,80,360,220,320)
+    d.rounded_rectangle((330,960,800,1230),40,fill=(70,84,74));d.rounded_rectangle((310,1130,820,1250),34,fill=(84,100,88));d.rectangle((350,1250,376,1290),fill=(30,24,24));d.rectangle((760,1250,786,1290),fill=(30,24,24))
+    d.rectangle((930,760,940,1290),fill=(60,54,50));d.polygon([(880,770),(990,770),(966,640),(904,640)],fill=(240,206,140));d.rectangle((480,460,720,640),fill=(70,56,50));d.rectangle((496,476,704,624),fill=(88,104,112))
+    return A(blur(im,1.2))*(.4+.4*glow(500,900,700,700))+glow(935,780,330,380)*np.float32([70,52,26])
+def s_building():
+    im,d=new((40,30,32))
+    for r in range(0,H,46):
+        for x in range(-60,W,120): d.rectangle((x+(r//46%2)*60,r,x+112+(r//46%2)*60,r+40),fill=(50,36,36))
+    for x,y in((40,120),(780,120),(40,1330),(780,1330)): d.rectangle((x,y,x+260,y+330),fill=(14,16,24))
+    d.rectangle((300,420,780,1040),fill=(90,84,80));d.rectangle((325,445,755,1015),fill=(214,170,96));d.rectangle((280,1040,800,1066),fill=(110,102,96))
+    return A(blur(im,1.2))*(.35+.8*glow(540,740,520,620))
+def s_aptdoor():
+    im,d=room((58,60,54),(40,32,34));d.rectangle((560,430,960,1240),fill=(44,40,38));d.rectangle((584,454,936,1240),fill=(54,72,66))
+    for q in((620,700,900,900),(620,940,900,1190)): d.rectangle(q,fill=(44,60,55))
+    d.ellipse((600,900,636,936),fill=(206,176,112));a=A(blur(im,1.2))*(.45+.7*glow(620,820,600,700));a[1232:1242,584:936]=(255,206,130);return a
+def lobby_front(img,t):
+    cv2.rectangle(img,(110,985),(970,1290),(74,48,38),-1);cv2.rectangle(img,(90,960),(990,1000),(120,84,60),-1)
+    for x in(140,420,700): cv2.rectangle(img,(x,1040),(x+240,1250),(60,38,31),-1)
+    cv2.rectangle(img,(790,905),(900,960),(24,24,28),-1);cv2.rectangle(img,(776,882),(914,908),(34,34,40),-1);cv2.ellipse(img,(230,960),(38,28),0,180,360,(200,166,84),-1,cv2.LINE_AA)
+FRONT={'car':lambda i,t:car_front(i,t),'lobby':lobby_front}
 SETS={k[2:]:v for k,v in list(globals().items()) if k.startswith('s_')}

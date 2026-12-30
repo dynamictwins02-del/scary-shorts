@@ -1,0 +1,194 @@
+{
+ "slug": "never-open-the-door-at-1111",
+ "title": "RAs tell every freshman: don't open your door at 11:11 #shorts",
+ "voice": "am_michael",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "hall",
+   "say": "I'm an R.A. I tell every freshman the same thing. Don't open your door at eleven eleven.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "talk",
+     "x": 540,
+     "y": 90,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "labels": [
+    {
+     "text": "11:11",
+     "x": 540,
+     "y": 1560,
+     "size": 1,
+     "at": 0,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "hall",
+   "say": "Because every night, something knocks. One knock. Every door. All at once.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 540,
+     "y": 90,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "sfx": [
+    [
+     "bang",
+     "end-0.2"
+    ]
+   ],
+   "light": "flicker"
+  },
+  {
+   "set": "door",
+   "say": "There are eighteen doors on my floor. I always count eighteen knocks.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "door",
+   "say": "Last night, I counted nineteen.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.0,
+   "sfx": [
+    [
+     "bang",
+     "end+0.2"
+    ]
+   ],
+   "labels": [
+    {
+     "text": "19",
+     "x": 820,
+     "y": 350,
+     "size": 110,
+     "at": "end-0.6",
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "door",
+   "say": "I checked the whole hall. I counted the doors again. Eighteen.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "creep",
+     "x": 300,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 520
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "closet",
+   "say": "Then I remembered. My closet has a door.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "stand",
+     "x": 330,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.1",
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 1.2,
+   "sfx": [
+    [
+     "heart",
+     "end-0.4"
+    ]
+   ]
+  },
+  {
+   "set": "closet",
+   "say": "It wasn't knocking to get in.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 765,
+     "y": -30,
+     "size": 0.95,
+     "face": -1,
+     "clip": [
+      680,
+      420,
+      850,
+      1240
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 300,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.8,
+   "sfx": [
+    [
+     "creak",
+     0.2
+    ],
+    [
+     "sting",
+     "end+0.2"
+    ]
+   ],
+   "light": "dim",
+   "blackout": "end+1.5",
+   "still": "end+0.8"
+  }
+ ]
+}

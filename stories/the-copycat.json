@@ -1,0 +1,195 @@
+{
+ "slug": "the-copycat",
+ "title": "The Copycat learns one thing about you every night #shorts",
+ "voice": "bf_emma",
+ "speed": 1.0,
+ "beats": [
+  {
+   "set": "door",
+   "say": "The Copycat learns one thing a night. First, it learned my knock.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "knock",
+     "x": 560,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 2.4,
+   "sfx": [
+    [
+     "knock",
+     "end"
+    ]
+   ],
+   "labels": [
+    {
+     "text": "THE COPYCAT",
+     "x": 540,
+     "y": 260,
+     "size": 76,
+     "at": 0,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "hall",
+   "say": "Night two, my laugh.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "talk",
+     "x": 540,
+     "y": 90,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "light": "dim"
+  },
+  {
+   "set": "hall",
+   "say": "Night three, the way I walk.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "walk",
+     "x": 420,
+     "y": 90,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 600
+    }
+   ],
+   "gap": 0.5,
+   "sfx": [
+    [
+     "steps",
+     0.0
+    ]
+   ],
+   "light": "flicker"
+  },
+  {
+   "set": "door",
+   "say": "My roommate texted me. Why do you keep standing outside my door?",
+   "cast": [
+    {
+     "who": "friend",
+     "do": "phone",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "msgs": [
+    [
+     "me",
+     "why do you keep standing outside my door?"
+    ]
+   ],
+   "sfx": [
+    [
+     "buzz",
+     0.6
+    ]
+   ],
+   "pop": 0.6
+  },
+  {
+   "set": "bus",
+   "say": "I wrote back. I moved out in August.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 400,
+     "y": 0,
+     "size": 0.72,
+     "face": 1
+    }
+   ],
+   "gap": 1.0,
+   "msgs": [
+    [
+     "them",
+     "why do you keep standing outside my door?"
+    ],
+    [
+     "me",
+     "i moved out in august"
+    ]
+   ],
+   "pop": 0.9
+  },
+  {
+   "set": "door",
+   "say": "She didn't answer for a long time. Then she sent me one text.",
+   "cast": [
+    {
+     "who": "friend",
+     "do": "scared",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "light": "dim"
+  },
+  {
+   "set": "door",
+   "say": "It's okay. I let you in.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "loom",
+     "x": 560,
+     "y": 0,
+     "size": 0.95,
+     "face": -1
+    },
+    {
+     "who": "friend",
+     "do": "back",
+     "x": 420,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.8,
+   "msgs": [
+    [
+     "them",
+     "it's okay. i let you in"
+    ]
+   ],
+   "sfx": [
+    [
+     "buzz",
+     0.0
+    ],
+    [
+     "sting",
+     "end+0.1"
+    ]
+   ],
+   "pop": 0.1,
+   "blackout": "end+1.5",
+   "still": "end+0.8",
+   "voice": "af_bella"
+  }
+ ]
+}
