@@ -39,5 +39,426 @@
   ],
   "youtube_id": "4XwnWUxIXug",
   "privacy": "private"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "someone-is-in-your-house",
+  "title": "My thermostat says 2 people are home. I live alone. #shorts",
+  "premise": "My thermostat app shows how many people are home. Tonight, it said two.",
+  "twist": "So who's the one?",
+  "sets": [
+   "building",
+   "closet",
+   "living",
+   "street"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "never-enter-the-elevator-alone",
+  "title": "Hospital janitors have a rule about elevator B #shorts",
+  "premise": "I clean a hospital at night. Rule one. Never ride the elevator alone.",
+  "twist": "And I felt them all, breathe out.",
+  "sets": [
+   "elevator",
+   "hall"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "your-closet-just-moved",
+  "title": "My closet moves one inch closer every night #shorts",
+  "premise": "My landlord sent me the listing photos. In his, my closet is on the far wall.",
+  "twist": "I reached for the lamp. And I felt coats.",
+  "sets": [
+   "black",
+   "closet",
+   "dorm"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "the-security-camera-is-watching-you",
+  "title": "My pet camera keeps turning to look at a blank wall #shorts",
+  "premise": "I bought a pet camera, so I could watch my cat from work.",
+  "twist": "One was me. The other was already in the room.",
+  "sets": [
+   "desk",
+   "living"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "never-answer-your-own-voice",
+  "title": "Fire lookouts are told never to answer this radio call #shorts",
+  "premise": "I work in a fire lookout. Alone. Forty miles from anyone.",
+  "twist": "Hello? Is anyone there?",
+  "sets": [
+   "black",
+   "desk",
+   "woods"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "dont-look-behind-the-shower-curtain",
+  "title": "I clean rental houses. One has a strange note. #shorts",
+  "premise": "I clean vacation rentals. One house comes with a note.",
+  "twist": "It was behind her.",
+  "sets": [
+   "aptdoor",
+   "shower"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "the-last-bus",
+  "title": "The campus shuttle driver asked if my friend was getting off too #shorts",
+  "premise": "The last campus shuttle leaves at one fifteen. I'm always the only rider.",
+  "twist": "I hate that driver.",
+  "sets": [
+   "bus",
+   "street"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "the-night-guard",
+  "title": "I guard 412 mannequins. Tonight I counted 411. #shorts",
+  "premise": "I guard a mannequin warehouse. Four hundred and twelve of them.",
+  "twist": "So did they.",
+  "sets": [
+   "garage",
+   "guard"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "the-babysitter",
+  "title": "The baby monitor has a second channel #shorts",
+  "premise": "I was babysitting for a new family. The baby monitor had two channels.",
+  "twist": "I wasn't waving anymore.",
+  "sets": [
+   "dorm",
+   "living"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "the-empty-classroom",
+  "title": "I erase the same chalkboard every night in a locked classroom #shorts",
+  "premise": "I'm a school janitor. Room two fourteen has been locked since before I started.",
+  "twist": "And the ink on my name tag was gone.",
+  "sets": [
+   "classroom",
+   "hall"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "your-reflection-is-delayed",
+  "title": "I edit videos, so I noticed my reflection has lag #shorts",
+  "premise": "I edit videos for a living. So I notice lag.",
+  "twist": "And mine followed.",
+  "sets": [
+   "bathroom",
+   "desk"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "you-keep-waking-up-at-333",
+  "title": "A sleep study filmed me at 3:33 a.m. #shorts",
+  "premise": "I kept waking up at three thirty three. So I joined a sleep study.",
+  "twist": "She asked, which one am I talking to?",
+  "sets": [
+   "dorm",
+   "hall"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "your-shadow-is-missing",
+  "title": "I count my shadows on the walk home. Tonight there were 2. #shorts",
+  "premise": "There are eleven street lights between my job and my house.",
+  "twist": "I don't have fingers that long.",
+  "sets": [
+   "street"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "a-text-from-tomorrow",
+  "title": "I got a text from my own number, dated tomorrow #shorts",
+  "premise": "I got a text from my own number. It was dated tomorrow.",
+  "twist": "See you yesterday.",
+  "sets": [
+   "elevator",
+   "elevatoropen",
+   "lobby",
+   "stairs"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "the-last-person-awake",
+  "title": "One viewer never leaves my 24-hour study stream #shorts",
+  "premise": "I run a late night study stream. By four a.m., there's always one viewer left.",
+  "twist": "Then they typed. Oh no. My alarm.",
+  "sets": [
+   "desk"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "your-camera-caught-something",
+  "title": "My trail camera took 5 photos. The last one was inside. #shorts",
+  "premise": "I put up a trail camera behind my cabin. For deer.",
+  "twist": "It's only nine.",
+  "sets": [
+   "dorm",
+   "living",
+   "woods"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "the-man-in-apartment-0",
+  "title": "I deliver food to apartment 0. It always orders for one. #shorts",
+  "premise": "I deliver food at night. My best tipper lives in apartment zero.",
+  "twist": "There were no other doors in the hallway anymore.",
+  "sets": [
+   "aptdoor",
+   "hall",
+   "street"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "the-voice-in-your-head",
+  "title": "My earbuds read me a text I never got #shorts",
+  "premise": "My earbuds read my texts to me, on the ride home.",
+  "twist": "Everyone on the bus was looking at me. Every mouth was moving.",
+  "sets": [
+   "bus"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "someone-is-watching-you-sleep",
+  "title": "My snoring app recorded 42 clips. I listened to all of them. #shorts",
+  "premise": "I have an app that records me when I snore. Last night, forty two clips.",
+  "twist": "Then I heard it answer.",
+  "sets": [
+   "desk",
+   "dorm"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "you-werent-alone-in-your-room",
+  "title": "My robot vacuum mapped my bedroom. It marked 4 feet. #shorts",
+  "premise": "My robot vacuum makes a map of everything it bumps into.",
+  "twist": "Two of them were mine.",
+  "sets": [
+   "closet",
+   "desk",
+   "dorm",
+   "living"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "never-check-camera-13",
+  "title": "We have 12 cameras. Never check camera 13. #shorts",
+  "premise": "I watch the cameras at a storage facility. There are twelve.",
+  "twist": "He sat down. And I felt the chair sink.",
+  "sets": [
+   "guard"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "never-count-the-children-after-midnight",
+  "title": "Camp counselors never count the kids after midnight #shorts",
+  "premise": "I'm a camp counselor. There are twelve kids in my cabin.",
+  "twist": "And the last kid whispered. Can you please take me home?",
+  "sets": [
+   "dorm",
+   "living",
+   "woods"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "never-answer-the-hotel-phone-after-2-am",
+  "title": "Never answer the front desk phone after 2 a.m. #shorts",
+  "premise": "I work the night desk at a hotel. Never answer the phone after two a.m.",
+  "twist": "He said, sorry. I'm early.",
+  "sets": [
+   "lobby"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "never-look-through-your-neighbors-window",
+  "title": "I looked in my neighbor's window and saw my apartment #shorts",
+  "premise": "My neighbor's window faces mine. In two years, her curtains have never been open.",
+  "twist": "And then I saw what was behind her.",
+  "sets": [
+   "building",
+   "dorm"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "if-you-hear-footsteps-matching-yours",
+  "title": "Nurses learn this rule before they use the tunnel #shorts",
+  "premise": "There's a tunnel under our hospital. Every new nurse learns one rule.",
+  "twist": "It laughed first.",
+  "sets": [
+   "hall"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "never-sit-in-the-empty-front-seat",
+  "title": "I drive rideshare at night. Nobody sits up front. #shorts",
+  "premise": "I drive rideshare at night. I only have one rule. Nobody sits up front.",
+  "twist": "It said, thank you. I couldn't see your face from up there.",
+  "sets": [
+   "car"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "if-someone-answers-attendance-twice",
+  "title": "A substitute teacher's note: if someone answers twice, leave #shorts",
+  "premise": "I'm a substitute teacher. The note on the desk had one line.",
+  "twist": "So did something behind me.",
+  "sets": [
+   "classroom",
+   "hall"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "never-open-the-door-at-1111",
+  "title": "RAs tell every freshman: don't open your door at 11:11 #shorts",
+  "premise": "I'm an R.A. I tell every freshman the same thing. Don't open your door at eleven eleven.",
+  "twist": "It wasn't knocking to get in.",
+  "sets": [
+   "closet",
+   "door",
+   "hall"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "never-follow-someone-into-the-forest",
+  "title": "Search and rescue rule: never follow the one walking away #shorts",
+  "premise": "I do search and rescue. If you see someone walking into the trees, don't follow them.",
+  "twist": "And my radio said. Day nine. Still no sign of him.",
+  "sets": [
+   "woods"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "never-look-behind-you",
+  "title": "At my coffee shop, never turn around if you hear your name #shorts",
+  "premise": "I call out names all day at a coffee shop. Anna. Marcus. Lee.",
+  "twist": "Behind me, I heard my coworker say. Yeah?",
+  "sets": [
+   "lobby"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "the-copycat",
+  "title": "The Copycat learns one thing about you every night #shorts",
+  "premise": "The Copycat learns one thing a night. First, it learned my knock.",
+  "twist": "It's okay. I let you in.",
+  "sets": [
+   "bus",
+   "door",
+   "hall"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "the-hallway-man",
+  "title": "The Hallway Man always stands at the far end of your hall #shorts",
+  "premise": "The Hallway Man always stands at the far end of your hallway. That's all he does.",
+  "twist": "But he still has to stand at the end of it.",
+  "sets": [
+   "dorm",
+   "hall",
+   "living"
+  ],
+  "privacy": "private",
+  "note": "upload status is in batch1.json"
  }
 ]
