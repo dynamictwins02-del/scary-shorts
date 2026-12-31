@@ -1,0 +1,319 @@
+{
+ "slug": "do-not-remove-from-building",
+ "title": "The library book described me reading it #shorts",
+ "voice": "af_bella",
+ "speed": 0.95,
+ "beats": [
+  {
+   "set": "library",
+   "cast": [
+    {
+     "who": "book",
+     "do": "stand",
+     "x": 720,
+     "y": 20,
+     "size": 0.8,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "walk",
+     "x": 130,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 520,
+     "until": "end-0.8",
+     "then": [
+      [
+       "end-0.8",
+       "look"
+      ],
+      [
+       "end-0.1",
+       "stand"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "steps",
+     0.1
+    ]
+   ],
+   "say": "I close the campus library alone. Tonight, someone left a book on the floor.",
+   "gap": 0.3
+  },
+  {
+   "set": "library",
+   "cast": [
+    {
+     "who": "book",
+     "do": "stand",
+     "x": 720,
+     "y": 20,
+     "size": 0.8,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "crouch",
+     "x": 500,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "labels": [
+    {
+     "text": "DO NOT REMOVE\nFROM BUILDING",
+     "x": 540,
+     "y": 330,
+     "size": 76,
+     "at": 0.7,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ],
+   "say": "It was stamped, do not remove from building.",
+   "gap": 0.45
+  },
+  {
+   "set": "library",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "read",
+     "x": 500,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "say": "I opened it. It was about a girl in a red shirt, closing a library.",
+   "gap": 0.35
+  },
+  {
+   "set": "stairs",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "creep",
+     "x": 150,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 270,
+     "until": 1.6,
+     "then": [
+      [
+       1.6,
+       "look"
+      ]
+     ]
+    }
+   ],
+   "say": "She checks the stairs, it said. She checks them twice. I had.",
+   "sfx": [
+    [
+     "creak",
+     1.6
+    ]
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "library",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "read",
+     "x": 500,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.7",
+       "readup"
+      ]
+     ]
+    }
+   ],
+   "say": "Next page. She reads this line. And then, she looks up.",
+   "gap": 0.4
+  },
+  {
+   "set": "library",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "readup",
+     "x": 500,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_size": 0.7
+    }
+   ],
+   "cam": "pull",
+   "light": "dim",
+   "say": "I looked up. Nobody. Just shelves.",
+   "sfx": [
+    [
+     "heart",
+     1.2
+    ]
+   ],
+   "gap": 0.6
+  },
+  {
+   "set": "library",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "read",
+     "x": 500,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-0.5",
+       "readscared"
+      ]
+     ]
+    }
+   ],
+   "light": "flicker",
+   "labels": [
+    {
+     "text": "I'm standing very still\nso she won't see me",
+     "x": 540,
+     "y": 330,
+     "size": 70,
+     "at": 1.9,
+     "color": [
+      238,
+      230,
+      205
+     ]
+    }
+   ],
+   "say": "Then the story changed. It said, I'm standing very still, so she won't see me.",
+   "gap": 0.8
+  },
+  {
+   "set": "stairs",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "runbook",
+     "x": 800,
+     "y": -410,
+     "size": 0.8,
+     "face": -1,
+     "to_x": 370,
+     "to_y": 0,
+     "until": "end"
+    }
+   ],
+   "cam": "shake",
+   "say": "I ran. Down the stairs. Out the front door.",
+   "sfx": [
+    [
+     "steps",
+     0.0
+    ],
+    [
+     "bang",
+     "end+0.0"
+    ]
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "runbook",
+     "x": 150,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "to_x": 560,
+     "until": 1.5,
+     "then": [
+      [
+       1.5,
+       "readup"
+      ],
+      [
+       "end-1.0",
+       "read"
+      ]
+     ]
+    }
+   ],
+   "say": "I only stopped under the street light. I was still holding the book.",
+   "gap": 0.5
+  },
+  {
+   "set": "street",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 300,
+     "y": 20,
+     "size": 1.12,
+     "face": 1,
+     "enter": "end+0.1"
+    },
+    {
+     "who": "hero",
+     "do": "read",
+     "x": 640,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end+0.5",
+       "readscared"
+      ]
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "thank you for\ncarrying me out",
+     "x": 540,
+     "y": 250,
+     "size": 76,
+     "at": 1.4,
+     "color": [
+      238,
+      230,
+      205
+     ]
+    }
+   ],
+   "say": "There was one new line. Thank you, for carrying me out.",
+   "sfx": [
+    [
+     "sting",
+     "end+0.1"
+    ]
+   ],
+   "gap": 2.0,
+   "blackout": "end+1.6",
+   "still": "end+0.9"
+  }
+ ]
+}

@@ -36,6 +36,10 @@ def a_crawl(t): a=S(t,.8);return P(lean=82,aL=(12+26*a,2+20*a),aR=(12-26*a,2-20*
 def a_reachout(t): k=ease(t/1.8);return P(lean=12*k,aL=(84*k,92*k),aR=(74*k,86*k),mouth='grin')
 def a_fall(t): k=ease(t/.55);return P(lean=-86*k,lL=(20+66*k,88*k),lR=(-6+88*k,80*k),aL=(150*k,165*k),aR=(130*k,140*k),eyes='wide',mouth='open')
 def a_back(t): p=gait(-t,.55,18,34,8,-7,60);p['eyes']='wide';p['mouth']='open';return p
+def a_read(t): return P(lean=4+S(t,.25),aL=(30,104+2*S(t,.3)),aR=(20,100),head=18,look=.6,phone=2)
+def a_readup(t): k=ease((t-.1)/.5);p=a_read(t);p.update(head=18-26*k,look=.6-1.4*k,eyes='wide');return p
+def a_readscared(t): p=a_read(t);p.update(lean=-6+1.4*S(t,9),eyes='wide',mouth='open',dx=.004*S(t,11));return p
+def a_runbook(t): p=a_run(t);p.update(aL=(38,112),phone=2);return p
 ACTS={k[2:]:v for k,v in list(globals().items()) if k.startswith('a_')}
 def mix(p,q,k):
     o={}
@@ -52,8 +56,16 @@ LOOK={ # body, torso, outline, head, eyes
  'copy':((232,226,214),(196,52,48),(12,12,16),(240,234,222),(0,0,0)),
  'shade':((14,16,22),(14,16,22),(14,16,22),(14,16,22),(14,16,22)),
  'it':((5,5,7),(5,5,7),(74,82,104),(5,5,7),(250,250,240))}
+def book(img,x,y,U,face,lit=1.):
+    """open book; x,y = bottom of the spine"""
+    k=lambda pts:np.array([(int(x+a*U),int(y+b*U)) for a,b in pts],np.int32)
+    for s in(-1,1):
+        cv2.fillPoly(img,[k([(0,.008),(s*.118,-.03),(s*.118,-.118),(0,-.08)])],tuple(c*lit for c in(112,34,34)),cv2.LINE_AA)
+        cv2.fillPoly(img,[k([(0,-.006),(s*.104,-.04),(s*.104,-.122),(0,-.088)])],tuple(c*lit for c in(236,226,196)),cv2.LINE_AA)
+        for j in range(3): a=k([(s*.018,-.024-j*.019),(s*.088,-.047-j*.019)]);cv2.line(img,tuple(map(int,a[0])),tuple(map(int,a[1])),(120,108,92),max(1,int(.005*U)),cv2.LINE_AA)
 def draw(img,who,p,x,y,size,face,lit=1.):
     """x,y = feet position in pixels, size 1 = 860 px tall"""
+    if who=='book': return book(img,x,y,860*size,face,lit)
     U=860*size;body,tor,edge,hc,ec=[tuple(float(c)*lit for c in q) for q in LOOK[who]]
     if who=='it': edge=LOOK[who][2]; ec=LOOK[who][4]
     v=lambda a,l:np.array([face*math.sin(math.radians(a)),math.cos(math.radians(a))])*l*U
@@ -110,6 +122,7 @@ def draw(img,who,p,x,y,size,face,lit=1.):
     elif m in('smile','grin'):
         n=.5 if m=='grin' else .24
         line([F(c+n*math.cos(a),.18+n*.75*math.sin(a)) for a in np.linspace(.25,math.pi-.25,12)],ec,max(2,int(w*.2)))
+    if p['phone']>1.5: h=limbs['aL'][2]+o;return book(img,h[0]+face*.03*U,h[1]+.02*U,U,face,lit)
     if p['phone']>.5:
         h=limbs['aL'][2];a=face*.035*U
         cv2.rectangle(img,tuple(int(k) for k in(h+o-[.022*U,.075*U])),tuple(int(k) for k in(h+o+[.022*U,.02*U])),(150,205,255),-1,cv2.LINE_AA)
