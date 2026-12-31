@@ -475,5 +475,16 @@
   "youtube_id": null,
   "privacy": "private",
   "note": "not uploaded yet: Zapier throttled both upload tries on 2026-12-30"
+ },
+ {
+  "date": "2026-12-31",
+  "slug": "house-40",
+  "title": "Everyone in my town crosses the street before this house",
+  "premise": "Everyone crosses the street to avoid one house. A boy walks past it.",
+  "twist": "the next day everyone crosses the street to avoid him, and the light comes on in his own house",
+  "sets": [
+   "street"
+  ],
+  "made_with": "Higgsfield, by the owner"
  }
 ]
