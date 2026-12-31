@@ -460,5 +460,20 @@
   ],
   "privacy": "private",
   "note": "upload status is in batch1.json"
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "do-not-remove-from-building",
+  "title": "The library book described me reading it #shorts",
+  "premise": "A library book stamped 'do not remove from building' describes the girl who is reading it, then its narrator says it is hiding from her.",
+  "twist": "she runs outside still holding the book, and it thanks her for carrying it out",
+  "sets": [
+   "library",
+   "stairs",
+   "street"
+  ],
+  "youtube_id": null,
+  "privacy": "private",
+  "note": "not uploaded yet: Zapier throttled both upload tries on 2026-12-30"
  }
 ]
