@@ -27,5 +27,7 @@ Beat: `set`, `cast`, `say`, `gap` (seconds of silence after speech), and optiona
 See `stories/the-knock.json` for a full example.
 
 ## Captions
-- YouTube description: teaser, then "Original fiction, made with AI narration.", then three hashtags.
-- TikTok caption: teaser, then "Original fiction.", then hashtags. Do not mention AI narration in the caption; TikTok's own AI-generated label is used for that and is switched on by the owner when posting.
+Always use popular horror hashtags, five per post, then swap in one that fits the story.
+- YouTube description: teaser, then "Original fiction, made with AI narration.", then #shorts #horror #scary #scarystories #horrorshorts
+- TikTok caption: teaser, then "Original fiction.", then #horror #horrortok #scary #scarystories #creepy. Do not mention AI narration in the caption; TikTok's own AI-generated label is used for that and is switched on by the owner when posting.
+- Facebook: teaser, then "Original fiction, made with AI narration.", then #horror #scary #creepy #scarystories #reels
