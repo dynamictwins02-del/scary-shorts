@@ -2,7 +2,7 @@
  "slug": "never-sit-in-the-empty-front-seat",
  "title": "I drive rideshare at night. Nobody sits up front. #shorts",
  "voice": "am_fenrir",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "car",
@@ -79,7 +79,29 @@
   },
   {
    "set": "car",
-   "say": "So I buckle it. The light goes off. We drive.",
+   "say": "So I buckle it. And the belt pulls tight. Around something.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 620,
+     "y": -95,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "sfx": [
+    [
+     "creak",
+     1.4
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "car",
+   "say": "Some nights the window fogs up on that side. Some nights, it hums along to the radio.",
    "cast": [
     {
      "who": "hero",
@@ -90,15 +112,22 @@
      "face": 1
     }
    ],
-   "gap": 0.4
+   "gap": 0.4,
+   "sfx": [
+    [
+     "breath",
+     0.8
+    ]
+   ],
+   "light": "dim"
   },
   {
    "set": "car",
-   "say": "Last night a passenger got in the front, before I could stop her.",
+   "say": "Last night a passenger jumped in the front, before I could stop her. She said, why is this seat so wet?",
    "cast": [
     {
      "who": "hero",
-     "do": "drive",
+     "do": "look",
      "x": 620,
      "y": -95,
      "size": 0.62,
@@ -113,15 +142,15 @@
      "face": -1
     }
    ],
-   "gap": 0.4
+   "gap": 0.6
   },
   {
    "set": "car",
-   "say": "The light came on again. For the back seat.",
+   "say": "Nothing happened. I dropped her off. I was alone again. And the light came back on.",
    "cast": [
     {
      "who": "hero",
-     "do": "look",
+     "do": "drive",
      "x": 620,
      "y": -95,
      "size": 0.62,
@@ -132,7 +161,42 @@
    "sfx": [
     [
      "buzz",
-     0.4
+     "end-0.4"
+    ]
+   ],
+   "labels": [
+    {
+     "text": "FASTEN SEATBELT",
+     "x": 540,
+     "y": 330,
+     "size": 58,
+     "at": "end-0.4",
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "set": "car",
+   "say": "But not for the front seat. For the one behind me.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 620,
+     "y": -95,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "sfx": [
+    [
+     "riser",
+     "end-2.0"
     ]
    ],
    "labels": [
@@ -148,11 +212,13 @@
       60
      ]
     }
-   ]
+   ],
+   "light": "dim",
+   "cam": "zoom"
   },
   {
    "set": "car",
-   "say": "It said, thank you. I couldn't see your face from up there.",
+   "say": "Thank you. I couldn't see your face, from up there.",
    "cast": [
     {
      "who": "it",
@@ -177,7 +243,7 @@
      "face": 1
     }
    ],
-   "gap": 1.7,
+   "gap": 1.8,
    "sfx": [
     [
      "sting",
@@ -185,8 +251,10 @@
     ]
    ],
    "light": "flicker",
-   "blackout": "end+1.4",
-   "still": "end+0.7"
+   "speed": 0.8,
+   "blackout": "end+1.5",
+   "still": "end+0.7",
+   "voice": "bm_george"
   }
  ]
 }

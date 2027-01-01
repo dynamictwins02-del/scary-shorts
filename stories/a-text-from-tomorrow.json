@@ -2,7 +2,7 @@
  "slug": "a-text-from-tomorrow",
  "title": "I got a text from my own number, dated tomorrow #shorts",
  "voice": "af_bella",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "lobby",
@@ -34,7 +34,7 @@
   },
   {
    "set": "stairs",
-   "say": "Don't take the stairs. So I didn't.",
+   "say": "I looked into the stairwell. The lights were off. And something was breathing, about one floor down.",
    "cast": [
     {
      "who": "hero",
@@ -45,12 +45,18 @@
      "face": 1
     }
    ],
-   "gap": 0.35,
+   "gap": 0.7,
+   "sfx": [
+    [
+     "breath",
+     2.2
+    ]
+   ],
    "light": "dim"
   },
   {
    "set": "elevator",
-   "say": "I got in the elevator instead. And my phone buzzed again.",
+   "say": "So I took the elevator. The doors closed. And my phone buzzed again.",
    "cast": [
     {
      "who": "hero",
@@ -82,7 +88,7 @@
      "face": 1
     }
    ],
-   "gap": 0.9,
+   "gap": 1.3,
    "msgs": [
     [
      "them",
@@ -97,7 +103,7 @@
   },
   {
    "set": "elevator",
-   "say": "I pressed every button. The elevator kept going down.",
+   "say": "I pressed every button. It kept going down. Past the lobby. Past the basement.",
    "cast": [
     {
      "who": "hero",
@@ -126,8 +132,45 @@
    "light": "flicker"
   },
   {
+   "set": "elevator",
+   "say": "My ears popped. The walls were wet. And the speaker was playing my own voice, counting floors.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "sfx": [
+    [
+     "static",
+     1.8
+    ]
+   ],
+   "labels": [
+    {
+     "text": "-41",
+     "x": 540,
+     "y": 258,
+     "size": 60,
+     "at": 0,
+     "color": [
+      235,
+      70,
+      60
+     ]
+    }
+   ],
+   "light": "dim",
+   "cam": "zoom"
+  },
+  {
    "set": "elevatoropen",
-   "say": "The doors opened. One last text.",
+   "say": "Then it stopped. The doors opened, onto nothing. Just black.",
    "cast": [
     {
      "who": "hero",
@@ -138,7 +181,7 @@
      "face": 1
     }
    ],
-   "gap": 0.5,
+   "gap": 0.8,
    "sfx": [
     [
      "creak",
@@ -148,22 +191,22 @@
   },
   {
    "set": "elevatoropen",
-   "say": "See you yesterday.",
+   "say": "Something in there was holding a phone. Same case. Same crack in the screen.",
    "cast": [
     {
      "who": "it",
-     "do": "loom",
-     "x": 560,
+     "do": "phone",
+     "x": 540,
      "y": -60,
-     "size": 0.8,
+     "size": 0.7,
      "face": -1,
-     "to_size": 1.0,
      "clip": [
       250,
       340,
       830,
       1240
-     ]
+     ],
+     "enter": 0.8
     },
     {
      "who": "hero",
@@ -174,7 +217,80 @@
      "face": 1
     }
    ],
-   "gap": 1.7,
+   "gap": 0.7,
+   "sfx": [
+    [
+     "heart",
+     1.6
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "elevatoropen",
+   "say": "I watched it type. And mine buzzed.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "phone",
+     "x": 540,
+     "y": -60,
+     "size": 0.75,
+     "face": -1,
+     "clip": [
+      250,
+      340,
+      830,
+      1240
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 270,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.0,
+   "sfx": [
+    [
+     "buzz",
+     "end"
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "elevatoropen",
+   "say": "See you yesterday.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 560,
+     "y": -60,
+     "size": 0.85,
+     "face": -1,
+     "to_size": 1.05,
+     "clip": [
+      250,
+      340,
+      830,
+      1240
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 260,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.8,
    "msgs": [
     [
      "them",
@@ -183,17 +299,15 @@
    ],
    "sfx": [
     [
-     "buzz",
-     0.0
-    ],
-    [
      "sting",
      "end"
     ]
    ],
    "pop": 0.1,
-   "blackout": "end+1.4",
-   "still": "end+0.7"
+   "speed": 0.8,
+   "blackout": "end+1.5",
+   "still": "end+0.7",
+   "voice": "bm_george"
   }
  ]
 }

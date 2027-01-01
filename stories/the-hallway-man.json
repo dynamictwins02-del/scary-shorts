@@ -2,7 +2,7 @@
  "slug": "the-hallway-man",
  "title": "The Hallway Man always stands at the far end of your hall #shorts",
  "voice": "bm_george",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "hall",
@@ -17,21 +17,31 @@
      "face": 1
     }
    ],
-   "gap": 0.35,
-   "labels": [
+   "gap": 0.35
+  },
+  {
+   "set": "hall",
+   "say": "He doesn't blink. He doesn't knock. He just waits for you to get up for a glass of water.",
+   "cast": [
     {
-     "text": "THE HALLWAY MAN",
+     "who": "it",
+     "do": "stand",
      "x": 540,
-     "y": 500,
-     "size": 1,
-     "at": 0,
-     "color": [
-      235,
-      70,
-      60
-     ]
+     "y": -290,
+     "size": 0.3,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "creep",
+     "x": 420,
+     "y": 110,
+     "size": 0.8,
+     "face": 1
     }
-   ]
+   ],
+   "gap": 0.35,
+   "light": "dim"
   },
   {
    "set": "hall",
@@ -67,14 +77,15 @@
      "y": -200,
      "size": 0.45,
      "face": 1,
-     "to_size": 0.6
+     "to_size": 0.65
     }
    ],
-   "gap": 0.7
+   "gap": 0.8,
+   "light": "flicker"
   },
   {
    "set": "living",
-   "say": "I learned that in a one bedroom. He was nine feet away.",
+   "say": "I learned that in a one bedroom. He was nine feet away. I could hear his teeth.",
    "cast": [
     {
      "who": "it",
@@ -93,12 +104,18 @@
      "face": 1
     }
    ],
-   "gap": 0.35,
+   "gap": 0.6,
+   "sfx": [
+    [
+     "scratch",
+     "end-0.8"
+    ]
+   ],
    "light": "dim"
   },
   {
    "set": "dorm",
-   "say": "So last week, I moved. I got the cheapest place I could find.",
+   "say": "So last week, I moved. A studio. No hallway at all. I thought that was the trick.",
    "cast": [
     {
      "who": "hero",
@@ -114,26 +131,56 @@
   },
   {
    "set": "dorm",
-   "say": "A studio. No hallway at all. I thought that was the trick.",
+   "say": "The first night was quiet. I slept with the lights on. Then around three, they went out.",
    "cast": [
     {
      "who": "hero",
-     "do": "sit",
-     "x": 470,
-     "y": 0,
-     "size": 0.75,
+     "do": "hide",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
      "face": 1
     }
    ],
-   "gap": 0.7
+   "gap": 0.9,
+   "sfx": [
+    [
+     "knock1",
+     "end"
+    ]
+   ],
+   "light": "flicker"
   },
   {
    "set": "dorm",
-   "say": "But he still has to stand at the end of it.",
+   "say": "I kept my eyes shut. And I did the math. No hallway. So where's the far end?",
    "cast": [
     {
      "who": "hero",
      "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "sfx": [
+    [
+     "breath",
+     1.6
+    ]
+   ],
+   "light": "dim",
+   "cam": "zoom"
+  },
+  {
+   "set": "dorm",
+   "say": "He still has to stand at the end of it.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "hide",
      "x": 380,
      "y": -205,
      "size": 0.62,
@@ -144,11 +191,11 @@
      "do": "loom",
      "x": 660,
      "y": 30,
-     "size": 1.45,
+     "size": 1.5,
      "face": -1
     }
    ],
-   "gap": 1.9,
+   "gap": 1.8,
    "sfx": [
     [
      "sting",
@@ -156,8 +203,9 @@
     ]
    ],
    "light": "dim",
-   "blackout": "end+1.6",
-   "still": "end+0.8"
+   "speed": 0.85,
+   "blackout": "end+1.5",
+   "still": "end+0.7"
   }
  ]
 }

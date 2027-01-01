@@ -2,7 +2,7 @@
  "slug": "your-camera-caught-something",
  "title": "My trail camera took 5 photos. The last one was inside. #shorts",
  "voice": "am_fenrir",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "woods",
@@ -21,37 +21,60 @@
   },
   {
    "set": "woods",
-   "say": "Photo one. Trees. Photo two. Trees.",
+   "say": "When I went to get it, there were no deer. No birds. No bugs. The whole woods had gone quiet.",
    "cast": [
     {
-     "who": "shade",
-     "do": "stand",
-     "x": 0,
+     "who": "hero",
+     "do": "look",
+     "x": 470,
      "y": 0,
-     "size": 0.01,
+     "size": 0.8,
      "face": 1
     }
    ],
    "gap": 0.35,
+   "light": "dim"
+  },
+  {
+   "set": "woods",
+   "say": "Photo one. Trees. Photo two. The same trees. But one of them had moved.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 700,
+     "y": -60,
+     "size": 0.9,
+     "face": 1,
+     "enter": 2.2
+    }
+   ],
+   "gap": 0.7,
    "cctv": "PHOTO 2",
    "cam": "still"
   },
   {
    "set": "woods",
-   "say": "Photo three. Something tall. Facing away.",
+   "say": "Photo three. It wasn't a tree. It was standing with its back to me. Taller than the branches.",
    "cast": [
     {
      "who": "shade",
      "do": "stand",
      "x": 620,
-     "y": -60,
-     "size": 1.0,
+     "y": -20,
+     "size": 1.25,
      "face": 1
     }
    ],
    "gap": 0.6,
+   "sfx": [
+    [
+     "heart",
+     1.5
+    ]
+   ],
    "cctv": "PHOTO 3",
-   "cam": "still"
+   "cam": "zoom"
   },
   {
    "set": "woods",
@@ -62,11 +85,11 @@
      "do": "loom",
      "x": 560,
      "y": 60,
-     "size": 1.45,
+     "size": 1.5,
      "face": 1
     }
    ],
-   "gap": 0.9,
+   "gap": 1.1,
    "sfx": [
     [
      "sting",
@@ -78,7 +101,7 @@
   },
   {
    "set": "dorm",
-   "say": "Photo five was me. In bed. Asleep.",
+   "say": "Photo five was me. In bed. Asleep. Taken from about a foot above my face.",
    "cast": [
     {
      "who": "hero",
@@ -89,15 +112,35 @@
      "face": 1
     }
    ],
-   "gap": 0.6,
+   "gap": 1.0,
    "sfx": [
     [
      "static",
      0.0
+    ],
+    [
+     "breath",
+     "end-1.0"
     ]
    ],
    "cctv": "PHOTO 5",
    "cam": "still"
+  },
+  {
+   "set": "dorm",
+   "say": "There was mud on my floor. And long wet handprints, all the way up the wall.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 470,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "light": "dim"
   },
   {
    "set": "living",
@@ -130,16 +173,21 @@
   },
   {
    "set": "living",
-   "say": "It's only nine.",
+   "say": "I looked at the clock. It's only nine.",
    "cast": [
     {
      "who": "it",
      "do": "stand",
      "x": 190,
-     "y": 0,
-     "size": 1.0,
+     "y": -410,
+     "size": 0.5,
      "face": 1,
-     "enter": "end+0.5"
+     "clip": [
+      80,
+      360,
+      300,
+      680
+     ]
     },
     {
      "who": "hero",
@@ -156,16 +204,51 @@
      ]
     }
    ],
-   "gap": 1.9,
+   "gap": 1.5,
    "sfx": [
     [
+     "riser",
+     "end-0.8"
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "living",
+   "say": "And right behind me, I heard the camera click.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 220,
+     "y": 0,
+     "size": 1.15,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 560,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.8,
+   "sfx": [
+    [
+     "knock1",
+     "end"
+    ],
+    [
      "sting",
-     "end+0.5"
+     "end+0.2"
     ]
    ],
    "light": "dim",
-   "blackout": "end+1.6",
-   "still": "end+1.0"
+   "speed": 0.87,
+   "blackout": "end+1.5",
+   "still": "end+0.7"
   }
  ]
 }

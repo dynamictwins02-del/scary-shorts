@@ -2,7 +2,7 @@
  "slug": "never-look-through-your-neighbors-window",
  "title": "I looked in my neighbor's window and saw my apartment #shorts",
  "voice": "bf_emma",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "dorm",
@@ -20,8 +20,30 @@
    "gap": 0.35
   },
   {
+   "set": "dorm",
+   "say": "But some nights, I could see them breathe. In, and out. Like something was pressed against them.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 560,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "sfx": [
+    [
+     "breath",
+     1.6
+    ]
+   ],
+   "light": "dim"
+  },
+  {
    "set": "building",
-   "say": "Tonight, they were.",
+   "say": "Tonight, they were open.",
    "cast": [
     {
      "who": "shade",
@@ -32,11 +54,11 @@
      "face": 1
     }
    ],
-   "gap": 0.6
+   "gap": 0.7
   },
   {
    "set": "building",
-   "say": "I shouldn't have looked. It was the same couch. The same lamp. The same crooked picture.",
+   "say": "It was the same couch as mine. The same lamp. The same crooked picture I keep meaning to fix.",
    "cast": [
     {
      "who": "shade",
@@ -68,7 +90,7 @@
      ]
     }
    ],
-   "gap": 0.6,
+   "gap": 0.8,
    "sfx": [
     [
      "heart",
@@ -78,11 +100,11 @@
   },
   {
    "set": "building",
-   "say": "I waved. She didn't wave back.",
+   "say": "I waved. She didn't wave back. She was crying. And she was shaking her head. No. No. No.",
    "cast": [
     {
      "who": "hero",
-     "do": "stand",
+     "do": "scared",
      "x": 540,
      "y": -120,
      "size": 0.8,
@@ -95,11 +117,53 @@
      ]
     }
    ],
-   "gap": 0.5
+   "gap": 0.5,
+   "cam": "zoom"
   },
   {
    "set": "building",
-   "say": "She pointed. Behind me.",
+   "say": "She wrote something on the glass, with her finger.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "reach",
+     "x": 500,
+     "y": -120,
+     "size": 0.8,
+     "face": 1,
+     "clip": [
+      325,
+      445,
+      755,
+      1015
+     ]
+    }
+   ],
+   "gap": 1.3,
+   "sfx": [
+    [
+     "scratch",
+     0.8
+    ]
+   ],
+   "labels": [
+    {
+     "text": "DON'T\nMOVE",
+     "x": 640,
+     "y": 930,
+     "size": 58,
+     "at": "end-0.4",
+     "color": [
+      120,
+      20,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "set": "building",
+   "say": "Then she pointed. Behind me.",
    "cast": [
     {
      "who": "hero",
@@ -116,18 +180,60 @@
      ]
     }
    ],
-   "gap": 0.8
+   "gap": 1.0,
+   "sfx": [
+    [
+     "riser",
+     0.0
+    ]
+   ],
+   "labels": [
+    {
+     "text": "DON'T\nMOVE",
+     "x": 640,
+     "y": 930,
+     "size": 58,
+     "at": 0,
+     "color": [
+      120,
+      20,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "set": "dorm",
+   "say": "I could feel it breathing on my neck. So I kept my eyes on her window.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 620,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "sfx": [
+    [
+     "breath",
+     0.6
+    ]
+   ],
+   "light": "dim"
   },
   {
    "set": "building",
-   "say": "And then I saw what was behind her.",
+   "say": "And that's when I saw what was behind her.",
    "cast": [
     {
      "who": "it",
      "do": "loom",
      "x": 640,
      "y": -120,
-     "size": 0.82,
+     "size": 0.85,
      "face": -1,
      "clip": [
       325,
@@ -138,8 +244,8 @@
     },
     {
      "who": "hero",
-     "do": "point",
-     "x": 440,
+     "do": "scared",
+     "x": 430,
      "y": -120,
      "size": 0.8,
      "face": 1,
@@ -151,14 +257,15 @@
      ]
     }
    ],
-   "gap": 1.7,
+   "gap": 1.8,
    "sfx": [
     [
      "sting",
      "end-0.2"
     ]
    ],
-   "blackout": "end+1.4",
+   "speed": 0.87,
+   "blackout": "end+1.5",
    "still": "end+0.7"
   }
  ]

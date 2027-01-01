@@ -2,11 +2,11 @@
  "slug": "the-babysitter",
  "title": "The baby monitor has a second channel #shorts",
  "voice": "af_bella",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "living",
-   "say": "I was babysitting for a new family. The baby monitor had two channels.",
+   "say": "I was babysitting for a new family. The monitor had two channels. The mother said, only use one.",
    "cast": [
     {
      "who": "hero",
@@ -37,6 +37,28 @@
   },
   {
    "set": "living",
+   "say": "By eleven, the house was making noises. Slow creaks. Right above me. I told myself it was the pipes.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "sfx": [
+    [
+     "creak",
+     1.8
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "living",
    "say": "I got bored. I switched to channel two.",
    "cast": [
     {
@@ -58,7 +80,7 @@
   },
   {
    "set": "living",
-   "say": "It was another babysitter, on another couch, watching a monitor.",
+   "say": "It was another babysitter. On another couch. Staring at a monitor.",
    "cast": [
     {
      "who": "hero",
@@ -75,7 +97,7 @@
   },
   {
    "set": "living",
-   "say": "I laughed, and I waved. She waved too.",
+   "say": "She had my sweater. She had my hair. I laughed, and I waved. She waved too.",
    "cast": [
     {
      "who": "hero",
@@ -92,28 +114,40 @@
      ]
     }
    ],
-   "gap": 0.7,
+   "gap": 0.6,
    "cctv": "CH 2",
    "cam": "still"
   },
   {
    "set": "living",
-   "say": "Then she kept waving.",
+   "say": "So there was a camera in the room with me. I put my hand down. I sat on it.",
    "cast": [
     {
      "who": "hero",
-     "do": "scared",
+     "do": "look",
      "x": 480,
      "y": 0,
      "size": 0.8,
-     "face": 1
+     "face": 1,
+     "then": [
+      [
+       "end-0.8",
+       "sit"
+      ]
+     ]
     }
    ],
-   "gap": 0.6
+   "gap": 0.7,
+   "sfx": [
+    [
+     "heart",
+     "end-0.8"
+    ]
+   ]
   },
   {
    "set": "living",
-   "say": "I wasn't waving anymore.",
+   "say": "She was still waving.",
    "cast": [
     {
      "who": "copy",
@@ -121,21 +155,86 @@
      "x": 480,
      "y": 0,
      "size": 0.8,
-     "face": 1,
-     "to_size": 1.25
+     "face": 1
     }
    ],
-   "gap": 1.7,
+   "gap": 1.0,
    "sfx": [
     [
-     "sting",
-     "end-0.1"
+     "static",
+     0.0
     ]
    ],
    "cctv": "CH 2",
-   "cam": "still",
-   "blackout": "end+1.4",
-   "still": "end+0.6"
+   "cam": "zoom",
+   "speed": 0.85
+  },
+  {
+   "set": "living",
+   "say": "Then she stopped. She looked past the camera. And she slowly pointed, at something behind me.",
+   "cast": [
+    {
+     "who": "copy",
+     "do": "stand",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       "end-1.6",
+       "point"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.8,
+   "sfx": [
+    [
+     "riser",
+     "end-1.8"
+    ]
+   ],
+   "cctv": "CH 2",
+   "cam": "zoom"
+  },
+  {
+   "set": "living",
+   "say": "And it felt like someone else, had just sat down on the couch.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "sit",
+     "x": 250,
+     "y": 0,
+     "size": 1.15,
+     "face": 1,
+     "enter": "end-1.0"
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 560,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.8,
+   "sfx": [
+    [
+     "creak",
+     "end-1.0"
+    ],
+    [
+     "sting",
+     "end+0.2"
+    ]
+   ],
+   "light": "dim",
+   "speed": 0.88,
+   "blackout": "end+1.5",
+   "still": "end+0.7"
   }
  ]
 }

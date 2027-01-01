@@ -2,11 +2,11 @@
  "slug": "you-keep-waking-up-at-333",
  "title": "A sleep study filmed me at 3:33 a.m. #shorts",
  "voice": "af_heart",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "dorm",
-   "say": "I kept waking up at three thirty three. So I joined a sleep study.",
+   "say": "I kept waking up at three thirty three. Every night. So I joined a sleep study.",
    "cast": [
     {
      "who": "hero",
@@ -34,6 +34,21 @@
    ]
   },
   {
+   "set": "dorm",
+   "say": "And every morning, my jaw was sore. Like I'd been smiling for hours.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 420,
+     "y": -60,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
    "set": "hall",
    "say": "After a week, the nurse said, you've never woken up. Not once.",
    "cast": [
@@ -58,7 +73,7 @@
   },
   {
    "set": "dorm",
-   "say": "She showed me the tape. I sleep right through.",
+   "say": "She showed me the tape. I sleep right through. I don't even turn over.",
    "cast": [
     {
      "who": "hero",
@@ -94,18 +109,22 @@
      "enter": "end-0.9"
     }
    ],
-   "gap": 0.8,
+   "gap": 1.0,
    "sfx": [
     [
      "static",
      "end-1.0"
+    ],
+    [
+     "creak",
+     "end-0.6"
     ]
    ],
    "cctv": "BED 4  03:33"
   },
   {
    "set": "dorm",
-   "say": "It walks to the camera. It fixes its hair. It practices my smile.",
+   "say": "It walks right up to the camera. It touches its face. And it practices my smile.",
    "cast": [
     {
      "who": "hero",
@@ -128,17 +147,79 @@
        "loom"
       ]
      ],
-     "to_size": 1.2,
+     "to_size": 1.25,
      "to_x": 660,
      "until": "end"
     }
    ],
-   "gap": 0.35,
+   "gap": 0.5,
    "cctv": "BED 4  03:33"
   },
   {
+   "set": "dorm",
+   "say": "Then it practices my voice. Hi. I'm fine. I slept great.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "talk",
+     "x": 660,
+     "y": 0,
+     "size": 1.25,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "sfx": [
+    [
+     "static",
+     1.6
+    ]
+   ],
+   "cctv": "BED 4  03:41",
+   "speed": 0.85
+  },
+  {
+   "set": "dorm",
+   "say": "On the last night, it stood over me until sunrise. And it never got back in.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 660,
+     "y": 20,
+     "size": 1.2,
+     "face": -1
+    }
+   ],
+   "gap": 0.9,
+   "sfx": [
+    [
+     "breath",
+     1.5
+    ]
+   ],
+   "cctv": "BED 4  05:58",
+   "cam": "zoom"
+  },
+  {
    "set": "hall",
-   "say": "I looked up at the nurse. She'd stepped back.",
+   "say": "I looked up at the nurse. She'd backed all the way to the door.",
    "cast": [
     {
      "who": "friend",
@@ -147,7 +228,7 @@
      "y": 90,
      "size": 0.8,
      "face": -1,
-     "to_x": 720
+     "to_x": 740
     },
     {
      "who": "hero",
@@ -168,7 +249,7 @@
   },
   {
    "set": "hall",
-   "say": "She asked, which one am I talking to?",
+   "say": "She asked, very softly. Which one am I talking to?",
    "cast": [
     {
      "who": "friend",
@@ -188,7 +269,7 @@
      "to_size": 0.95
     }
    ],
-   "gap": 1.7,
+   "gap": 1.8,
    "sfx": [
     [
      "sting",
@@ -196,7 +277,8 @@
     ]
    ],
    "light": "flicker",
-   "blackout": "end+1.4",
+   "speed": 0.85,
+   "blackout": "end+1.5",
    "still": "end+0.7"
   }
  ]

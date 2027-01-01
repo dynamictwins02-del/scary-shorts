@@ -171,6 +171,14 @@ def bubbles(msgs,dots=0):
     a=np.asarray(im).astype(np.float32);return a[...,:3],a[...,3:]/255
 VIG=1-.55*np.clip(np.hypot((AC._x-540)/900,(AC._y-900)/1250)-.35,0,1)[...,None]
 _sets={}
+x0_=lambda c:(c.get('x',0)*.0137)%1
+def lunge(b):
+    HT={'stand':.9,'loom':.9,'walk':.9,'reachout':.88,'sit':.68,'hide':-.02}
+    if 'blackout' not in b: return None
+    c=[c for c in b.get('cast',[]) if c['who']=='it' and c['do'] in HT and c.get('to_size',c.get('size',.8))>=(.45 if c['do']=='hide' else .6)]
+    if not c: return None
+    c=max(c,key=lambda c:c.get('to_size',c.get('size',.8)));s=c.get('to_size',c.get('size',.8))
+    return when(b['blackout'],b)-.5,c.get('to_x',c['x'])+(s*100*c.get('face',1) if c['do']=='reachout' else -420*s if c['do']=='hide' else 0),AC.FLOOR+c.get('to_y',c.get('y',0))-HT[c['do']]*860*s
 def stage(b):
     n=b['set']
     if n not in _sets: _sets[n]=np.clip(AC.SETS[n](),0,255).astype(np.uint8)
@@ -184,6 +192,7 @@ def stage(b):
     tl=[]
     for c in cast:
         tl.append([(0.,c['do'])]+[(when(t,b),a) for t,a in c.get('then',[])])
+    b['_lunge']=lunge(b)
     def f(t,dur):
         img=bg.copy()
         for c,L in zip(cast,tl):
@@ -191,6 +200,10 @@ def stage(b):
             if 'exit' in c and t>when(c['exit'],b): continue
             i=max(j for j,(q,_) in enumerate(L) if q<=t);q,act=L[i];p=AC.ACTS[act](t-q)
             if i and t-q<.22: p=AC.mix(AC.ACTS[L[i-1][1]](t-L[i-1][0]),p,AC.ease((t-q)/.22))
+            if c['who']=='it' and b.get('_lunge') and t>b['_lunge'][0]: p=dict(p,mouth='grin')
+            if c['who']=='it' and t>.5:  # sudden twitch of the head and arms
+                j=(t*.9+x0_(c))%1.55
+                if j<.16: p=dict(p,head=p['head']+(26 if j<.06 else -20 if j<.11 else 12),aL=(p['aL'][0]+5,p['aL'][1]-9))
             s0=when(c.get('from',0),b);s1=when(c.get('until',dur),b);k=min(1,max(0,(t-s0)/max(.01,s1-s0)))
             g=lambda a,z,dv: c.get(a,dv)+(c.get(z,c.get(a,dv))-c.get(a,dv))*k
             tgt=img.copy() if 'clip' in c else img
@@ -202,11 +215,17 @@ def stage(b):
         cam_=b.get('cam','push');u=t/dur;dx=dy=0;z=1.02+.05*u
         if cam_=='pull': z=1.09-.06*u
         if cam_=='still': z=1.02
+        if cam_=='zoom': z=1.02+.3*AC.ease(u)
         if cam_=='shake': dx=math.sin(t*41)*7;dy=math.sin(t*53)*5
         for q in b['_knocks']+b['_hits']:
             if 0<=t-q<.25: dx+=math.sin((t-q)*110)*14*(1-(t-q)/.25)
+        if b.get('_lunge'):  # the camera dives at the figure's face just before the cut
+            q0,fx,fy=b['_lunge'];k=min(1,max(0,(t-q0)/.42))**2.2
+            if k>0: z=z*(1+(3.6 if fy>AC.FLOOR-60 else 1.9)*k);dx+=k*z*(540-fx)+math.sin(t*90)*16*k;dy+=k*z*(930-fy)+math.sin(t*71)*16*k
         o=np.ascontiguousarray(cam(img,z,dx,dy).astype(np.float32)*VIG)
         L=b.get('light')
+        lk=min(1,max(0,(t-b['_lunge'][0])/.42)) if b.get('_lunge') else 0
+        if lk>0: L='lunge'; o*=(.6 if b.get('light')=='dim' else 1)*(1-lk)+1.25*lk
         if L=='flicker' and (t%1.9<.07 or .16<t%1.9<.22 or 1.1<t%1.9<1.15): o*=.22
         if L=='dim': o*=.6
         if b.get('cctv'):
@@ -254,6 +273,15 @@ def sfx(k):
         n=int(4*SR);t=np.arange(n)/SR;return 1.5*np.convolve(rng.normal(size=n),np.ones(60)/60,'same')*np.sin(np.pi*t/4)**2*(.7+.3*np.sin(2*np.pi*.6*t))
     if k=='static':
         n=int(.8*SR);return .12*rng.normal(size=n)*(rng.random(n//600+1).repeat(600)[:n]>.4)
+    if k=='breath':
+        n=int(3.2*SR);t=np.arange(n)/SR;nz=rng.normal(size=n);nz=np.convolve(nz,np.ones(6)/6,'same')-np.convolve(nz,np.ones(40)/40,'same')
+        return .5*nz*(np.clip(np.sin(2*np.pi*t/1.6),0,1)**1.5+.6*np.clip(-np.sin(2*np.pi*t/1.6),0,1)**2)*np.minimum(1,(3.2-t)/.3)
+    if k=='scratch':
+        n=int(1.8*SR);t=np.arange(n)/SR;nz=np.diff(rng.normal(size=n+1));g=np.clip(np.sin(2*np.pi*1.7*t),0,1)**.6*(.5+.5*np.sign(np.sin(2*np.pi*47*t+3*np.sin(9*t))))
+        return .13*np.convolve(nz,np.ones(3)/3,'same')*g
+    if k=='riser':
+        n=int(2.6*SR);t=np.arange(n)/SR;u=t/2.6;ph=2*np.pi*np.cumsum(90+260*u**2)/SR
+        return .2*u**2*(np.sin(ph)+.7*np.sin(ph*1.06)+.5*np.sin(ph*2.03))*np.minimum(1,(2.6-t)/.03)
     raise SystemExit('unknown sfx '+k)
 def drone(n):
     t=np.arange(n)/SR;rng=np.random.default_rng(1)
@@ -266,7 +294,7 @@ def main():
     k=Kokoro(HERE+'/models/kokoro-v1.0.onnx',HERE+'/models/voices-v1.0.bin')
     t0=0;V=[];caps=[];fx=[];beats=st['beats']
     for b in beats:
-        a,_=k.create(b['say'],voice=b.get('voice',st['voice']),speed=st['speed'],lang='en-us')
+        a,_=k.create(b['say'],voice=b.get('voice',st['voice']),speed=b.get('speed',st['speed']),lang='en-us')
         nz=np.where(np.abs(a)>.01)[0];a=a[max(0,nz[0]-600):nz[-1]+1800]
         lead=.35 if b.get('sfx') and b['sfx'][0][1]==0 else .08
         L=len(a)/SR;b['_t0']=t0;b['_end']=lead+L;b['_dur']=lead+L+b['gap'];b['_knocks']=[];b['_hits']=[]
@@ -279,6 +307,7 @@ def main():
                 q=b['_end']+.2 if not isinstance(at,str) and at<0 else when(at,b)
                 fx.append((t0+q,name))
                 if name=='bang': b['_hits'].append(q)
+        if 'set' in b and lunge(b): fx.append((t0+lunge(b)[0]+.1,'bang'));fx.append((t0+lunge(b)[0]-.1,'scratch'))
         words=b['say'].split();ch=[];cur=[]
         for w in words:
             cur.append(w)

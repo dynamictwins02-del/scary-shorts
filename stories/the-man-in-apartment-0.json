@@ -2,7 +2,7 @@
  "slug": "the-man-in-apartment-0",
  "title": "I deliver food to apartment 0. It always orders for one. #shorts",
  "voice": "am_michael",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "street",
@@ -22,12 +22,12 @@
   },
   {
    "set": "aptdoor",
-   "say": "There isn't supposed to be an apartment zero. But there's the door.",
+   "say": "There isn't supposed to be an apartment zero. But there's the door. And it's always warm.",
    "cast": [
     {
      "who": "hero",
-     "do": "stand",
-     "x": 360,
+     "do": "reach",
+     "x": 400,
      "y": 0,
      "size": 0.8,
      "face": 1
@@ -86,8 +86,42 @@
    "pop": 1.4
   },
   {
+   "set": "hall",
+   "say": "I always hear the door open behind me. Then something drags the bag inside. Slowly. Along the floor.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "stand",
+     "x": 540,
+     "y": -290,
+     "size": 0.3,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 340,
+     "y": 110,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "sfx": [
+    [
+     "creak",
+     1.0
+    ],
+    [
+     "scratch",
+     "end-1.0"
+    ]
+   ],
+   "light": "dim"
+  },
+  {
    "set": "aptdoor",
-   "say": "Tonight, the order was for two.",
+   "say": "Tonight, the order was for two. I was glad. I figured he'd finally made a friend.",
    "cast": [
     {
      "who": "hero",
@@ -98,7 +132,7 @@
      "face": 1
     }
    ],
-   "gap": 0.6,
+   "gap": 0.4,
    "msgs": [
     [
      "them",
@@ -108,7 +142,7 @@
    "sfx": [
     [
      "buzz",
-     0.6
+     0.8
     ]
    ],
    "labels": [
@@ -125,36 +159,7 @@
      ]
     }
    ],
-   "pop": 0.6
-  },
-  {
-   "set": "aptdoor",
-   "say": "I was glad. I figured he'd finally made a friend.",
-   "cast": [
-    {
-     "who": "hero",
-     "do": "talk",
-     "x": 400,
-     "y": 0,
-     "size": 0.8,
-     "face": 1
-    }
-   ],
-   "gap": 0.35,
-   "labels": [
-    {
-     "text": "0",
-     "x": 760,
-     "y": 580,
-     "size": 110,
-     "at": 0,
-     "color": [
-      235,
-      232,
-      220
-     ]
-    }
-   ]
+   "pop": 0.8
   },
   {
    "set": "aptdoor",
@@ -205,8 +210,77 @@
    "pop": "end"
   },
   {
+   "set": "aptdoor",
+   "say": "The door was already open. I could see a table. Two bowls. And a chair, with my name scratched into it.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 360,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "sfx": [
+    [
+     "creak",
+     0.0
+    ],
+    [
+     "scratch",
+     "end-0.8"
+    ]
+   ],
+   "labels": [
+    {
+     "text": "0",
+     "x": 760,
+     "y": 580,
+     "size": 110,
+     "at": 0,
+     "color": [
+      235,
+      232,
+      220
+     ]
+    }
+   ],
+   "light": "dim",
+   "cam": "zoom"
+  },
+  {
    "set": "hall",
-   "say": "There were no other doors in the hallway anymore.",
+   "say": "I turned around to run. There were no other doors in the hallway anymore.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "run",
+     "x": 540,
+     "y": 110,
+     "size": 0.8,
+     "face": 1,
+     "then": [
+      [
+       1.3,
+       "scared"
+      ]
+     ]
+    }
+   ],
+   "gap": 0.5,
+   "sfx": [
+    [
+     "riser",
+     "end-2.2"
+    ]
+   ],
+   "light": "flicker"
+  },
+  {
+   "set": "hall",
+   "say": "And behind me, a chair slid out from the table.",
    "cast": [
     {
      "who": "it",
@@ -215,7 +289,7 @@
      "y": -60,
      "size": 0.75,
      "face": 1,
-     "to_size": 1.0
+     "to_size": 1.05
     },
     {
      "who": "hero",
@@ -226,15 +300,20 @@
      "face": 1
     }
    ],
-   "gap": 1.7,
+   "gap": 1.8,
    "sfx": [
     [
+     "creak",
+     "end-0.4"
+    ],
+    [
      "sting",
-     "end-0.2"
+     "end+0.3"
     ]
    ],
    "light": "flicker",
-   "blackout": "end+1.4",
+   "speed": 0.88,
+   "blackout": "end+1.5",
    "still": "end+0.7"
   }
  ]

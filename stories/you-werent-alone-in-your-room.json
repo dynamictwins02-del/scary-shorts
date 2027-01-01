@@ -2,7 +2,7 @@
  "slug": "you-werent-alone-in-your-room",
  "title": "My robot vacuum mapped my bedroom. It marked 4 feet. #shorts",
  "voice": "af_bella",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "living",
@@ -50,11 +50,11 @@
   },
   {
    "set": "closet",
-   "say": "I checked. There's nothing by the wall.",
+   "say": "I checked. There was nothing there. But that spot on the floor was warm.",
    "cast": [
     {
      "who": "hero",
-     "do": "look",
+     "do": "crouch",
      "x": 360,
      "y": 0,
      "size": 0.8,
@@ -65,7 +65,7 @@
   },
   {
    "set": "desk",
-   "say": "The map updates every night. Every night, the ovals were closer to the bed.",
+   "say": "The map updates every night. And every night, the ovals were closer to my bed.",
    "cast": [
     {
      "who": "hero",
@@ -93,8 +93,38 @@
    ]
   },
   {
+   "set": "dorm",
+   "say": "Then I started hearing it. Two a.m. The vacuum, bumping into something. Backing up. Bumping it again.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "hide",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "sfx": [
+    [
+     "knock1",
+     2.2
+    ],
+    [
+     "knock1",
+     3.6
+    ],
+    [
+     "knock1",
+     5.0
+    ]
+   ],
+   "light": "dim"
+  },
+  {
    "set": "desk",
-   "say": "It took me a week to see it. They're feet.",
+   "say": "It took me a week to understand the shape. They weren't ovals. They were feet.",
    "cast": [
     {
      "who": "hero",
@@ -117,28 +147,13 @@
      "heart",
      "end-0.5"
     ]
-   ]
-  },
-  {
-   "set": "dorm",
-   "say": "This morning there were four, beside the bed.",
-   "cast": [
-    {
-     "who": "hero",
-     "do": "sit",
-     "x": 470,
-     "y": 0,
-     "size": 0.8,
-     "face": 1
-    }
    ],
-   "gap": 0.5,
    "labels": [
     {
-     "text": "0 0  0 0",
-     "x": 540,
-     "y": 1400,
-     "size": 1,
+     "text": "0 0",
+     "x": 250,
+     "y": 860,
+     "size": 90,
      "at": 0,
      "color": [
       235,
@@ -150,6 +165,63 @@
   },
   {
    "set": "dorm",
+   "say": "Last night I kept my eyes shut. I heard the vacuum bump. And I heard something, step politely out of the way.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "walk",
+     "x": 800,
+     "y": 20,
+     "size": 0.95,
+     "face": -1,
+     "to_x": 730
+    },
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "sfx": [
+    [
+     "knock1",
+     2.6
+    ],
+    [
+     "step",
+     "end-0.3"
+    ]
+   ],
+   "light": "dim",
+   "cam": "zoom"
+  },
+  {
+   "set": "dorm",
+   "say": "This morning, there were four feet, beside my bed.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 470,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "sfx": [
+    [
+     "riser",
+     "end-1.8"
+    ]
+   ]
+  },
+  {
+   "set": "dorm",
    "say": "Two of them were mine.",
    "cast": [
     {
@@ -157,7 +229,7 @@
      "do": "sit",
      "x": 250,
      "y": 0,
-     "size": 0.9,
+     "size": 0.95,
      "face": 1
     },
     {
@@ -169,7 +241,7 @@
      "face": 1
     }
    ],
-   "gap": 1.7,
+   "gap": 1.8,
    "sfx": [
     [
      "sting",
@@ -177,7 +249,8 @@
     ]
    ],
    "light": "dim",
-   "blackout": "end+1.4",
+   "speed": 0.85,
+   "blackout": "end+1.5",
    "still": "end+0.7"
   }
  ]

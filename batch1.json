@@ -24,24 +24,6 @@
   "youtube_id": "3TgQYZmvO_U"
  },
  {
-  "slug": "never-answer-your-own-voice",
-  "title": "Fire lookouts are told never to answer this radio call #shorts",
-  "teaser": "It is your own voice on the radio.",
-  "youtube_id": "ThSXYTY__BU"
- },
- {
-  "slug": "dont-look-behind-the-shower-curtain",
-  "title": "I clean rental houses. One has a strange note. #shorts",
-  "teaser": "The host left one instruction about the bathroom.",
-  "youtube_id": "jt-ey4Mg7QQ"
- },
- {
-  "slug": "the-last-bus",
-  "title": "The campus shuttle driver asked if my friend was getting off too #shorts",
-  "teaser": "I was the only one on the bus.",
-  "youtube_id": "i4M1X3HYwDQ"
- },
- {
   "slug": "the-night-guard",
   "title": "I guard 412 mannequins. Tonight I counted 411. #shorts",
   "teaser": "The night guard counts the mannequins every hour."
@@ -167,5 +149,23 @@
   "slug": "the-hallway-man",
   "title": "The Hallway Man always stands at the far end of your hall #shorts",
   "teaser": "Monster file: The Hallway Man."
+ },
+ {
+  "slug": "never-answer-your-own-voice",
+  "title": "Fire lookouts are told never to answer this radio call #shorts",
+  "teaser": "It is your own voice on the radio.",
+  "old_short_youtube_id": "ThSXYTY__BU"
+ },
+ {
+  "slug": "dont-look-behind-the-shower-curtain",
+  "title": "I clean rental houses. One has a strange note. #shorts",
+  "teaser": "The host left one instruction about the bathroom.",
+  "old_short_youtube_id": "jt-ey4Mg7QQ"
+ },
+ {
+  "slug": "the-last-bus",
+  "title": "The campus shuttle driver asked if my friend was getting off too #shorts",
+  "teaser": "I was the only one on the bus.",
+  "old_short_youtube_id": "i4M1X3HYwDQ"
  }
 ]

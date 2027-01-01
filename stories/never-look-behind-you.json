@@ -2,11 +2,11 @@
  "slug": "never-look-behind-you",
  "title": "At my coffee shop, never turn around if you hear your name #shorts",
  "voice": "af_heart",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "lobby",
-   "say": "I call out names all day at a coffee shop. Anna. Marcus. Lee.",
+   "say": "I call out names all day at a coffee shop. Anna. James. Lee.",
    "cast": [
     {
      "who": "hero",
@@ -44,7 +44,7 @@
   },
   {
    "set": "lobby",
-   "say": "At nine fifty eight, I heard mine.",
+   "say": "At nine fifty eight, the door was locked. The chairs were up. And I heard mine.",
    "cast": [
     {
      "who": "hero",
@@ -61,12 +61,12 @@
      ]
     }
    ],
-   "gap": 0.7,
+   "gap": 0.8,
    "light": "dim"
   },
   {
    "set": "lobby",
-   "say": "I kept wiping the counter.",
+   "say": "I kept wiping the counter. Same spot. Over and over.",
    "cast": [
     {
      "who": "hero",
@@ -77,7 +77,13 @@
      "face": 1
     }
    ],
-   "gap": 0.4
+   "gap": 0.4,
+   "sfx": [
+    [
+     "heart",
+     1.0
+    ]
+   ]
   },
   {
    "set": "lobby",
@@ -102,16 +108,74 @@
     }
    ],
    "gap": 0.7,
-   "sfx": [
-    [
-     "heart",
-     "end-0.9"
-    ]
-   ]
+   "light": "dim"
   },
   {
    "set": "lobby",
-   "say": "I didn't turn around. It sighed. And it tried the next name on the schedule.",
+   "say": "Sweetie? Why won't you look at me?",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 230,
+     "y": -30,
+     "size": 1.05,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 560,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.8,
+   "sfx": [
+    [
+     "static",
+     0.0
+    ]
+   ],
+   "light": "dim",
+   "speed": 0.82,
+   "voice": "bf_emma"
+  },
+  {
+   "set": "lobby",
+   "say": "I could see it in the side of the coffee machine. Tall. Bent over. Its mouth wasn't moving.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 260,
+     "y": -30,
+     "size": 1.15,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 580,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "sfx": [
+    [
+     "breath",
+     1.5
+    ]
+   ],
+   "light": "dim",
+   "cam": "zoom"
+  },
+  {
+   "set": "lobby",
+   "say": "I didn't turn around. It sighed. And I heard a paper crinkle. It was reading the schedule.",
    "cast": [
     {
      "who": "it",
@@ -130,11 +194,18 @@
      "face": 1
     }
    ],
-   "gap": 0.35
+   "gap": 0.8,
+   "sfx": [
+    [
+     "scratch",
+     "end-1.4"
+    ]
+   ],
+   "light": "dim"
   },
   {
    "set": "lobby",
-   "say": "Behind me, I heard my coworker say. Yeah?",
+   "say": "It said the next name. And my coworker said. Yeah?",
    "cast": [
     {
      "who": "it",
@@ -161,7 +232,7 @@
      "face": 1
     }
    ],
-   "gap": 1.7,
+   "gap": 1.8,
    "sfx": [
     [
      "sting",
@@ -169,7 +240,8 @@
     ]
    ],
    "light": "flicker",
-   "blackout": "end+1.4",
+   "speed": 0.88,
+   "blackout": "end+1.5",
    "still": "end+0.7"
   }
  ]

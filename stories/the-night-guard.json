@@ -2,11 +2,11 @@
  "slug": "the-night-guard",
  "title": "I guard 412 mannequins. Tonight I counted 411. #shorts",
  "voice": "bm_george",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "guard",
-   "say": "I guard a mannequin warehouse. Four hundred and twelve of them.",
+   "say": "I guard a mannequin warehouse. Four hundred and twelve of them. None of them have faces.",
    "cast": [
     {
      "who": "hero",
@@ -35,7 +35,7 @@
   },
   {
    "set": "garage",
-   "say": "Every hour, I count. Four hundred and twelve. Four hundred and twelve.",
+   "say": "Every hour, I walk the rows, and I count. It's always four hundred and twelve.",
    "cast": [
     {
      "who": "shade",
@@ -75,7 +75,47 @@
   },
   {
    "set": "garage",
-   "say": "At three a.m., four hundred and eleven.",
+   "say": "At one, they were all facing the wall. At two, some of them weren't.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 660,
+     "y": -90,
+     "size": 0.62,
+     "face": 1
+    },
+    {
+     "who": "shade",
+     "do": "look",
+     "x": 800,
+     "y": -90,
+     "size": 0.62,
+     "face": -1
+    },
+    {
+     "who": "shade",
+     "do": "look",
+     "x": 940,
+     "y": -90,
+     "size": 0.62,
+     "face": -1
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 400,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "light": "dim"
+  },
+  {
+   "set": "garage",
+   "say": "At three, I counted four hundred and eleven.",
    "cast": [
     {
      "who": "shade",
@@ -95,20 +135,20 @@
     },
     {
      "who": "hero",
-     "do": "look",
+     "do": "scared",
      "x": 400,
      "y": 0,
      "size": 0.8,
-     "face": 1,
-     "then": [
-      [
-       "end-0.2",
-       "scared"
-      ]
-     ]
+     "face": 1
     }
    ],
-   "gap": 0.6,
+   "gap": 0.8,
+   "sfx": [
+    [
+     "heart",
+     "end-0.6"
+    ]
+   ],
    "labels": [
     {
      "text": "411",
@@ -123,6 +163,37 @@
      ]
     }
    ]
+  },
+  {
+   "set": "garage",
+   "say": "There was a gap in the back row. And two footprints in the dust. Bare feet. With toes.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 660,
+     "y": -90,
+     "size": 0.62,
+     "face": 1
+    },
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 940,
+     "y": -90,
+     "size": 0.62,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "crouch",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
   },
   {
    "set": "guard",
@@ -172,7 +243,41 @@
   },
   {
    "set": "garage",
-   "say": "So I turned off my flashlight. And stood very still.",
+   "say": "Behind me, something dragged its foot. I stopped. It stopped.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "stand",
+     "x": 170,
+     "y": -20,
+     "size": 0.92,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 520,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.1,
+   "sfx": [
+    [
+     "scratch",
+     0.3
+    ],
+    [
+     "breath",
+     "end"
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "garage",
+   "say": "So I turned off my flashlight. I held my breath. And I stood very, very still.",
    "cast": [
     {
      "who": "shade",
@@ -207,8 +312,9 @@
      "face": 1
     }
    ],
-   "gap": 0.4,
-   "light": "dim"
+   "gap": 0.6,
+   "light": "dim",
+   "speed": 0.86
   },
   {
    "set": "garage",
@@ -247,7 +353,7 @@
      "face": 1
     }
    ],
-   "gap": 1.7,
+   "gap": 1.8,
    "sfx": [
     [
      "sting",
@@ -255,7 +361,8 @@
     ]
    ],
    "light": "dim",
-   "blackout": "end+1.4",
+   "speed": 0.85,
+   "blackout": "end+1.5",
    "still": "end+0.7"
   }
  ]

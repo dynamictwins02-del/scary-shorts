@@ -63,13 +63,50 @@ def book(img,x,y,U,face,lit=1.):
         cv2.fillPoly(img,[k([(0,.008),(s*.118,-.03),(s*.118,-.118),(0,-.08)])],tuple(c*lit for c in(112,34,34)),cv2.LINE_AA)
         cv2.fillPoly(img,[k([(0,-.006),(s*.104,-.04),(s*.104,-.122),(0,-.088)])],tuple(c*lit for c in(236,226,196)),cv2.LINE_AA)
         for j in range(3): a=k([(s*.018,-.024-j*.019),(s*.088,-.047-j*.019)]);cv2.line(img,tuple(map(int,a[0])),tuple(map(int,a[1])),(120,108,92),max(1,int(.005*U)),cv2.LINE_AA)
+def monster(img,p,limbs,hd,sh,hip,o,q,line,U,r,w,e,edge,body,ec,face):
+    """claws, ribs, stretched head, sunken eyes and a mouth full of teeth"""
+    for n in('aR','aL'):
+        _,el,ha=limbs[n];d=(ha-el)/max(1e-6,np.linalg.norm(ha-el));a0=math.atan2(d[1],d[0])
+        for k,(sp,ln) in enumerate(((-.5,.085),(-.18,.12),(.12,.125),(.42,.1))):
+            a1=a0+sp;a2=a0+sp*.35-.25*face;m=ha+np.array([math.cos(a1),math.sin(a1)])*ln*.5*U;z=m+np.array([math.cos(a2),math.sin(a2)])*ln*.62*U
+            for c,ww in((edge,max(2,int(.009*U))+2),(body,max(2,int(.009*U)))): cv2.polylines(img,[np.array([q(ha),q(m),q(z)],np.int32)],False,c,ww,cv2.LINE_AA,4)
+    ax=(hip-sh);px=np.array([-ax[1],ax[0]])/max(1e-6,np.linalg.norm(ax))
+    for k in range(4):
+        c=sh+ax*(.16+.15*k);h=(.046-.005*k)*U
+        cv2.polylines(img,[np.array([q(c-px*h+ax*.035),q(c-ax*.01),q(c+px*h+ax*.035)],np.int32)],False,tuple(v*.8 for v in edge),max(1,int(.007*U)),cv2.LINE_AA,4)
+    tl=math.radians(face*(p['lean'] if abs(p['lean'])>60 else p['head']));R=np.array([[math.cos(tl),-math.sin(tl)],[math.sin(tl),math.cos(tl)]])
+    hd=hd+R@np.array([0,-.12*r]);F=lambda a,b:hd+R@np.array([a*r,b*r])
+    th=np.linspace(0,2*math.pi,44,endpoint=False)
+    def skull(g):  # wide brow, long narrow jaw
+        return np.array([q(F((.98+g)*math.cos(t)*(1-.24*max(0,math.sin(t))),(1.14+g)*math.sin(t)*(1.22 if math.sin(t)>0 else 1))) for t in th],np.int32)
+    cv2.fillPoly(img,[skull(e/r)],edge,cv2.LINE_AA,4);cv2.fillPoly(img,[skull(0)],body,cv2.LINE_AA,4)
+    for k,a in enumerate((-.8,-.55,-.2,.25,.6,.85)):  # lank hair
+        cv2.polylines(img,[np.array([q(F(a*.8,-1.0+.25*abs(a))),q(F(a*1.25,-.2)),q(F(a*1.3+.08*(-1)**k,.75+.2*(k%3)))],np.int32)],False,edge if abs(a)>.5 else body,max(1,int(.007*U)),cv2.LINE_AA,4)
+    c=face*.10;ex=(.34,.27)
+    for s,rad in((-1,ex[0]),(1,ex[1])):  # uneven eyes
+        z=F(c+s*.37,-.16+.05*s)
+        cv2.circle(img,q(z),int(r*(rad+.09)*16),(44,16,18),-1,cv2.LINE_AA,4)
+        cv2.circle(img,q(z),int(r*rad*16),ec,-1,cv2.LINE_AA,4)
+        cv2.circle(img,q(F(c+s*.37+.05*face,-.12+.05*s)),max(16,int(r*.075*16)),(8,4,6),-1,cv2.LINE_AA,4)
+        for a in(.5,1.15,1.9,2.6): cv2.line(img,q(z+np.array([math.cos(a),math.sin(a)])*rad*r),q(z+np.array([math.cos(a),math.sin(a)])*rad*.62*r),(150,40,40),max(1,int(.003*U)),cv2.LINE_AA,4)
+    if p['mouth']=='flat':  # shut, but far too wide, and stitched
+        L=[F(c+x,.52+.16*x*x*-1) for x in np.linspace(-.66,.66,11)];cv2.polylines(img,[np.array([q(z) for z in L],np.int32)],False,ec,max(1,int(.008*U)),cv2.LINE_AA,4)
+        for x in np.linspace(-.54,.54,7): cv2.line(img,q(F(c+x,.38-.1*x*x)),q(F(c+x+.03,.62-.14*x*x)),ec,max(1,int(.005*U)),cv2.LINE_AA,4)
+        return
+    op=.52;xs=np.linspace(-.72,.72,13);up=lambda x:.34-.30*(x/.72)**2;lo=lambda x:up(x)+.06+(op+.22)*(1-(abs(x)/.72)**2.2)
+    cv2.fillPoly(img,[np.array([q(F(c+x,up(x))) for x in xs]+[q(F(c+x,lo(x))) for x in xs[::-1]],np.int32)],(96,14,18),cv2.LINE_AA,4)
+    for i in range(12):
+        a,b=xs[i],xs[i+1];m=(a+b)/2;hh=(lo(m)-up(m))
+        u=.5+.16*((i*7)%3-1);l=.36+.14*((i*5)%3-1)
+        cv2.fillPoly(img,[np.array([q(F(c+a,up(a))),q(F(c+b,up(b))),q(F(c+m,up(m)+hh*u))],np.int32)],(238,232,206),cv2.LINE_AA,4)
+        cv2.fillPoly(img,[np.array([q(F(c+a,lo(a))),q(F(c+b,lo(b))),q(F(c+m,lo(m)-hh*l))],np.int32)],(226,218,190),cv2.LINE_AA,4)
 def draw(img,who,p,x,y,size,face,lit=1.):
     """x,y = feet position in pixels, size 1 = 860 px tall"""
     if who=='book': return book(img,x,y,860*size,face,lit)
     U=860*size;body,tor,edge,hc,ec=[tuple(float(c)*lit for c in q) for q in LOOK[who]]
     if who=='it': edge=LOOK[who][2]; ec=LOOK[who][4]
     v=lambda a,l:np.array([face*math.sin(math.radians(a)),math.cos(math.radians(a))])*l*U
-    al=1.18 if who=='it' else 1
+    al=1.34 if who=='it' else 1
     hip=np.zeros(2);sh=hip-v(-p['lean'],.31);top=hip-v(-p['lean'],.345)
     limbs={}
     for n,a in(('lR',p['lR']),('lL',p['lL'])): k=hip+v(a[0],.225);limbs[n]=(hip,k,k+v(a[1],.235))
@@ -80,7 +117,7 @@ def draw(img,who,p,x,y,size,face,lit=1.):
     o=np.array([x+p['dx']*U,y-foot-p['lift']*U])
     q=lambda z:tuple(int(round(c*16)) for c in (z+o))
     w=max(3,int(.034*U))
-    if who=='it': w=max(3,int(.026*U))
+    if who=='it': w=max(3,int(.021*U))
     def line(pts,c,w):
         cv2.polylines(img,[np.array([q(z) for z in pts],np.int32)],False,c,w,cv2.LINE_AA,4)
         for z in pts: cv2.circle(img,q(z),int(w*8),c,-1,cv2.LINE_AA,4)
@@ -88,11 +125,12 @@ def draw(img,who,p,x,y,size,face,lit=1.):
     # soft shadow on the ground
     for n in('aR','lR','lL'): line(limbs[n],edge,w+2*e)
     line((hip,top),edge,int(w*1.5)+2*e)
-    cv2.circle(img,q(hd),int((r+e)*16),edge,-1,cv2.LINE_AA,4)
+    if who!='it': cv2.circle(img,q(hd),int((r+e)*16),edge,-1,cv2.LINE_AA,4)
     dim=tuple(c*.74 for c in body) if who!='it' else body
     line(limbs['aR'],dim,w);line(limbs['lR'],dim,w);line(limbs['lL'],body,w)
     line((hip,top),tor,int(w*1.5))
     line(limbs['aL'],edge,w+2*e);line(limbs['aL'],body,w)
+    if who=='it': return monster(img,p,limbs,hd,sh,hip,o,q,line,U,r,w,e,edge,body,ec,face)
     if who!='it': line((sh,limbs['aL'][1]),tor,int(w*1.1))
     cv2.circle(img,q(hd),int(r*16),hc,-1,cv2.LINE_AA,4)
     if who=='friend': line((hd+np.array([-face*.075*U,-.05*U]),hd+np.array([-face*.135*U,.0]),hd+np.array([-face*.125*U,.08*U])),tuple(c*lit for c in(92,58,40)),int(w*.9))
@@ -116,7 +154,12 @@ def draw(img,who,p,x,y,size,face,lit=1.):
     if who!='it' and p['eyes']=='wide':
         for s in(-1,1): line((F(c+s*.48,-.5),F(c+s*.16,-.6)),ec,max(2,int(w*.17)))
     m=p['mouth']
-    if who=='it' and m=='open': m='grin'
+    if who=='copy':
+        xs=np.linspace(-.66,.66,9);g=lambda x:.30-.20*(x/.66)**2;h=lambda x:g(x)+.05+.34*(1-(abs(x)/.66)**2)
+        cv2.fillPoly(img,[np.array([q(F(c+x,g(x))) for x in xs]+[q(F(c+x,h(x))) for x in xs[::-1]],np.int32)],(250,250,244),cv2.LINE_AA,4)
+        cv2.polylines(img,[np.array([q(F(c+x,g(x))) for x in xs]+[q(F(c+x,h(x))) for x in xs[::-1]],np.int32)],True,ec,max(2,int(w*.16)),cv2.LINE_AA,4)
+        for x in np.linspace(-.5,.5,8): cv2.line(img,q(F(c+x,g(x))),q(F(c+x,h(x))),ec,max(1,int(w*.1)),cv2.LINE_AA,4)
+        m='none'
     if m=='open': cv2.ellipse(img,tuple(int(k) for k in(F(c,.46)+o)),(max(2,int(r*.15)),max(2,int(r*.21))),0,0,360,ec,-1,cv2.LINE_AA)
     elif m=='flat' and who!='it': line((F(c-.16,.42),F(c+.16,.42)),ec,max(2,int(w*.2)))
     elif m in('smile','grin'):

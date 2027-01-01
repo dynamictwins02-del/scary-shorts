@@ -2,11 +2,11 @@
  "slug": "never-answer-your-own-voice",
  "title": "Fire lookouts are told never to answer this radio call #shorts",
  "voice": "am_michael",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "woods",
-   "say": "I work in a fire lookout. Alone. Forty miles from anyone.",
+   "say": "I work in a fire lookout. Alone. Forty miles from the nearest road.",
    "cast": [
     {
      "who": "hero",
@@ -21,7 +21,7 @@
   },
   {
    "set": "desk",
-   "say": "Every night at two, the radio clicks on. And I hear my own voice.",
+   "say": "Every night at two, the radio clicks on by itself. And I hear my own voice.",
    "cast": [
     {
      "who": "hero",
@@ -42,7 +42,7 @@
   },
   {
    "set": "desk",
-   "say": "Hello? Is anyone there?",
+   "say": "Hello? Is anyone there? Please. It's so dark in here.",
    "cast": [
     {
      "who": "hero",
@@ -60,11 +60,28 @@
      0.0
     ]
    ],
+   "light": "dim",
+   "speed": 0.85
+  },
+  {
+   "set": "desk",
+   "say": "It knows things. The scar on my knee. The song my dad used to hum.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
    "light": "dim"
   },
   {
    "set": "desk",
-   "say": "The logbook only has one rule, on every page. Don't answer yourself.",
+   "say": "There's an old logbook in the drawer. Every page has one rule, pressed so hard it tore the paper. Don't answer yourself.",
    "cast": [
     {
      "who": "hero",
@@ -79,7 +96,66 @@
   },
   {
    "set": "desk",
-   "say": "But on night sixty, I was so lonely, I answered.",
+   "say": "For fifty nine nights, I covered the radio with a pillow. I could still hear it crying.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "crouch",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.35,
+   "sfx": [
+    [
+     "static",
+     "end-0.5"
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "desk",
+   "say": "On night sixty, it stopped crying. It just breathed. Slow. Like it was right against the glass.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "stand",
+     "x": 225,
+     "y": -410,
+     "size": 0.5,
+     "face": 1,
+     "clip": [
+      110,
+      340,
+      340,
+      670
+     ]
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "sfx": [
+    [
+     "breath",
+     1.6
+    ]
+   ],
+   "light": "dim",
+   "cam": "zoom"
+  },
+  {
+   "set": "desk",
+   "say": "I was so lonely. I picked it up, and I said, I'm here.",
    "cast": [
     {
      "who": "hero",
@@ -90,7 +166,7 @@
      "face": 1
     }
    ],
-   "gap": 0.5
+   "gap": 0.8
   },
   {
    "set": "desk",
@@ -118,11 +194,12 @@
      0.0
     ]
    ],
-   "light": "flicker"
+   "light": "flicker",
+   "speed": 0.85
   },
   {
    "set": "woods",
-   "say": "That was nine years ago.",
+   "say": "That was nine years ago. I can't find the stairs down anymore.",
    "cast": [
     {
      "who": "hero",
@@ -131,10 +208,10 @@
      "y": 0,
      "size": 0.8,
      "face": 1,
-     "to_size": 0.55
+     "to_size": 0.5
     }
    ],
-   "gap": 0.7,
+   "gap": 0.6,
    "light": "dim",
    "cam": "pull"
   },
@@ -163,7 +240,8 @@
      "end+0.5"
     ]
    ],
-   "blackout": "end+1.0"
+   "blackout": "end+1.0",
+   "speed": 0.85
   }
  ]
 }

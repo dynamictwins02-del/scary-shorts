@@ -2,7 +2,7 @@
  "slug": "the-last-person-awake",
  "title": "One viewer never leaves my 24-hour study stream #shorts",
  "voice": "af_heart",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "desk",
@@ -35,7 +35,7 @@
   },
   {
    "set": "desk",
-   "say": "Same name. Every night. So tonight I asked. Why are you always awake?",
+   "say": "Same name. Every single night. They never type. They just watch. So I asked.",
    "cast": [
     {
      "who": "hero",
@@ -46,14 +46,14 @@
      "face": 1
     }
    ],
-   "gap": 0.35,
+   "gap": 0.8,
    "msgs": [
     [
      "me",
      "why are you always awake?"
     ]
    ],
-   "pop": 2.6
+   "pop": "end-0.3"
   },
   {
    "set": "desk",
@@ -89,7 +89,23 @@
   },
   {
    "set": "desk",
-   "say": "I laughed. I asked, then how are you typing?",
+   "say": "I laughed. But my room felt wrong. I couldn't hear the fridge. I couldn't hear the street. I couldn't hear anything.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "light": "dim"
+  },
+  {
+   "set": "desk",
+   "say": "I asked, then how are you typing?",
    "cast": [
     {
      "who": "hero",
@@ -121,7 +137,7 @@
      ]
     }
    ],
-   "gap": 0.8,
+   "gap": 0.9,
    "msgs": [
     [
      "them",
@@ -139,11 +155,33 @@
     ]
    ],
    "pop": 1.2,
-   "light": "dim"
+   "light": "dim",
+   "speed": 0.88
+  },
+  {
+   "set": "door",
+   "say": "I ran to my door. The handle didn't turn. It was painted on.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "reach",
+     "x": 480,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "sfx": [
+    [
+     "scratch",
+     1.4
+    ]
+   ]
   },
   {
    "set": "desk",
-   "say": "I tried to remember yesterday. I couldn't. I tried to remember my mom's name.",
+   "say": "I tried to remember my mom's face. There was just a smooth, empty place.",
    "cast": [
     {
      "who": "hero",
@@ -154,8 +192,9 @@
      "face": 1
     }
    ],
-   "gap": 0.7,
-   "cam": "shake"
+   "gap": 0.9,
+   "cam": "zoom",
+   "light": "dim"
   },
   {
    "set": "desk",
@@ -182,6 +221,10 @@
     ]
    ],
    "sfx": [
+    [
+     "riser",
+     0.0
+    ],
     [
      "buzz",
      "end+0.2"

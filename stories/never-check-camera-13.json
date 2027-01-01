@@ -2,7 +2,7 @@
  "slug": "never-check-camera-13",
  "title": "We have 12 cameras. Never check camera 13. #shorts",
  "voice": "bm_george",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "guard",
@@ -21,7 +21,7 @@
   },
   {
    "set": "guard",
-   "say": "The training sheet has one rule. Never check camera thirteen.",
+   "say": "The training sheet has one rule, underlined three times. Never check camera thirteen.",
    "cast": [
     {
      "who": "hero",
@@ -50,7 +50,7 @@
   },
   {
    "set": "guard",
-   "say": "At two a.m., it turned itself on.",
+   "say": "At two a.m., the lights on the other screens went out. One by one. And thirteen turned itself on.",
    "cast": [
     {
      "who": "hero",
@@ -61,17 +61,18 @@
      "face": 1
     }
    ],
-   "gap": 0.5,
+   "gap": 0.6,
    "sfx": [
     [
      "static",
      "end-0.6"
     ]
-   ]
+   ],
+   "light": "flicker"
   },
   {
    "set": "guard",
-   "say": "It showed this room. My desk. My chair. Empty.",
+   "say": "It showed this room. My desk. My coffee. My chair. Empty.",
    "cast": [
     {
      "who": "shade",
@@ -88,7 +89,7 @@
   },
   {
    "set": "guard",
-   "say": "But I was sitting in it.",
+   "say": "But I was sitting in it. I waved at the screen. Nothing waved back.",
    "cast": [
     {
      "who": "hero",
@@ -96,14 +97,65 @@
      "x": 410,
      "y": 0,
      "size": 0.8,
-     "face": 1
+     "face": 1,
+     "then": [
+      [
+       2.0,
+       "wave"
+      ]
+     ]
     }
    ],
    "gap": 0.6
   },
   {
    "set": "guard",
-   "say": "On the screen, someone walked in, wearing my uniform.",
+   "say": "Then, on the screen, the door behind my desk began to open.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 0,
+     "y": 0,
+     "size": 0.01,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "sfx": [
+    [
+     "creak",
+     "end-1.0"
+    ]
+   ],
+   "cctv": "CAM 13",
+   "cam": "zoom"
+  },
+  {
+   "set": "guard",
+   "say": "I looked at the real door. It was closed. I could hear breathing on the other side.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 410,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.8,
+   "sfx": [
+    [
+     "breath",
+     1.8
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "guard",
+   "say": "On the screen, someone walked in, wearing my uniform. He was smiling straight at me.",
    "cast": [
     {
      "who": "copy",
@@ -117,6 +169,12 @@
     }
    ],
    "gap": 0.35,
+   "sfx": [
+    [
+     "steps",
+     0.3
+    ]
+   ],
    "cctv": "CAM 13",
    "cam": "still"
   },
@@ -160,8 +218,9 @@
     ]
    ],
    "light": "flicker",
+   "speed": 0.85,
    "blackout": "end+1.5",
-   "still": "end+0.8"
+   "still": "end+0.7"
   }
  ]
 }

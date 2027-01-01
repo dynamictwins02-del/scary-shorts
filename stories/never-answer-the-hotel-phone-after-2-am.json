@@ -2,7 +2,7 @@
  "slug": "never-answer-the-hotel-phone-after-2-am",
  "title": "Never answer the front desk phone after 2 a.m. #shorts",
  "voice": "am_michael",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "lobby",
@@ -67,11 +67,33 @@
      "face": 1
     }
    ],
-   "gap": 0.7
+   "gap": 0.8
+  },
+  {
+   "set": "hall",
+   "say": "But some nights, I hear footsteps. Above the second floor. Walking in circles.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 540,
+     "y": 110,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "sfx": [
+    [
+     "steps",
+     1.0
+    ]
+   ],
+   "light": "dim"
   },
   {
    "set": "lobby",
-   "say": "Last night I was new, and I was bored. I picked up.",
+   "say": "Last night it rang for an hour. I was tired. I was new. I picked up.",
    "cast": [
     {
      "who": "hero",
@@ -87,12 +109,16 @@
     [
      "buzz",
      0.2
+    ],
+    [
+     "buzz",
+     1.4
     ]
    ]
   },
   {
    "set": "lobby",
-   "say": "A man said. Hi, this is the front desk. We've had complaints about the screaming.",
+   "say": "First, just breathing. Then a man said. Hi. This is the front desk.",
    "cast": [
     {
      "who": "hero",
@@ -103,17 +129,42 @@
      "face": 1
     }
    ],
-   "gap": 0.35,
+   "gap": 0.5,
    "sfx": [
     [
-     "static",
-     0.4
+     "breath",
+     0.3
     ]
-   ]
+   ],
+   "light": "dim"
   },
   {
    "set": "lobby",
-   "say": "I said, sir, nobody's screaming.",
+   "say": "We've had some complaints about the screaming.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "phone",
+     "x": 620,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "sfx": [
+    [
+     "static",
+     0.0
+    ]
+   ],
+   "light": "dim",
+   "speed": 0.88,
+   "voice": "bm_george"
+  },
+  {
+   "set": "lobby",
+   "say": "I looked around the empty lobby. I said, sir, nobody's screaming.",
    "cast": [
     {
      "who": "hero",
@@ -124,37 +175,53 @@
      "face": 1
     }
    ],
-   "gap": 0.6
+   "gap": 0.9
   },
   {
    "set": "lobby",
-   "say": "He said, sorry. I'm early.",
+   "say": "I heard him turn a page. He said, oh. I'm so sorry.",
    "cast": [
-    {
-     "who": "it",
-     "do": "loom",
-     "x": 300,
-     "y": -30,
-     "size": 1.1,
-     "face": 1,
-     "enter": "end-0.3"
-    },
     {
      "who": "hero",
      "do": "phone",
      "x": 640,
      "y": -30,
      "size": 0.8,
-     "face": 1,
-     "then": [
-      [
-       "end",
-       "scared"
-      ]
-     ]
+     "face": 1
     }
    ],
-   "gap": 1.7,
+   "gap": 0.8,
+   "sfx": [
+    [
+     "scratch",
+     0.6
+    ]
+   ],
+   "light": "dim",
+   "cam": "zoom"
+  },
+  {
+   "set": "lobby",
+   "say": "I'm early.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 300,
+     "y": -30,
+     "size": 1.15,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 640,
+     "y": -30,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.8,
    "sfx": [
     [
      "sting",
@@ -162,8 +229,10 @@
     ]
    ],
    "light": "flicker",
-   "blackout": "end+1.4",
-   "still": "end+0.8"
+   "speed": 0.75,
+   "blackout": "end+1.5",
+   "still": "end+0.7",
+   "voice": "bm_george"
   }
  ]
 }

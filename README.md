@@ -4,9 +4,11 @@ Makes short stick figure horror videos: `sh setup.sh`, then `python3 make_short.
 Add `--stills` to draw one picture per beat (`still0.png` ...) without rendering the video.
 
 ## Writing a story
-- Original fiction only. 90 to 125 spoken words, 8 to 11 beats, finished length 35 to 55 seconds (the script stops at 59.5).
+- Original fiction only. 105 to 145 spoken words, 9 to 11 beats, finished length 42 to 58 seconds (the script stops at 59.5).
 - First line is the hook. One clear situation, steady escalation, and an ending that changes what came before. Short sentences.
 - Rotate the style: realistic, ghosts, internet horror, campus. Never reuse a premise or twist in `history.json`, and avoid the sets used in the last two entries.
+- Build dread before the twist: three or more specific, sensory details (a sound, a smell, something cold, something almost normal), each worse than the last. Slow the scariest lines with beat `speed` .8 to .88. See `batch1_long.py`.
+- End on the monster (`it`, standing, sitting or lying, size .6 or more) with a `blackout`: the camera then lunges at its face by itself.
 - Suspense, not gore. No self-harm, no sexual content, no harm to children, no real people, brands or real crimes, never claimed as true.
 - The stick figure `hero` must act in almost every beat, and the action must match the words.
 
@@ -19,8 +21,8 @@ Beat: `set`, `cast`, `say`, `gap` (seconds of silence after speech), and optiona
 - **actions**: stand walk creep run back(walk backwards) read(open book) readup(looks up from it) readscared runbook phone reach knock scared look(over shoulder) crouch sit drive type sleep situp hide(lying flat, eyes wide; under the bed: x 380, y 0, size .5) bedphone(sitting up in bed texting) wave point talk loom crawl reachout fall
 - **times** are seconds, or text such as "end+0.3", counted from the end of the speech
 - **msgs**: [["them"|"me", text], ..., optionally ["typing",""]]. At most two short ones, or they cover the actors. The last appears at `pop`.
-- **sfx**: [[name, time]]: buzz creak knock(three knocks after speech, use -1) step steps heart sting bang wind static
-- **light**: flicker, dim. **cam**: push pull still shake. **blackout**: time the screen cuts to black
+- **sfx**: [[name, time]]: buzz creak knock(three knocks after speech, use -1) step steps heart sting bang wind static breath scratch riser(ends on the scare; use end-2.2)
+- **light**: flicker, dim. **cam**: push pull still shake zoom(slow creep in). **blackout**: time the screen cuts to black
 - Close-ups without actors: `"scene":"door_feet"` or `"scene":"peephole"` in place of `set`. Use rarely.
 - Positions that work: bed `x 380, y -205, size .62` with sleep/situp; sit on bed `x 420, y -60`; car driver `do drive, x 620, y -95, size .62`; car back seat `do sit, x 385, y -95, size .66`; desk chair `do type, x 410`; far end of hall `x 540, y -300, size .3` (list far actors first); in mirror `x 760, y -300, size .5`; stairs, each step is 92 right and 82 up from x 340.
 

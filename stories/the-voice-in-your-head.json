@@ -2,7 +2,7 @@
  "slug": "the-voice-in-your-head",
  "title": "My earbuds read me a text I never got #shorts",
  "voice": "bf_emma",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "bus",
@@ -72,7 +72,7 @@
   },
   {
    "set": "bus",
-   "say": "I checked my phone. There was no message.",
+   "say": "I checked my phone. There was no message. So I laughed it off. And my stop went by. The bus didn't slow down.",
    "cast": [
     {
      "who": "hero",
@@ -87,7 +87,35 @@
   },
   {
    "set": "bus",
-   "say": "So I took the earbuds out.",
+   "say": "Message from unknown. She's checking her phone. She's getting scared.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "sfx": [
+    [
+     "static",
+     0.0
+    ],
+    [
+     "heart",
+     "end-0.6"
+    ]
+   ],
+   "light": "dim",
+   "speed": 0.9,
+   "voice": "bm_george"
+  },
+  {
+   "set": "bus",
+   "say": "I pulled the earbuds out. I put them in my bag. I zipped it shut. And it was finally quiet.",
    "cast": [
     {
      "who": "hero",
@@ -98,7 +126,7 @@
      "face": 1
     }
    ],
-   "gap": 0.7
+   "gap": 1.2
   },
   {
    "set": "bus",
@@ -116,16 +144,17 @@
    "gap": 1.2,
    "sfx": [
     [
-     "heart",
-     "end-0.2"
+     "riser",
+     0.0
     ]
    ],
    "light": "flicker",
+   "speed": 0.8,
    "voice": "bm_george"
   },
   {
    "set": "bus",
-   "say": "Everyone on the bus was looking at me. Every mouth was moving.",
+   "say": "It wasn't in my ears. It was coming from the seats.",
    "cast": [
     {
      "who": "it",
@@ -133,6 +162,37 @@
      "x": 160,
      "y": 0,
      "size": 0.85,
+     "face": 1,
+     "enter": "end-0.8"
+    },
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.9,
+   "sfx": [
+    [
+     "breath",
+     "end-0.5"
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "bus",
+   "say": "Everyone on the bus had turned around. Every mouth was moving. At the same time.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "sit",
+     "x": 160,
+     "y": 0,
+     "size": 0.9,
      "face": 1
     },
     {
@@ -140,7 +200,7 @@
      "do": "sit",
      "x": 700,
      "y": 0,
-     "size": 0.85,
+     "size": 0.9,
      "face": -1
     },
     {
@@ -148,7 +208,7 @@
      "do": "sit",
      "x": 950,
      "y": 0,
-     "size": 0.85,
+     "size": 0.9,
      "face": -1
     },
     {
@@ -160,7 +220,7 @@
      "face": 1
     }
    ],
-   "gap": 1.5,
+   "gap": 0.9,
    "sfx": [
     [
      "sting",
@@ -168,8 +228,57 @@
     ]
    ],
    "light": "dim",
+   "cam": "zoom"
+  },
+  {
+   "set": "bus",
+   "say": "This is your stop.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 200,
+     "y": 0,
+     "size": 1.05,
+     "face": 1
+    },
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 720,
+     "y": 0,
+     "size": 1.05,
+     "face": -1
+    },
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 960,
+     "y": 0,
+     "size": 1.05,
+     "face": -1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 450,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 1.5,
+   "sfx": [
+    [
+     "sting",
+     "end"
+    ]
+   ],
+   "light": "flicker",
    "blackout": "end+1.2",
-   "still": "end+0.5"
+   "still": "end+0.5",
+   "speed": 0.8,
+   "voice": "bm_george"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "slug": "if-someone-answers-attendance-twice",
  "title": "A substitute teacher's note: if someone answers twice, leave #shorts",
  "voice": "bm_george",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "classroom",
@@ -124,7 +124,7 @@
      "face": 1
     }
    ],
-   "gap": 0.5
+   "gap": 0.9
   },
   {
    "set": "classroom",
@@ -163,13 +163,106 @@
      "face": 1
     }
    ],
-   "gap": 1.0,
+   "gap": 1.2,
+   "sfx": [
+    [
+     "heart",
+     "end"
+    ]
+   ],
    "light": "dim",
+   "speed": 0.8,
    "voice": "bf_emma"
   },
   {
+   "set": "classroom",
+   "say": "Nobody laughed. Nobody moved. Every student was staring at the floor. Like they'd practiced this.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 300,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    },
+    {
+     "who": "other",
+     "do": "stand",
+     "x": 600,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    },
+    {
+     "who": "friend",
+     "do": "stand",
+     "x": 760,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    },
+    {
+     "who": "other",
+     "do": "stand",
+     "x": 920,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "light": "dim"
+  },
+  {
+   "set": "classroom",
+   "say": "It came from the back corner. From a desk, that wasn't there this morning.",
+   "cast": [
+    {
+     "who": "shade",
+     "do": "stand",
+     "x": 960,
+     "y": -40,
+     "size": 0.75,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 280,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    },
+    {
+     "who": "other",
+     "do": "stand",
+     "x": 560,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    },
+    {
+     "who": "friend",
+     "do": "stand",
+     "x": 700,
+     "y": -60,
+     "size": 0.46,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "sfx": [
+    [
+     "creak",
+     "end-0.6"
+    ]
+   ],
+   "light": "dim"
+  },
+  {
    "set": "hall",
-   "say": "I closed the book. I picked up my bag. I walked out.",
+   "say": "I closed the book. I didn't run. I walked out.",
    "cast": [
     {
      "who": "hero",
@@ -190,7 +283,7 @@
   },
   {
    "set": "hall",
-   "say": "Down the hall, the principal called my name. And I said, here.",
+   "say": "At the end of the hall, the principal called my name. And I said, here.",
    "cast": [
     {
      "who": "hero",
@@ -207,18 +300,18 @@
      ]
     }
    ],
-   "gap": 0.8
+   "gap": 1.0
   },
   {
    "set": "hall",
-   "say": "So did something behind me.",
+   "say": "And right behind me, in my voice. Here.",
    "cast": [
     {
      "who": "it",
      "do": "loom",
      "x": 400,
      "y": 40,
-     "size": 0.98,
+     "size": 1.05,
      "face": 1
     },
     {
@@ -230,15 +323,20 @@
      "face": 1
     }
    ],
-   "gap": 1.7,
+   "gap": 1.8,
    "sfx": [
+    [
+     "riser",
+     "end-2.0"
+    ],
     [
      "sting",
      "end-0.1"
     ]
    ],
    "light": "flicker",
-   "blackout": "end+1.4",
+   "speed": 0.85,
+   "blackout": "end+1.5",
    "still": "end+0.7"
   }
  ]

@@ -2,7 +2,7 @@
  "slug": "if-you-hear-footsteps-matching-yours",
  "title": "Nurses learn this rule before they use the tunnel #shorts",
  "voice": "af_bella",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "hall",
@@ -85,34 +85,102 @@
   },
   {
    "set": "hall",
-   "say": "Last night, I stopped. They stopped. I was so relieved, I laughed.",
+   "say": "Last night, I was halfway through when the lights went out behind me. One. At. A time.",
    "cast": [
     {
      "who": "friend",
-     "do": "walk",
+     "do": "look",
      "x": 540,
      "y": 90,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "sfx": [
+    [
+     "knock1",
+     "end-1.6"
+    ],
+    [
+     "knock1",
+     "end-0.9"
+    ],
+    [
+     "knock1",
+     "end-0.2"
+    ]
+   ],
+   "light": "flicker"
+  },
+  {
+   "set": "hall",
+   "say": "I walked faster. So did they. I stopped. They stopped.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "stand",
+     "x": 540,
+     "y": -290,
+     "size": 0.3,
+     "face": 1
+    },
+    {
+     "who": "friend",
+     "do": "walk",
+     "x": 740,
+     "y": 110,
      "size": 0.8,
      "face": 1,
      "then": [
       [
-       1.2,
+       2.4,
        "stand"
       ]
      ]
     }
    ],
-   "gap": 0.35
+   "gap": 1.0,
+   "sfx": [
+    [
+     "steps",
+     0.1
+    ]
+   ],
+   "light": "dim"
   },
   {
    "set": "hall",
-   "say": "And my echo laughed.",
+   "say": "I waited. Ten seconds. Twenty. No extra step. I was so relieved, I laughed.",
    "cast": [
     {
      "who": "friend",
      "do": "stand",
      "x": 540,
      "y": 90,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "set": "hall",
+   "say": "And my echo laughed.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 540,
+     "y": -200,
+     "size": 0.45,
+     "face": 1
+    },
+    {
+     "who": "friend",
+     "do": "stand",
+     "x": 770,
+     "y": 110,
      "size": 0.8,
      "face": 1,
      "then": [
@@ -123,7 +191,45 @@
      ]
     }
    ],
-   "gap": 0.9
+   "gap": 1.1,
+   "sfx": [
+    [
+     "heart",
+     "end"
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "hall",
+   "say": "Then I remembered something. I hadn't heard my laugh, until after I heard the echo.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "stand",
+     "x": 420,
+     "y": -60,
+     "size": 0.7,
+     "face": 1
+    },
+    {
+     "who": "friend",
+     "do": "scared",
+     "x": 620,
+     "y": 110,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "sfx": [
+    [
+     "riser",
+     "end-2.2"
+    ]
+   ],
+   "light": "dim",
+   "cam": "zoom"
   },
   {
    "set": "hall",
@@ -134,19 +240,19 @@
      "do": "loom",
      "x": 400,
      "y": 40,
-     "size": 0.95,
+     "size": 1.05,
      "face": 1
     },
     {
      "who": "friend",
      "do": "scared",
-     "x": 620,
-     "y": 100,
+     "x": 640,
+     "y": 110,
      "size": 0.8,
      "face": 1
     }
    ],
-   "gap": 1.7,
+   "gap": 1.8,
    "sfx": [
     [
      "sting",
@@ -154,7 +260,8 @@
     ]
    ],
    "light": "flicker",
-   "blackout": "end+1.4",
+   "speed": 0.82,
+   "blackout": "end+1.5",
    "still": "end+0.7"
   }
  ]

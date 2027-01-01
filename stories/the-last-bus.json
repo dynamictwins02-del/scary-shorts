@@ -2,7 +2,7 @@
  "slug": "the-last-bus",
  "title": "The campus shuttle driver asked if my friend was getting off too #shorts",
  "voice": "am_michael",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "bus",
@@ -21,7 +21,22 @@
   },
   {
    "set": "bus",
-   "say": "Tonight the driver asked me, is your friend getting off too?",
+   "say": "Tonight the windows were fogged up. Someone had drawn a smile in the glass. From the outside.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "look",
+     "x": 430,
+     "y": 0,
+     "size": 0.72,
+     "face": 1
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "set": "bus",
+   "say": "And the driver kept checking his mirror. Not me. The seat behind me.",
    "cast": [
     {
      "who": "hero",
@@ -38,7 +53,22 @@
      ]
     }
    ],
-   "gap": 0.35
+   "gap": 0.5
+  },
+  {
+   "set": "bus",
+   "say": "He asked, is your friend getting off too?",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sit",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5
   },
   {
    "set": "bus",
@@ -53,11 +83,17 @@
      "face": 1
     }
    ],
-   "gap": 0.5
+   "gap": 1.0,
+   "sfx": [
+    [
+     "heart",
+     "end-0.2"
+    ]
+   ]
   },
   {
    "set": "bus",
-   "say": "He checked his mirror. He stopped smiling. He said, get off. Now.",
+   "say": "He stopped smiling. His hands were shaking. He said, don't turn around. Just get off. Now.",
    "cast": [
     {
      "who": "it",
@@ -66,29 +102,54 @@
      "y": 0,
      "size": 0.85,
      "face": 1,
-     "enter": "end-1.6"
+     "enter": "end-1.8"
     },
     {
      "who": "hero",
-     "do": "sit",
+     "do": "scared",
      "x": 430,
      "y": 0,
-     "size": 0.8,
+     "size": 0.7,
      "face": 1
     }
    ],
    "gap": 0.35,
    "sfx": [
     [
-     "heart",
-     "end-1.4"
+     "riser",
+     "end-2.2"
     ]
    ],
    "light": "flicker"
   },
   {
+   "set": "bus",
+   "say": "And something cold let go of my sleeve.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "reachout",
+     "x": 190,
+     "y": 0,
+     "size": 0.85,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 470,
+     "y": 0,
+     "size": 0.7,
+     "face": 1
+    }
+   ],
+   "gap": 0.6,
+   "light": "dim",
+   "cam": "zoom"
+  },
+  {
    "set": "street",
-   "say": "So I ran. I watched it drive away, with every seat empty.",
+   "say": "I ran. I watched the bus drive away, with every seat empty.",
    "cast": [
     {
      "who": "hero",
@@ -117,11 +178,11 @@
   },
   {
    "set": "street",
-   "say": "And right beside me, someone sighed.",
+   "say": "I bent over to catch my breath. In. Out. And I heard someone breathing with me.",
    "cast": [
     {
      "who": "hero",
-     "do": "stand",
+     "do": "crouch",
      "x": 620,
      "y": 0,
      "size": 0.8,
@@ -130,14 +191,46 @@
     {
      "who": "it",
      "do": "stand",
-     "x": 380,
+     "x": 340,
      "y": 0,
      "size": 0.95,
      "face": 1,
-     "enter": "end-0.2"
+     "enter": "end-0.9"
     }
    ],
-   "gap": 0.5
+   "gap": 1.0,
+   "sfx": [
+    [
+     "breath",
+     1.4
+    ]
+   ],
+   "light": "dim"
+  },
+  {
+   "set": "street",
+   "say": "A little slower than me. Right by my ear.",
+   "cast": [
+    {
+     "who": "it",
+     "do": "loom",
+     "x": 430,
+     "y": 0,
+     "size": 1.0,
+     "face": 1
+    },
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 640,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.7,
+   "light": "dim",
+   "cam": "zoom"
   },
   {
    "set": "street",
@@ -146,9 +239,9 @@
     {
      "who": "it",
      "do": "loom",
-     "x": 400,
+     "x": 470,
      "y": 0,
-     "size": 1.05,
+     "size": 1.15,
      "face": 1
     },
     {
@@ -169,6 +262,7 @@
    ],
    "blackout": "end+1.1",
    "still": "end+0.5",
+   "speed": 0.8,
    "voice": "bm_george"
   }
  ]

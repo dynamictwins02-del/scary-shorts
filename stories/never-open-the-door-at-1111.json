@@ -2,7 +2,7 @@
  "slug": "never-open-the-door-at-1111",
  "title": "RAs tell every freshman: don't open your door at 11:11 #shorts",
  "voice": "am_michael",
- "speed": 1.0,
+ "speed": 0.95,
  "beats": [
   {
    "set": "hall",
@@ -17,21 +17,7 @@
      "face": 1
     }
    ],
-   "gap": 0.35,
-   "labels": [
-    {
-     "text": "11:11",
-     "x": 540,
-     "y": 1560,
-     "size": 1,
-     "at": 0,
-     "color": [
-      235,
-      70,
-      60
-     ]
-    }
-   ]
+   "gap": 0.35
   },
   {
    "set": "hall",
@@ -54,6 +40,22 @@
     ]
    ],
    "light": "flicker"
+  },
+  {
+   "set": "door",
+   "say": "If you look under the door, there are no feet. But the light in the hall goes out.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "crouch",
+     "x": 430,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.5,
+   "light": "dim"
   },
   {
    "set": "door",
@@ -83,7 +85,7 @@
      "face": 1
     }
    ],
-   "gap": 1.0,
+   "gap": 1.1,
    "sfx": [
     [
      "bang",
@@ -106,24 +108,24 @@
    ]
   },
   {
-   "set": "door",
-   "say": "I checked the whole hall. I counted the doors again. Eighteen.",
+   "set": "hall",
+   "say": "I checked every room. I counted the doors again, with my hand on each one. Eighteen.",
    "cast": [
     {
      "who": "hero",
      "do": "creep",
-     "x": 300,
-     "y": 0,
+     "x": 540,
+     "y": 100,
      "size": 0.8,
-     "face": 1,
-     "to_x": 520
+     "face": 1
     }
    ],
-   "gap": 0.35
+   "gap": 0.35,
+   "light": "dim"
   },
   {
    "set": "closet",
-   "say": "Then I remembered. My closet has a door.",
+   "say": "I went back to my room. I locked myself in. And then I remembered. My closet has a door.",
    "cast": [
     {
      "who": "hero",
@@ -147,6 +149,33 @@
      "end-0.4"
     ]
    ]
+  },
+  {
+   "set": "closet",
+   "say": "Something inside was breathing. Slowly. Like it had been holding it for a long time.",
+   "cast": [
+    {
+     "who": "hero",
+     "do": "scared",
+     "x": 320,
+     "y": 0,
+     "size": 0.8,
+     "face": 1
+    }
+   ],
+   "gap": 0.8,
+   "sfx": [
+    [
+     "breath",
+     0.5
+    ],
+    [
+     "scratch",
+     "end-0.8"
+    ]
+   ],
+   "light": "dim",
+   "cam": "zoom"
   },
   {
    "set": "closet",
@@ -187,8 +216,9 @@
     ]
    ],
    "light": "dim",
+   "speed": 0.85,
    "blackout": "end+1.5",
-   "still": "end+0.8"
+   "still": "end+0.7"
   }
  ]
 }
