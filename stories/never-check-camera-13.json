@@ -183,44 +183,31 @@
    "say": "He sat down. And I felt the chair sink.",
    "cast": [
     {
-     "who": "it",
-     "do": "sit",
-     "x": 330,
-     "y": 0,
-     "size": 1.2,
-     "face": 1,
-     "enter": "end-0.5"
-    },
-    {
      "who": "hero",
      "do": "sit",
-     "x": 430,
+     "x": 420,
      "y": 0,
      "size": 0.8,
-     "face": 1,
-     "then": [
-      [
-       "end-0.4",
-       "scared"
-      ]
-     ]
+     "face": 1
     }
    ],
-   "gap": 1.8,
+   "gap": 1.9,
    "sfx": [
     [
      "creak",
      "end-0.5"
     ],
     [
-     "sting",
-     "end+0.3"
+     "breath",
+     "end+0.1",
+     0.8
     ]
    ],
-   "light": "flicker",
    "speed": 0.85,
-   "blackout": "end+1.5",
-   "still": "end+0.7"
+   "blackout": "end+1.3",
+   "cam": "zoom"
   }
- ]
+ ],
+ "ending": "mystery",
+ "_cut": 1
 }

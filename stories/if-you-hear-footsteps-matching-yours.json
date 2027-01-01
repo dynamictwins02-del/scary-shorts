@@ -233,36 +233,41 @@
   },
   {
    "set": "hall",
-   "say": "It laughed first.",
+   "say": "I think, I'm the echo.",
    "cast": [
     {
-     "who": "it",
-     "do": "loom",
-     "x": 400,
-     "y": 40,
-     "size": 1.05,
-     "face": 1
+     "who": "friend",
+     "do": "stand",
+     "x": 540,
+     "y": -290,
+     "size": 0.3,
+     "face": -1
     },
     {
-     "who": "friend",
-     "do": "scared",
+     "who": "it",
+     "do": "stand",
      "x": 640,
      "y": 110,
      "size": 0.8,
-     "face": 1
+     "face": -1
     }
    ],
    "gap": 1.8,
    "sfx": [
     [
-     "sting",
-     "end-0.1"
+     "heart",
+     0.5
+    ],
+    [
+     "step",
+     "end+0.5"
     ]
    ],
-   "light": "flicker",
+   "light": "dim",
    "speed": 0.82,
-   "blackout": "end+1.5",
-   "still": "end+0.7"
+   "blackout": "end+1.1",
+   "cam": "pull"
   }
- ]
+ ],
+ "ending": "narrator"
 }

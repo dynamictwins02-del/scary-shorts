@@ -107,7 +107,8 @@
    "woods"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "narrator"
  },
  {
   "date": "2026-12-30",
@@ -120,7 +121,8 @@
    "shower"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "monster"
  },
  {
   "date": "2026-12-30",
@@ -133,7 +135,8 @@
    "street"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "monster"
  },
  {
   "date": "2026-12-30",
@@ -146,7 +149,8 @@
    "guard"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "monster"
  },
  {
   "date": "2026-12-30",
@@ -159,7 +163,8 @@
    "living"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "monster"
  },
  {
   "date": "2026-12-30",
@@ -172,7 +177,8 @@
    "hall"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "mystery"
  },
  {
   "date": "2026-12-30",
@@ -198,7 +204,8 @@
    "hall"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "narrator"
  },
  {
   "date": "2026-12-30",
@@ -210,7 +217,8 @@
    "street"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "mystery"
  },
  {
   "date": "2026-12-30",
@@ -225,7 +233,8 @@
    "stairs"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "mystery"
  },
  {
   "date": "2026-12-30",
@@ -237,7 +246,8 @@
    "desk"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "narrator"
  },
  {
   "date": "2026-12-30",
@@ -251,7 +261,8 @@
    "woods"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "mystery"
  },
  {
   "date": "2026-12-30",
@@ -265,7 +276,8 @@
    "street"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "mystery"
  },
  {
   "date": "2026-12-30",
@@ -277,7 +289,8 @@
    "bus"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "mystery"
  },
  {
   "date": "2026-12-30",
@@ -290,7 +303,8 @@
    "dorm"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "monster"
  },
  {
   "date": "2026-12-30",
@@ -305,7 +319,8 @@
    "living"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "monster"
  },
  {
   "date": "2026-12-30",
@@ -317,7 +332,8 @@
    "guard"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "mystery"
  },
  {
   "date": "2026-12-30",
@@ -343,7 +359,8 @@
    "lobby"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "mystery"
  },
  {
   "date": "2026-12-30",
@@ -356,19 +373,21 @@
    "dorm"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "monster"
  },
  {
   "date": "2026-12-30",
   "slug": "if-you-hear-footsteps-matching-yours",
   "title": "Nurses learn this rule before they use the tunnel #shorts",
   "premise": "There's a tunnel under our hospital. Every new nurse learns one rule.",
-  "twist": "It laughed first.",
+  "twist": "the narrator is the echo",
   "sets": [
    "hall"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "narrator"
  },
  {
   "date": "2026-12-30",
@@ -380,20 +399,22 @@
    "car"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "monster"
  },
  {
   "date": "2026-12-30",
   "slug": "if-someone-answers-attendance-twice",
   "title": "A substitute teacher's note: if someone answers twice, leave #shorts",
   "premise": "I'm a substitute teacher. The note on the desk had one line.",
-  "twist": "So did something behind me.",
+  "twist": "the narrator has answered twice himself",
   "sets": [
    "classroom",
    "hall"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "narrator"
  },
  {
   "date": "2026-12-30",
@@ -407,7 +428,8 @@
    "hall"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "monster"
  },
  {
   "date": "2026-12-30",
@@ -419,7 +441,8 @@
    "woods"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "narrator"
  },
  {
   "date": "2026-12-30",
@@ -431,7 +454,8 @@
    "lobby"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "mystery"
  },
  {
   "date": "2026-12-30",
@@ -445,7 +469,8 @@
    "hall"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "mystery"
  },
  {
   "date": "2026-12-30",
@@ -459,7 +484,8 @@
    "living"
   ],
   "privacy": "private",
-  "note": "upload status is in batch1.json"
+  "note": "upload status is in batch1.json",
+  "ending": "monster"
  },
  {
   "date": "2026-12-30",
@@ -485,7 +511,8 @@
   "sets": [
    "street"
   ],
-  "made_with": "Higgsfield, by the owner"
+  "made_with": "Higgsfield, by the owner",
+  "ending": "narrator"
  },
  {
   "date": "2027-01-01",
@@ -496,7 +523,8 @@
   "sets": [
    "bedroom"
   ],
-  "script_by": "the owner"
+  "script_by": "the owner",
+  "ending": "monster"
  },
  {
   "date": "2027-01-01",
@@ -508,7 +536,8 @@
    "street",
    "bedroom"
   ],
-  "script_by": "the owner"
+  "script_by": "the owner",
+  "ending": "monster"
  },
  {
   "date": "2027-01-01",
@@ -519,6 +548,7 @@
   "sets": [
    "looping hallway"
   ],
-  "script_by": "the owner"
+  "script_by": "the owner",
+  "ending": "narrator"
  }
 ]

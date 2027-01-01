@@ -231,54 +231,23 @@
    "cam": "zoom"
   },
   {
-   "set": "bus",
+   "set": "black",
    "say": "This is your stop.",
-   "cast": [
-    {
-     "who": "it",
-     "do": "loom",
-     "x": 200,
-     "y": 0,
-     "size": 1.05,
-     "face": 1
-    },
-    {
-     "who": "it",
-     "do": "loom",
-     "x": 720,
-     "y": 0,
-     "size": 1.05,
-     "face": -1
-    },
-    {
-     "who": "it",
-     "do": "loom",
-     "x": 960,
-     "y": 0,
-     "size": 1.05,
-     "face": -1
-    },
-    {
-     "who": "hero",
-     "do": "scared",
-     "x": 450,
-     "y": 0,
-     "size": 0.8,
-     "face": 1
-    }
-   ],
-   "gap": 1.5,
+   "cast": [],
+   "gap": 1.9,
    "sfx": [
     [
-     "sting",
-     "end"
+     "breath",
+     "end+0.1",
+     0.8
     ]
    ],
-   "light": "flicker",
-   "blackout": "end+1.2",
-   "still": "end+0.5",
+   "blackout": "end+1.3",
    "speed": 0.8,
-   "voice": "bm_george"
+   "voice": "bm_george",
+   "cam": "still"
   }
- ]
+ ],
+ "ending": "mystery",
+ "_cut": 1
 }

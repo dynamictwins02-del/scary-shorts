@@ -214,41 +214,21 @@
    "light": "dim"
   },
   {
-   "set": "living",
+   "set": "black",
    "say": "And right behind me, I heard the camera click.",
-   "cast": [
-    {
-     "who": "it",
-     "do": "loom",
-     "x": 220,
-     "y": 0,
-     "size": 1.15,
-     "face": 1
-    },
-    {
-     "who": "hero",
-     "do": "scared",
-     "x": 560,
-     "y": 0,
-     "size": 0.8,
-     "face": 1
-    }
-   ],
-   "gap": 1.8,
+   "cast": [],
+   "gap": 1.9,
    "sfx": [
     [
      "knock1",
      "end"
-    ],
-    [
-     "sting",
-     "end+0.2"
     ]
    ],
-   "light": "dim",
    "speed": 0.87,
-   "blackout": "end+1.5",
-   "still": "end+0.7"
+   "blackout": "end+1.3",
+   "cam": "still"
   }
- ]
+ ],
+ "ending": "mystery",
+ "_cut": 1
 }

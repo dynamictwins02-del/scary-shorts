@@ -8,7 +8,11 @@ Add `--stills` to draw one picture per beat (`still0.png` ...) without rendering
 - First line is the hook. One clear situation, steady escalation, and an ending that changes what came before. Short sentences.
 - Rotate the style: realistic, ghosts, internet horror, campus. Never reuse a premise or twist in `history.json`, and avoid the sets used in the last two entries.
 - Build dread before the twist: three or more specific, sensory details (a sound, a smell, something cold, something almost normal), each worse than the last. Slow the scariest lines with beat `speed` .8 to .88. See `batch1_long.py`.
-- End on the monster (`it`, standing, sitting or lying, size .6 or more) with a `blackout`: the camera then lunges at its face by itself.
+- Signature opening, same on every video: the light flickers on (engine does it, `opener` true by default), the action is already under way, and the first line states one strange fact calmly.
+- Rotate the ending, never the same type twice in a row (check `ending` in `history.json`). Set the story's `ending`:
+  - `monster`: show it. Last beat has `it`, size .6 or more, and a `blackout`; the camera lunges at its face by itself.
+  - `mystery`: never show or explain it. Last line over `set: black`, or the hero alone with nothing there.
+  - `narrator`: the viewer realizes the narrator was the problem all along. Plant two fair clues earlier.
 - Suspense, not gore. No self-harm, no sexual content, no harm to children, no real people, brands or real crimes, never claimed as true.
 - The stick figure `hero` must act in almost every beat, and the action must match the words.
 

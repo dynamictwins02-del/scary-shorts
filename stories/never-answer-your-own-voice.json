@@ -243,5 +243,6 @@
    "blackout": "end+1.0",
    "speed": 0.85
   }
- ]
+ ],
+ "ending": "narrator"
 }

@@ -205,34 +205,28 @@
    "say": "I'm early.",
    "cast": [
     {
-     "who": "it",
-     "do": "loom",
-     "x": 300,
-     "y": -30,
-     "size": 1.15,
-     "face": 1
-    },
-    {
      "who": "hero",
-     "do": "scared",
+     "do": "phone",
      "x": 640,
      "y": -30,
      "size": 0.8,
      "face": 1
     }
    ],
-   "gap": 1.8,
+   "gap": 1.9,
    "sfx": [
     [
-     "sting",
-     "end+0.1"
+     "breath",
+     "end+0.1",
+     0.8
     ]
    ],
-   "light": "flicker",
    "speed": 0.75,
-   "blackout": "end+1.5",
-   "still": "end+0.7",
-   "voice": "bm_george"
+   "blackout": "end+1.3",
+   "voice": "bm_george",
+   "cam": "zoom"
   }
- ]
+ ],
+ "ending": "mystery",
+ "_cut": 1
 }

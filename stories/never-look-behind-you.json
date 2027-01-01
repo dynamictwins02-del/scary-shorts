@@ -208,17 +208,9 @@
    "say": "It said the next name. And my coworker said. Yeah?",
    "cast": [
     {
-     "who": "it",
-     "do": "reachout",
-     "x": 330,
-     "y": -30,
-     "size": 1.15,
-     "face": 1
-    },
-    {
      "who": "friend",
      "do": "stand",
-     "x": 620,
+     "x": 560,
      "y": -30,
      "size": 0.8,
      "face": 1
@@ -226,23 +218,25 @@
     {
      "who": "hero",
      "do": "scared",
-     "x": 850,
+     "x": 800,
      "y": -30,
      "size": 0.8,
      "face": 1
     }
    ],
-   "gap": 1.8,
+   "gap": 1.9,
    "sfx": [
     [
-     "sting",
-     "end"
+     "breath",
+     "end+0.1",
+     0.8
     ]
    ],
-   "light": "flicker",
    "speed": 0.88,
-   "blackout": "end+1.5",
-   "still": "end+0.7"
+   "blackout": "end+1.3",
+   "cam": "zoom"
   }
- ]
+ ],
+ "ending": "mystery",
+ "_cut": 1
 }

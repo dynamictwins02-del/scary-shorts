@@ -263,34 +263,10 @@
    "light": "dim"
   },
   {
-   "set": "elevatoropen",
+   "set": "black",
    "say": "See you yesterday.",
-   "cast": [
-    {
-     "who": "it",
-     "do": "loom",
-     "x": 560,
-     "y": -60,
-     "size": 0.85,
-     "face": -1,
-     "to_size": 1.05,
-     "clip": [
-      250,
-      340,
-      830,
-      1240
-     ]
-    },
-    {
-     "who": "hero",
-     "do": "scared",
-     "x": 260,
-     "y": 0,
-     "size": 0.8,
-     "face": 1
-    }
-   ],
-   "gap": 1.8,
+   "cast": [],
+   "gap": 1.9,
    "msgs": [
     [
      "them",
@@ -299,15 +275,18 @@
    ],
    "sfx": [
     [
-     "sting",
-     "end"
+     "breath",
+     "end+0.1",
+     0.8
     ]
    ],
    "pop": 0.1,
    "speed": 0.8,
-   "blackout": "end+1.5",
-   "still": "end+0.7",
-   "voice": "bm_george"
+   "blackout": "end+1.3",
+   "voice": "bm_george",
+   "cam": "still"
   }
- ]
+ ],
+ "ending": "mystery",
+ "_cut": 1
 }

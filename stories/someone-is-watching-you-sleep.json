@@ -250,5 +250,6 @@
    "blackout": "end+1.5",
    "still": "end+0.7"
   }
- ]
+ ],
+ "ending": "monster"
 }

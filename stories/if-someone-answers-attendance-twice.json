@@ -304,40 +304,40 @@
   },
   {
    "set": "hall",
-   "say": "And right behind me, in my voice. Here.",
+   "say": "She went pale. She said. But you already answered.",
    "cast": [
     {
-     "who": "it",
-     "do": "loom",
-     "x": 400,
-     "y": 40,
-     "size": 1.05,
-     "face": 1
+     "who": "friend",
+     "do": "scared",
+     "x": 760,
+     "y": 90,
+     "size": 0.8,
+     "face": -1
     },
     {
      "who": "hero",
-     "do": "scared",
-     "x": 640,
+     "do": "stand",
+     "x": 400,
      "y": 100,
-     "size": 0.8,
-     "face": 1
+     "size": 0.8
     }
    ],
    "gap": 1.8,
    "sfx": [
     [
-     "riser",
-     "end-2.0"
+     "heart",
+     0.9
     ],
     [
      "sting",
-     "end-0.1"
+     "end+0.1"
     ]
    ],
-   "light": "flicker",
+   "light": "dim",
    "speed": 0.85,
-   "blackout": "end+1.5",
-   "still": "end+0.7"
+   "blackout": "end+1.0",
+   "cam": "zoom"
   }
- ]
+ ],
+ "ending": "narrator"
 }

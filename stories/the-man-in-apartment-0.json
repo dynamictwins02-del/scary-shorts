@@ -279,42 +279,26 @@
    "light": "flicker"
   },
   {
-   "set": "hall",
+   "set": "black",
    "say": "And behind me, a chair slid out from the table.",
-   "cast": [
-    {
-     "who": "it",
-     "do": "loom",
-     "x": 540,
-     "y": -60,
-     "size": 0.75,
-     "face": 1,
-     "to_size": 1.05
-    },
-    {
-     "who": "hero",
-     "do": "scared",
-     "x": 330,
-     "y": 90,
-     "size": 0.8,
-     "face": 1
-    }
-   ],
-   "gap": 1.8,
+   "cast": [],
+   "gap": 1.9,
    "sfx": [
     [
      "creak",
      "end-0.4"
     ],
     [
-     "sting",
-     "end+0.3"
+     "breath",
+     "end+0.1",
+     0.8
     ]
    ],
-   "light": "flicker",
    "speed": 0.88,
-   "blackout": "end+1.5",
-   "still": "end+0.7"
+   "blackout": "end+1.3",
+   "cam": "still"
   }
- ]
+ ],
+ "ending": "mystery",
+ "_cut": 1
 }

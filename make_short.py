@@ -177,7 +177,7 @@ _sets={}
 x0_=lambda c:(c.get('x',0)*.0137)%1
 def lunge(b):
     HT={'stand':.9,'loom':.9,'walk':.9,'reachout':.88,'sit':.68,'hide':-.02}
-    if 'blackout' not in b: return None
+    if 'blackout' not in b or b.get('ending','monster')!='monster': return None  # only monster endings lunge
     c=[c for c in b.get('cast',[]) if c['who']=='it' and c['do'] in HT and c.get('to_size',c.get('size',.8))>=(.45 if c['do']=='hide' else .6)]
     if not c: return None
     c=max(c,key=lambda c:c.get('to_size',c.get('size',.8)));s=c.get('to_size',c.get('size',.8))
@@ -314,6 +314,13 @@ def sfx(k):
         n=int(1.3*SR);t=np.arange(n)/SR;a=.9*np.sin(2*np.pi*(62+70*np.exp(-t*35))*t)*env(n,.001,.16)+.5*np.convolve(rng.normal(size=n),np.ones(5)/5,'same')*env(n,.001,.05);a+=.22*np.sin(2*np.pi*233*t)*env(n,.002,.3);e=a.copy()
         for d_,g_ in((.13,.35),(.29,.2)): j=int(d_*SR);e[j:]+=g_*a[:-j]
         return e
+    if k=='opener':  # channel signature: a light struggles on, then two low notes
+        n=int(1.5*SR);t=np.arange(n)/SR;o=np.zeros(n);c_=int(.05*SR);tt=np.arange(c_)/SR
+        for x in(0,.17,.36): j=int(x*SR);o[j:j+c_]+=.6*np.sin(2*np.pi*1700*tt)*np.exp(-tt/.003)+.3*rng.normal(size=c_)*np.exp(-tt/.005)
+        o+=.07*np.sign(np.sin(2*np.pi*120*t))*np.exp(-t/.5)*(t>.17)
+        for x,f_ in((.36,98),(.64,69.3)):
+            j=int(x*SR);u=t[:n-j];o[j:]+=.34*(np.sin(2*np.pi*f_*u)+.4*np.sin(2*np.pi*f_*2.01*u)+.2*np.sin(2*np.pi*f_*3.02*u))*np.exp(-u/.30)*np.minimum(1,u/.004)
+        return o*np.minimum(1,(1.5-t)/.1)
     if k=='click':
         n=int(.06*SR);t=np.arange(n)/SR;return .8*np.sin(2*np.pi*1500*t)*np.exp(-t/.004)+.5*rng.normal(size=n)*np.exp(-t/.006)
     raise SystemExit('unknown sfx '+k)
@@ -336,6 +343,9 @@ def main():
     from kokoro_onnx import Kokoro
     k=Kokoro(HERE+'/models/kokoro-v1.0.onnx',HERE+'/models/voices-v1.0.bin')
     t0=0;V=[];caps=[];fx=[];beats=st['beats']
+    for b in beats: b['ending']=st.get('ending','monster')
+    OPEN=st.get('opener',True);off=lambda T:OPEN and (.06<=T<.17 or .235<=T<.36)
+    if OPEN: fx.append((0,'opener',1.1))
     for b in beats:
         if b['say']:
             a,_=k.create(b['say'],voice=b.get('voice',st['voice']),speed=b.get('speed',st['speed']),lang='en-us')
@@ -389,8 +399,14 @@ def main():
     q=int((t0-.35)*SR);mix[q:]*=0
     import soundfile as sf;sf.write(TMP+'.wav',mix/max(1,np.abs(mix).max()/.95),SR)
     print('length %.1fs'%t0);assert t0<59.5,'too long for a Short under 60s'
-    if '--audio' in sys.argv:  # new sound on a finished video, picture untouched
-        subprocess.run(['ffmpeg','-y','-v','error','-i',out,'-i',TMP+'.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-15:TP=-1.5','-c:a','aac','-b:a','160k','-ar','48000','-movflags','+faststart','-shortest',TMP+'.mp4'],check=True);__import__('shutil').move(TMP+'.mp4',out);return
+    if '--audio' in sys.argv or '--finish' in sys.argv:
+        vf=['-c:v','copy']
+        if '--finish' in sys.argv:  # add the opening flicker and an early cut to black to a finished picture
+            lb=beats[-1];e_='between(t,0.06,0.165)+between(t,0.235,0.355)'
+            if 'blackout' in lb: e_+='+gte(t,%.3f)'%(lb['_t0']+when(lb['blackout'],lb))
+            vf=['-vf',"drawbox=x=0:y=0:w=iw:h=ih:color=black:t=fill:enable='%s'"%e_,'-c:v','libx264','-crf','20','-preset','veryfast','-pix_fmt','yuv420p']
+         # new sound on a finished video, picture untouched
+        subprocess.run(['ffmpeg','-y','-v','error','-i',out,'-i',TMP+'.wav','-map','0:v','-map','1:a',*vf,'-af','loudnorm=I=-15:TP=-1.5','-c:a','aac','-b:a','160k','-ar','48000','-movflags','+faststart','-shortest',TMP+'.mp4'],check=True);__import__('shutil').move(TMP+'.mp4',out);return
     cc={}
     def cap(txt):
         if txt not in cc:
@@ -402,6 +418,7 @@ def main():
     def frame(b,fn,t,i):
         im=fn(t,b['_dur']);T=b['_t0']+t
         im=im+G[i%6]
+        if off(T): im=im*.04
         for s,e,x in caps:
             if s<=T<e:
                 c,a=cap(x);y=b.get('capy',1120 if b.get('scene','').startswith('door') else 1370);im[y:y+300]=im[y:y+300]*(1-a)+c*a

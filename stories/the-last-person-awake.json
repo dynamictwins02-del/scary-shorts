@@ -235,5 +235,6 @@
    "blackout": "end+0.8",
    "still": "end+0.3"
   }
- ]
+ ],
+ "ending": "narrator"
 }

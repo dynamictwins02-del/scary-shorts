@@ -24,75 +24,10 @@
   "youtube_id": "3TgQYZmvO_U"
  },
  {
-  "slug": "the-night-guard",
-  "title": "I guard 412 mannequins. Tonight I counted 411. #shorts",
-  "teaser": "The night guard counts the mannequins every hour."
- },
- {
-  "slug": "the-babysitter",
-  "title": "The baby monitor has a second channel #shorts",
-  "teaser": "Channel one was the nursery."
- },
- {
-  "slug": "the-empty-classroom",
-  "title": "I erase the same chalkboard every night in a locked classroom #shorts",
-  "teaser": "Room 214 has been closed for years."
- },
- {
   "slug": "your-reflection-is-delayed",
   "title": "I edit videos, so I noticed my reflection has lag #shorts",
   "teaser": "My reflection is four frames late.",
   "youtube_id": "_jl_RG17Gmc"
- },
- {
-  "slug": "you-keep-waking-up-at-333",
-  "title": "A sleep study filmed me at 3:33 a.m. #shorts",
-  "teaser": "I joined a sleep study to find out why I wake up."
- },
- {
-  "slug": "your-shadow-is-missing",
-  "title": "I count my shadows on the walk home. Tonight there were 2. #shorts",
-  "teaser": "There are eleven street lights on my way home."
- },
- {
-  "slug": "a-text-from-tomorrow",
-  "title": "I got a text from my own number, dated tomorrow #shorts",
-  "teaser": "The warning came from me."
- },
- {
-  "slug": "the-last-person-awake",
-  "title": "One viewer never leaves my 24-hour study stream #shorts",
-  "teaser": "They are always awake when I am."
- },
- {
-  "slug": "your-camera-caught-something",
-  "title": "My trail camera took 5 photos. The last one was inside. #shorts",
-  "teaser": "I put a trail camera out for deer."
- },
- {
-  "slug": "the-man-in-apartment-0",
-  "title": "I deliver food to apartment 0. It always orders for one. #shorts",
-  "teaser": "The best tipper on my route lives in apartment 0."
- },
- {
-  "slug": "the-voice-in-your-head",
-  "title": "My earbuds read me a text I never got #shorts",
-  "teaser": "My earbuds read my messages out loud."
- },
- {
-  "slug": "someone-is-watching-you-sleep",
-  "title": "My snoring app recorded 42 clips. I listened to all of them. #shorts",
-  "teaser": "It only records when it hears a sound."
- },
- {
-  "slug": "you-werent-alone-in-your-room",
-  "title": "My robot vacuum mapped my bedroom. It marked 4 feet. #shorts",
-  "teaser": "It draws a map of everything it bumps into."
- },
- {
-  "slug": "never-check-camera-13",
-  "title": "We have 12 cameras. Never check camera 13. #shorts",
-  "teaser": "The storage unit night shift has one rule."
  },
  {
   "slug": "never-count-the-children-after-midnight",
@@ -101,71 +36,162 @@
   "youtube_id": "9uC38AvUtaA"
  },
  {
-  "slug": "never-answer-the-hotel-phone-after-2-am",
-  "title": "Never answer the front desk phone after 2 a.m. #shorts",
-  "teaser": "Room 309 keeps calling. We have two floors."
+  "slug": "the-night-guard",
+  "title": "I guard 412 mannequins. Tonight I counted 411. #shorts",
+  "teaser": "The night guard counts the mannequins every hour.",
+  "ending": "monster"
  },
  {
-  "slug": "never-look-through-your-neighbors-window",
-  "title": "I looked in my neighbor's window and saw my apartment #shorts",
-  "teaser": "Her curtains had never been open before."
+  "slug": "your-camera-caught-something",
+  "title": "My trail camera took 5 photos. The last one was inside. #shorts",
+  "teaser": "I put a trail camera out for deer.",
+  "ending": "mystery"
  },
  {
-  "slug": "if-you-hear-footsteps-matching-yours",
-  "title": "Nurses learn this rule before they use the tunnel #shorts",
-  "teaser": "If you hear footsteps matching yours, stop walking."
+  "slug": "you-keep-waking-up-at-333",
+  "title": "A sleep study filmed me at 3:33 a.m. #shorts",
+  "teaser": "I joined a sleep study to find out why I wake up.",
+  "ending": "narrator"
  },
  {
-  "slug": "never-sit-in-the-empty-front-seat",
-  "title": "I drive rideshare at night. Nobody sits up front. #shorts",
-  "teaser": "It is the only rule in my car."
- },
- {
-  "slug": "if-someone-answers-attendance-twice",
-  "title": "A substitute teacher's note: if someone answers twice, leave #shorts",
-  "teaser": "The regular teacher left one instruction."
- },
- {
-  "slug": "never-open-the-door-at-1111",
-  "title": "RAs tell every freshman: don't open your door at 11:11 #shorts",
-  "teaser": "Every night, one knock on every door."
- },
- {
-  "slug": "never-follow-someone-into-the-forest",
-  "title": "Search and rescue rule: never follow the one walking away #shorts",
-  "teaser": "They always wear what the missing person wore."
- },
- {
-  "slug": "never-look-behind-you",
-  "title": "At my coffee shop, never turn around if you hear your name #shorts",
-  "teaser": "I call out names all day long."
+  "slug": "the-babysitter",
+  "title": "The baby monitor has a second channel #shorts",
+  "teaser": "Channel one was the nursery.",
+  "ending": "monster"
  },
  {
   "slug": "the-copycat",
   "title": "The Copycat learns one thing about you every night #shorts",
-  "teaser": "Monster file: The Copycat."
+  "teaser": "Monster file: The Copycat.",
+  "ending": "mystery"
  },
  {
-  "slug": "the-hallway-man",
-  "title": "The Hallway Man always stands at the far end of your hall #shorts",
-  "teaser": "Monster file: The Hallway Man."
+  "slug": "someone-is-watching-you-sleep",
+  "title": "My snoring app recorded 42 clips. I listened to all of them. #shorts",
+  "teaser": "It only records when it hears a sound.",
+  "ending": "monster"
+ },
+ {
+  "slug": "a-text-from-tomorrow",
+  "title": "I got a text from my own number, dated tomorrow #shorts",
+  "teaser": "The warning came from me.",
+  "ending": "mystery"
+ },
+ {
+  "slug": "never-follow-someone-into-the-forest",
+  "title": "Search and rescue rule: never follow the one walking away #shorts",
+  "teaser": "They always wear what the missing person wore.",
+  "ending": "narrator"
+ },
+ {
+  "slug": "you-werent-alone-in-your-room",
+  "title": "My robot vacuum mapped my bedroom. It marked 4 feet. #shorts",
+  "teaser": "It draws a map of everything it bumps into.",
+  "ending": "monster"
+ },
+ {
+  "slug": "the-empty-classroom",
+  "title": "I erase the same chalkboard every night in a locked classroom #shorts",
+  "teaser": "Room 214 has been closed for years.",
+  "ending": "mystery"
+ },
+ {
+  "slug": "never-look-through-your-neighbors-window",
+  "title": "I looked in my neighbor's window and saw my apartment #shorts",
+  "teaser": "Her curtains had never been open before.",
+  "ending": "monster"
+ },
+ {
+  "slug": "the-man-in-apartment-0",
+  "title": "I deliver food to apartment 0. It always orders for one. #shorts",
+  "teaser": "The best tipper on my route lives in apartment 0.",
+  "ending": "mystery"
+ },
+ {
+  "slug": "the-last-person-awake",
+  "title": "One viewer never leaves my 24-hour study stream #shorts",
+  "teaser": "They are always awake when I am.",
+  "ending": "narrator"
+ },
+ {
+  "slug": "never-sit-in-the-empty-front-seat",
+  "title": "I drive rideshare at night. Nobody sits up front. #shorts",
+  "teaser": "It is the only rule in my car.",
+  "ending": "monster"
+ },
+ {
+  "slug": "never-answer-the-hotel-phone-after-2-am",
+  "title": "Never answer the front desk phone after 2 a.m. #shorts",
+  "teaser": "Room 309 keeps calling. We have two floors.",
+  "ending": "mystery"
+ },
+ {
+  "slug": "never-open-the-door-at-1111",
+  "title": "RAs tell every freshman: don't open your door at 11:11 #shorts",
+  "teaser": "Every night, one knock on every door.",
+  "ending": "monster"
+ },
+ {
+  "slug": "never-check-camera-13",
+  "title": "We have 12 cameras. Never check camera 13. #shorts",
+  "teaser": "The storage unit night shift has one rule.",
+  "ending": "mystery"
  },
  {
   "slug": "never-answer-your-own-voice",
   "title": "Fire lookouts are told never to answer this radio call #shorts",
   "teaser": "It is your own voice on the radio.",
-  "old_short_youtube_id": "ThSXYTY__BU"
+  "old_short_youtube_id": "ThSXYTY__BU",
+  "ending": "narrator"
+ },
+ {
+  "slug": "the-hallway-man",
+  "title": "The Hallway Man always stands at the far end of your hall #shorts",
+  "teaser": "Monster file: The Hallway Man.",
+  "ending": "monster"
+ },
+ {
+  "slug": "the-voice-in-your-head",
+  "title": "My earbuds read me a text I never got #shorts",
+  "teaser": "My earbuds read my messages out loud.",
+  "ending": "mystery"
  },
  {
   "slug": "dont-look-behind-the-shower-curtain",
   "title": "I clean rental houses. One has a strange note. #shorts",
   "teaser": "The host left one instruction about the bathroom.",
-  "old_short_youtube_id": "jt-ey4Mg7QQ"
+  "old_short_youtube_id": "jt-ey4Mg7QQ",
+  "ending": "monster"
+ },
+ {
+  "slug": "never-look-behind-you",
+  "title": "At my coffee shop, never turn around if you hear your name #shorts",
+  "teaser": "I call out names all day long.",
+  "ending": "mystery"
+ },
+ {
+  "slug": "if-someone-answers-attendance-twice",
+  "title": "A substitute teacher's note: if someone answers twice, leave #shorts",
+  "teaser": "The regular teacher left one instruction.",
+  "ending": "narrator"
  },
  {
   "slug": "the-last-bus",
   "title": "The campus shuttle driver asked if my friend was getting off too #shorts",
   "teaser": "I was the only one on the bus.",
-  "old_short_youtube_id": "i4M1X3HYwDQ"
+  "old_short_youtube_id": "i4M1X3HYwDQ",
+  "ending": "monster"
+ },
+ {
+  "slug": "your-shadow-is-missing",
+  "title": "I count my shadows on the walk home. Tonight there were 2. #shorts",
+  "teaser": "There are eleven street lights on my way home.",
+  "ending": "mystery"
+ },
+ {
+  "slug": "if-you-hear-footsteps-matching-yours",
+  "title": "Nurses learn this rule before they use the tunnel #shorts",
+  "teaser": "If you hear footsteps matching yours, stop walking.",
+  "ending": "narrator"
  }
 ]
