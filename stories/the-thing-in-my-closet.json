@@ -1,0 +1,555 @@
+{
+ "slug": "the-thing-in-my-closet",
+ "title": "I asked if someone was in my closet. It answered. #shorts",
+ "voice": "am_michael",
+ "speed": 0.93,
+ "beats": [
+  {
+   "scene": "croom",
+   "lead": 1.1,
+   "say": "Every night, at exactly three seventeen, I hear someone breathing inside my closet.",
+   "caption": "Every night, at exactly 3:17, I hear someone breathing inside my closet.",
+   "speed": 0.9,
+   "ends": 8,
+   "gap": 1,
+   "room": {
+    "door": 0.16,
+    "zoom": 0.16,
+    "to": [
+     760,
+     820
+    ]
+   },
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sleep",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "then": [
+      [
+       2.2,
+       "lie"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "tick",
+     0.0
+    ],
+    [
+     "breath",
+     0.2,
+     0.4
+    ],
+    [
+     "breath",
+     3.5,
+     0.4
+    ],
+    [
+     "breath",
+     6.1,
+     0.4
+    ]
+   ]
+  },
+  {
+   "scene": "croom",
+   "lead": 0.5,
+   "say": "Last night, I finally decided to ask if someone was there.",
+   "speed": 0.93,
+   "gap": 0.5,
+   "room": {
+    "door": 0.16,
+    "lamp": [
+     [
+      0.9,
+      0
+     ],
+     [
+      1.1,
+      0.55
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "who": "hero",
+     "do": "lie",
+     "x": 380,
+     "y": -205,
+     "size": 0.62,
+     "then": [
+      [
+       0.5,
+       "rise"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "breath",
+     -0.0,
+     0.01
+    ],
+    [
+     "click",
+     0.95
+    ]
+   ],
+   "hush": [
+    1.3,
+    "end+0.5"
+   ]
+  },
+  {
+   "scene": "croom",
+   "lead": 0.25,
+   "say": "Hello?",
+   "speed": 0.85,
+   "gap": 1.35,
+   "room": {
+    "door": 0.16,
+    "lamp": 0.55,
+    "zoom": 0.04
+   },
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sitsay",
+     "x": 380,
+     "y": -205,
+     "size": 0.62
+    }
+   ],
+   "hush": [
+    0,
+    "end+1.35"
+   ]
+  },
+  {
+   "scene": "croom",
+   "lead": 0.1,
+   "say": "Hello.",
+   "whisper": 1,
+   "voice": "bm_george",
+   "speed": 0.7,
+   "ends": 17,
+   "gap": 1,
+   "room": {
+    "door": 0.16,
+    "lamp": 0.55,
+    "zoom": 0.16,
+    "to": [
+     860,
+     760
+    ]
+   },
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sitfear",
+     "x": 380,
+     "y": -205,
+     "size": 0.62
+    }
+   ],
+   "sfx": [
+    [
+     "heart",
+     "end+0.5",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "croom",
+   "lead": 1.5,
+   "say": "I thought someone had broken into my apartment.",
+   "speed": 0.93,
+   "gap": 0.6,
+   "room": {
+    "door": [
+     [
+      0.2,
+      0.16
+     ],
+     [
+      2.6,
+      0.72
+     ]
+    ],
+    "eyes": [
+     [
+      1.9,
+      0
+     ],
+     [
+      2.8,
+      1
+     ]
+    ],
+    "lamp": 0.55,
+    "zoom": 0.1,
+    "to": [
+     820,
+     780
+    ]
+   },
+   "cast": [
+    {
+     "who": "hero",
+     "do": "sitfear",
+     "x": 380,
+     "y": -205,
+     "size": 0.62
+    }
+   ],
+   "sfx": [
+    [
+     "creak",
+     0.3
+    ],
+    [
+     "creak",
+     1.3,
+     0.8
+    ],
+    [
+     "breath",
+     2.4,
+     0.6
+    ]
+   ]
+  },
+  {
+   "scene": "croom",
+   "lead": 0.3,
+   "say": "But when I turned on my flashlight...",
+   "speed": 0.9,
+   "ends": 29,
+   "gap": 2,
+   "room": {
+    "door": 0.72,
+    "eyes": [
+     [
+      "end+0.3",
+      1
+     ],
+     [
+      "end+0.36",
+      0
+     ]
+    ],
+    "beam": [
+     [
+      "end+0.3",
+      0
+     ],
+     [
+      "end+0.36",
+      1
+     ]
+    ],
+    "lamp": 0.55,
+    "zoom": 0.12,
+    "to": [
+     860,
+     800
+    ]
+   },
+   "cast": [
+    {
+     "who": "hero",
+     "do": "aim",
+     "x": 490,
+     "y": 0,
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "riser",
+     "end-2.3",
+     0.8
+    ],
+    [
+     "click",
+     "end+0.3"
+    ],
+    [
+     "rumble",
+     "end+1.5",
+     0.4
+    ]
+   ],
+   "hush": [
+    "end+0.3",
+    "end+1.5"
+   ]
+  },
+  {
+   "scene": "selfie",
+   "lead": 2.9,
+   "say": "I saw something, standing behind me.",
+   "speed": 0.86,
+   "gap": 1.2,
+   "selfie": {
+    "who": "behind",
+    "at": 1.9,
+    "zoom": 0.2,
+    "cx": 390
+   },
+   "sfx": [
+    [
+     "click",
+     0.1,
+     0.5
+    ],
+    [
+     "heartd",
+     0.6,
+     0.28
+    ],
+    [
+     "sting",
+     2.1,
+     0.6
+    ],
+    [
+     "scratch",
+     2.9,
+     0.7
+    ],
+    [
+     "heartd",
+     3.3,
+     0.28
+    ],
+    [
+     "heartd",
+     5.9,
+     0.28
+    ]
+   ]
+  },
+  {
+   "scene": "croom",
+   "lead": 0.5,
+   "say": "Something I couldn't see, with my own eyes.",
+   "speed": 0.86,
+   "ends": 44,
+   "gap": 1,
+   "room": {
+    "door": 0.72,
+    "lamp": 0.55,
+    "zoom": 0.08,
+    "to": [
+     480,
+     800
+    ]
+   },
+   "cast": [
+    {
+     "who": "hero",
+     "do": "lookdown",
+     "x": 600,
+     "y": 0,
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "heartd",
+     0.0,
+     0.28
+    ],
+    [
+     "scratch",
+     1.4,
+     0.8
+    ],
+    [
+     "heartd",
+     2.6,
+     0.28
+    ],
+    [
+     "scratch",
+     4.2,
+     0.9
+    ]
+   ]
+  },
+  {
+   "scene": "croom",
+   "lead": 0.1,
+   "say": "",
+   "ends": 49.2,
+   "gap": 5,
+   "room": {
+    "door": 0.72,
+    "lamp": 0.55,
+    "zoom": 0.1,
+    "to": [
+     460,
+     800
+    ]
+   },
+   "cast": [
+    {
+     "who": "hero",
+     "do": "lookdown",
+     "x": 600,
+     "y": 0,
+     "size": 0.7,
+     "then": [
+      [
+       0.9,
+       "turned"
+      ],
+      [
+       3.7,
+       "lookdown"
+      ]
+     ],
+     "turn": [
+      1.1,
+      3.6
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "heart",
+     0.2,
+     0.7
+    ],
+    [
+     "breath",
+     1.5,
+     0.8
+    ]
+   ],
+   "hush": [
+    2.6,
+    5
+   ]
+  },
+  {
+   "scene": "selfie",
+   "lead": 2.5,
+   "say": "You weren't supposed to look.",
+   "whisper": 1,
+   "voice": "bm_george",
+   "speed": 0.68,
+   "ends": 55.6,
+   "gap": 1,
+   "selfie": {
+    "who": "lean",
+    "speak": 2.3,
+    "zoom": 0.2,
+    "cx": 430,
+    "glitch": "end+0.5"
+   },
+   "sfx": [
+    [
+     "riser",
+     0.0,
+     0.8
+    ],
+    [
+     "sting",
+     1.5,
+     0.6
+    ],
+    [
+     "static",
+     "end+0.5",
+     0.8
+    ]
+   ]
+  },
+  {
+   "scene": "croom",
+   "lead": 0.1,
+   "say": "",
+   "ends": 57.2,
+   "gap": 1.5,
+   "room": {
+    "door": 0.72,
+    "lamp": 0.55,
+    "zoom": 0.0,
+    "dark": [
+     [
+      0.45,
+      0
+     ],
+     [
+      0.5,
+      1
+     ]
+    ],
+    "eyes2": [
+     [
+      0.85,
+      0
+     ],
+     [
+      1.0,
+      1
+     ]
+    ]
+   },
+   "cast": [
+    {
+     "who": "hero",
+     "do": "lookdown",
+     "x": 600,
+     "y": 0,
+     "size": 0.7
+    }
+   ],
+   "sfx": [
+    [
+     "click",
+     0.45,
+     1.2
+    ],
+    [
+     "bang",
+     0.95,
+     0.9
+    ]
+   ],
+   "hush": [
+    0.45,
+    0.95
+   ]
+  },
+  {
+   "scene": "card",
+   "lead": 0.1,
+   "say": "",
+   "ends": 59.4,
+   "gap": 2,
+   "sfx": [
+    [
+     "creak",
+     0.3
+    ],
+    [
+     "breath",
+     0.9,
+     0.7
+    ]
+   ]
+  }
+ ],
+ "duck": 0.42
+}

@@ -486,5 +486,16 @@
    "street"
   ],
   "made_with": "Higgsfield, by the owner"
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "the-thing-in-my-closet",
+  "title": "I asked if someone was in my closet. It answered.",
+  "premise": "Something breathes in the closet at 3:17 and answers him.",
+  "twist": "it only shows in the phone's front camera, standing behind him",
+  "sets": [
+   "bedroom"
+  ],
+  "script_by": "the owner"
  }
 ]

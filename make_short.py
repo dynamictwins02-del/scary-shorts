@@ -156,6 +156,7 @@ scene=lambda b:stage(b) if 'set' in b else SC[b['scene']](b)
 SC={'phone':phone,'door':door,'door_feet':lambda b:door(b,True),'peephole':peephole,'bed':bed}
 # ---- stick figure stage ----
 import actors as AC
+import closet;SC.update(closet.SC)
 def when(v,b): return b['_end']+float(v[3:] or 0) if isinstance(v,str) else float(v)
 def bubbles(msgs,dots=0):
     im=Image.new('RGBA',(W,900));d=ImageDraw.Draw(im);y=20;f=F('SemiBold',50)
@@ -282,7 +283,26 @@ def sfx(k):
     if k=='riser':
         n=int(2.6*SR);t=np.arange(n)/SR;u=t/2.6;ph=2*np.pi*np.cumsum(90+260*u**2)/SR
         return .2*u**2*(np.sin(ph)+.7*np.sin(ph*1.06)+.5*np.sin(ph*2.03))*np.minimum(1,(2.6-t)/.03)
+    if k=='tick':
+        o=np.zeros(8*SR);n=int(.03*SR);t=np.arange(n)/SR
+        for i in range(16): j=int(i*.5*SR);o[j:j+n]+=.16*np.sin(2*np.pi*(2300 if i%2 else 1900)*t)*np.exp(-t/.004)
+        return o
+    if k=='rumble':
+        n=int(4*SR);t=np.arange(n)/SR;return (.5*np.sin(2*np.pi*36*t+2*np.sin(2*np.pi*.7*t))+.3*np.sin(2*np.pi*54*t)+2.2*np.convolve(rng.normal(size=n),np.ones(400)/400,'same'))*np.minimum(1,t/.8)*np.minimum(1,(4-t)/1.2)
+    if k=='heartd':
+        a=np.tanh(4.5*sfx('heart'));return .5*a+.18*np.roll(a,int(.09*SR))
+    if k=='click':
+        n=int(.06*SR);t=np.arange(n)/SR;return .8*np.sin(2*np.pi*1500*t)*np.exp(-t/.004)+.5*rng.normal(size=n)*np.exp(-t/.006)
     raise SystemExit('unknown sfx '+k)
+def whisper(a):
+    """turn a spoken line into a whisper: keep the shape of the mouth, replace the voice with breath, add an echo"""
+    N,hp=768,192;w=np.hanning(N);a=np.r_[np.zeros(N),a,np.zeros(N)];rng=np.random.default_rng(9);nz=rng.normal(size=len(a));o=np.zeros(len(a));f=np.fft.rfftfreq(N,1/SR)
+    tilt=np.clip(f/900,.12,1)*np.where(f>7500,.5,1);ker=np.hanning(15);ker/=ker.sum()
+    for i in range(0,len(a)-N,hp):
+        M=np.convolve(np.abs(np.fft.rfft(a[i:i+N]*w)),ker,'same');Z=np.fft.rfft(nz[i:i+N]*w);o[i:i+N]+=np.fft.irfft(M*tilt*Z/(np.convolve(np.abs(Z),ker,'same')+1e-6))*w
+    o=o[N:];o=np.r_[o,np.zeros(int(1.1*SR))];e=o.copy()
+    for d,g in((.17,.34),(.34,.2),(.55,.11)): j=int(d*SR);e[j:]+=g*o[:-j]
+    return e/np.abs(e).max()*.8
 def drone(n):
     t=np.arange(n)/SR;rng=np.random.default_rng(1)
     s=sum(a*np.sin(2*np.pi*f*t+1.5*np.sin(2*np.pi*r*t)) for f,a,r in((55,.5,.05),(58.3,.35,.07),(110.7,.16,.03),(164,.07,.11)))
@@ -294,43 +314,65 @@ def main():
     k=Kokoro(HERE+'/models/kokoro-v1.0.onnx',HERE+'/models/voices-v1.0.bin')
     t0=0;V=[];caps=[];fx=[];beats=st['beats']
     for b in beats:
-        a,_=k.create(b['say'],voice=b.get('voice',st['voice']),speed=b.get('speed',st['speed']),lang='en-us')
-        nz=np.where(np.abs(a)>.01)[0];a=a[max(0,nz[0]-600):nz[-1]+1800]
-        lead=.35 if b.get('sfx') and b['sfx'][0][1]==0 else .08
-        L=len(a)/SR;b['_t0']=t0;b['_end']=lead+L;b['_dur']=lead+L+b['gap'];b['_knocks']=[];b['_hits']=[]
+        if b['say']:
+            a,_=k.create(b['say'],voice=b.get('voice',st['voice']),speed=b.get('speed',st['speed']),lang='en-us')
+            nz=np.where(np.abs(a)>.01)[0];a=a[max(0,nz[0]-600):nz[-1]+1800]
+        else: a=np.zeros(240)
+        lead=b.get('lead',.35 if b.get('sfx') and b['sfx'][0][1]==0 else .08)
+        L=len(a)/SR
+        if b.get('whisper'): a=whisper(a)
+        if 'ends' in b: b['gap']=max(.15,b['ends']-t0-lead-L)
+        b['_t0']=t0;b['_end']=lead+L;b['_dur']=lead+L+b['gap'];b['_knocks']=[];b['_hits']=[]
         V.append((t0+lead,a))
-        for name,at in b.get('sfx',[]):
+        for name,at,*gn in b.get('sfx',[]):
             if name=='knock':
                 b['_knocks']=[b['_end']+.15+i*.75 for i in range(3)]
                 fx+=[(t0+q,'knock1') for q in b['_knocks']]
             else:
                 q=b['_end']+.2 if not isinstance(at,str) and at<0 else when(at,b)
-                fx.append((t0+q,name))
+                fx.append((t0+q,name,*gn))
                 if name=='bang': b['_hits'].append(q)
         if 'set' in b and lunge(b): fx.append((t0+lunge(b)[0]+.1,'bang'));fx.append((t0+lunge(b)[0]-.1,'scratch'))
-        words=b['say'].split();ch=[];cur=[]
+        words=b.get('caption',b['say']).split();ch=[];cur=[]
         for w in words:
             cur.append(w)
             if len(cur)>=3 or re.search(r'[.,?!]$',w): ch.append(cur);cur=[]
         if cur: ch.append(cur)
         wt=[sum(len(w)+1 for w in c)+(7 if re.search(r'[.?!]$',c[-1]) else 3 if c[-1][-1]==',' else 0) for c in ch]
-        wt[-1]-=5;s=t0+lead
+        if wt: wt[-1]-=5
+        s=t0+lead
+        if not words: ch=[]
         for c,x in zip(ch,wt):
-            e=s+L*x/sum(wt);caps.append((s,e,' '.join(c)));s=e
+            e=s+L*x/sum(wt);caps.append((s,e,('\x01' if b.get('whisper') else '')+' '.join(c)));s=e
         t0+=b['_dur']
     n=int(t0*SR)+SR//10;mix=drone(n)
     def add(at,a,g=1):
         i=int(at*SR);a=a[:max(0,n-i)];mix[i:i+len(a)]+=a*g
+    for b in beats:
+        if 'hush' in b:  # the room goes dead quiet
+            i,j=[int((b['_t0']+when(v,b))*SR) for v in b['hush']];mix[i:j]*=.04
+    for at,nm,*gn in fx:add(at,sfx(nm),gn[0] if gn else 1)
+    st.setdefault('duck',.42)
+    if st.get('duck'):  # background drops while someone speaks
+        g=np.ones(n)
+        for (at,v_),b in zip(V,beats):
+            if b['say']: g[max(0,int((at-.12)*SR)):int(at*SR)+len(v_)]=st['duck']
+        w_=int(.16*SR);g=np.convolve(np.pad(g,w_,mode='edge'),np.ones(w_)/w_,'same')[w_:-w_];mix*=g[:n]
     for at,a in V:add(at,a,.95)
-    for at,nm in fx:add(at,sfx(nm))
+    if '--levels' in sys.argv:
+        def hp_(x): F_=np.fft.rfft(x);F_[np.fft.rfftfreq(len(x),1/SR)<250]=0;return np.fft.irfft(F_,len(x))  # what a phone speaker plays
+        for (at,v_),b in zip(V,beats):
+            if b['say']: i=int(at*SR);j=i+len(v_);r_=lambda x:20*np.log10(1e-6+np.sqrt((hp_(x)**2).mean()));print('voice %+.0f dB over the rest: %s'%(r_(v_*.95)-r_(mix[i:j]-v_[:max(0,n-i)]*.95),b['say'][:40]))
     q=int((t0-.35)*SR);mix[q:]*=0
     import soundfile as sf;sf.write(TMP+'.wav',mix/max(1,np.abs(mix).max()/.95),SR)
     print('length %.1fs'%t0);assert t0<59.5,'too long for a Short under 60s'
+    if '--audio' in sys.argv:  # new sound on a finished video, picture untouched
+        subprocess.run(['ffmpeg','-y','-v','error','-i',out,'-i',TMP+'.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-15:TP=-1.5','-c:a','aac','-b:a','160k','-ar','48000','-movflags','+faststart','-shortest',TMP+'.mp4'],check=True);__import__('shutil').move(TMP+'.mp4',out);return
     cc={}
     def cap(txt):
         if txt not in cc:
-            im=Image.new('RGBA',(W,300));d=ImageDraw.Draw(im);ls=wrap(d,txt.upper(),CAPF,900)
-            for i,l in enumerate(ls): d.text((540,(150 if len(ls)==1 else 95+i*105)),l,font=CAPF,fill='white',anchor='mm',stroke_width=9,stroke_fill='black')
+            im=Image.new('RGBA',(W,300));d=ImageDraw.Draw(im);ls=wrap(d,txt.strip('\x01').upper(),CAPF,900)
+            for i,l in enumerate(ls): d.text((540,(150 if len(ls)==1 else 95+i*105)),l,font=CAPF,fill=(255,92,80) if txt[0]=='\x01' else 'white',anchor='mm',stroke_width=9,stroke_fill='black')
             a=np.asarray(im).astype(np.float32);cc[txt]=(a[...,:3],a[...,3:]/255)
         return cc[txt]
     rng=np.random.default_rng(0);G=[cv2.resize(rng.normal(0,4,(H//2,W//2)).astype(np.float32),(W,H))[...,None] for _ in range(6)]
