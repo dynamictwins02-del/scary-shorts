@@ -509,5 +509,16 @@
    "bedroom"
   ],
   "script_by": "the owner"
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "the-exit-that-takes-you-back",
+  "title": "Every exit in this building takes me back inside",
+  "premise": "Every exit door opens onto another version of the same hallway.",
+  "twist": "another him says he is the reason it exists; the hallways form his own face",
+  "sets": [
+   "looping hallway"
+  ],
+  "script_by": "the owner"
  }
 ]

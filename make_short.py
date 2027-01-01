@@ -158,6 +158,7 @@ SC={'phone':phone,'door':door,'door_feet':lambda b:door(b,True),'peephole':peeph
 import actors as AC
 import closet;SC.update(closet.SC)
 import shadow;SC.update(shadow.SC)
+import exitloop;SC.update(exitloop.SC)
 def when(v,b): return b['_end']+float(v[3:] or 0) if isinstance(v,str) else float(v)
 def bubbles(msgs,dots=0):
     im=Image.new('RGBA',(W,900));d=ImageDraw.Draw(im);y=20;f=F('SemiBold',50)
@@ -303,6 +304,16 @@ def sfx(k):
         return o
     if k=='hum':  # a light bulb about to fail
         n=int(1.6*SR);t=np.arange(n)/SR;return .09*np.sign(np.sin(2*np.pi*120*t))*(rng.random(n//900+1).repeat(900)[:n]>.45)
+    if k=='whoosh':
+        n=int(.95*SR);t=np.arange(n)/SR;nz=rng.normal(size=n);a=np.convolve(nz,np.ones(10)/10,'same')-np.convolve(nz,np.ones(70)/70,'same');return 1.5*a*np.sin(np.pi*t/.95)**2.5
+    if k=='alarm':  # a far-off emergency siren
+        n=int(7.6*SR);t=np.arange(n)/SR;f_=430+150*np.sin(2*np.pi*.42*t);ph=2*np.pi*np.cumsum(f_)/SR;a=np.convolve(np.sign(np.sin(ph)),np.ones(14)/14,'same');e=a.copy()
+        for d_,g_ in((.21,.5),(.43,.3)): j=int(d_*SR);e[j:]+=g_*a[:-j]
+        return .05*e*np.minimum(1,t/.6)*np.minimum(1,(7.6-t)/1.5)
+    if k=='slam':
+        n=int(1.3*SR);t=np.arange(n)/SR;a=.9*np.sin(2*np.pi*(62+70*np.exp(-t*35))*t)*env(n,.001,.16)+.5*np.convolve(rng.normal(size=n),np.ones(5)/5,'same')*env(n,.001,.05);a+=.22*np.sin(2*np.pi*233*t)*env(n,.002,.3);e=a.copy()
+        for d_,g_ in((.13,.35),(.29,.2)): j=int(d_*SR);e[j:]+=g_*a[:-j]
+        return e
     if k=='click':
         n=int(.06*SR);t=np.arange(n)/SR;return .8*np.sin(2*np.pi*1500*t)*np.exp(-t/.004)+.5*rng.normal(size=n)*np.exp(-t/.006)
     raise SystemExit('unknown sfx '+k)
