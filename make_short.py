@@ -157,6 +157,7 @@ SC={'phone':phone,'door':door,'door_feet':lambda b:door(b,True),'peephole':peeph
 # ---- stick figure stage ----
 import actors as AC
 import closet;SC.update(closet.SC)
+import shadow;SC.update(shadow.SC)
 def when(v,b): return b['_end']+float(v[3:] or 0) if isinstance(v,str) else float(v)
 def bubbles(msgs,dots=0):
     im=Image.new('RGBA',(W,900));d=ImageDraw.Draw(im);y=20;f=F('SemiBold',50)
@@ -291,6 +292,17 @@ def sfx(k):
         n=int(4*SR);t=np.arange(n)/SR;return (.5*np.sin(2*np.pi*36*t+2*np.sin(2*np.pi*.7*t))+.3*np.sin(2*np.pi*54*t)+2.2*np.convolve(rng.normal(size=n),np.ones(400)/400,'same'))*np.minimum(1,t/.8)*np.minimum(1,(4-t)/1.2)
     if k=='heartd':
         a=np.tanh(4.5*sfx('heart'));return .5*a+.18*np.roll(a,int(.09*SR))
+    if k=='scrape':  # something heavy dragged over the floor
+        n=int(3.4*SR);t=np.arange(n)/SR;nz=rng.normal(size=n);lo=np.convolve(nz,np.ones(28)/28,'same');g=(.35+.65*np.clip(np.sin(2*np.pi*.62*t+.4),0,1))*(.6+.4*np.sign(np.sin(2*np.pi*(23+6*np.sin(2*t))*t)))
+        return (2.0*lo+.35*np.sin(2*np.pi*(74+9*np.sin(5*t))*t)+.10*np.diff(np.r_[0,nz]))*g*np.minimum(1,t/.25)*np.minimum(1,(3.4-t)/.4)*.55
+    if k=='hrise':  # heartbeat that speeds up over nine seconds
+        o=np.zeros(int(9.6*SR));n=int(.22*SR);t=np.arange(n)/SR;a=np.tanh(2.2*np.sin(2*np.pi*56*t)*env(n,.006,.07));x=0
+        while x<9:
+            for d_ in(0,.2*(1-x/16)): j=int((x+d_)*SR);o[j:j+n]+=a*(.35+.07*x)
+            x+=1.0-.062*x
+        return o
+    if k=='hum':  # a light bulb about to fail
+        n=int(1.6*SR);t=np.arange(n)/SR;return .09*np.sign(np.sin(2*np.pi*120*t))*(rng.random(n//900+1).repeat(900)[:n]>.45)
     if k=='click':
         n=int(.06*SR);t=np.arange(n)/SR;return .8*np.sin(2*np.pi*1500*t)*np.exp(-t/.004)+.5*rng.normal(size=n)*np.exp(-t/.006)
     raise SystemExit('unknown sfx '+k)
@@ -381,7 +393,7 @@ def main():
         im=im+G[i%6]
         for s,e,x in caps:
             if s<=T<e:
-                c,a=cap(x);y=1120 if b.get('scene','').startswith('door') else 1370;im[y:y+300]=im[y:y+300]*(1-a)+c*a
+                c,a=cap(x);y=b.get('capy',1120 if b.get('scene','').startswith('door') else 1370);im[y:y+300]=im[y:y+300]*(1-a)+c*a
         return np.clip(im,0,255).astype(np.uint8)
     if stills:
         for j,b in enumerate(beats):

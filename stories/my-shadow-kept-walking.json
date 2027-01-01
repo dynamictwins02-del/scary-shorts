@@ -1,0 +1,417 @@
+{
+ "slug": "my-shadow-kept-walking",
+ "title": "My shadow kept walking after I stopped #shorts",
+ "voice": "am_michael",
+ "speed": 0.92,
+ "duck": 0.42,
+ "beats": [
+  {
+   "scene": "shadowfilm",
+   "say": "I always thought shadows followed people.",
+   "lead": 1.2,
+   "gap": 1,
+   "ends": 5.1,
+   "sfx": [
+    [
+     "wind",
+     0.0,
+     0.5
+    ],
+    [
+     "step",
+     0.26,
+     0.9
+    ],
+    [
+     "step",
+     0.79,
+     0.9
+    ],
+    [
+     "step",
+     1.31,
+     0.9
+    ],
+    [
+     "step",
+     1.84,
+     0.9
+    ],
+    [
+     "step",
+     2.36,
+     0.9
+    ],
+    [
+     "step",
+     2.89,
+     0.9
+    ],
+    [
+     "step",
+     3.42,
+     0.9
+    ],
+    [
+     "step",
+     3.94,
+     0.9
+    ],
+    [
+     "step",
+     4.47,
+     0.9
+    ]
+   ],
+   "capy": 210
+  },
+  {
+   "scene": "shadowfilm",
+   "say": "Until mine, kept walking, after I stopped.",
+   "lead": 2.2,
+   "gap": 1,
+   "ends": 10,
+   "sfx": [
+    [
+     "step",
+     0.95,
+     1.3
+    ],
+    [
+     "step",
+     1.5,
+     1.3
+    ],
+    [
+     "sting",
+     1.7,
+     0.5
+    ],
+    [
+     "wind",
+     2.5,
+     0.5
+    ]
+   ],
+   "speed": 0.86,
+   "caption": "Until mine kept walking after I stopped.",
+   "hush": [
+    0,
+    0.9
+   ],
+   "capy": 210
+  },
+  {
+   "scene": "shadowfilm",
+   "say": "I tried testing it. I moved.",
+   "lead": 0.5,
+   "gap": 1,
+   "ends": 14.0,
+   "sfx": [
+    [
+     "rumble",
+     0.0,
+     0.45
+    ]
+   ],
+   "speed": 0.88,
+   "capy": 210
+  },
+  {
+   "scene": "shadowfilm",
+   "say": "It didn't.",
+   "lead": 0.25,
+   "gap": 1,
+   "ends": 18.2,
+   "sfx": [
+    [
+     "rumble",
+     0.1,
+     0.5
+    ],
+    [
+     "step",
+     1.1,
+     0.3
+    ],
+    [
+     "heart",
+     1.6,
+     0.7
+    ]
+   ],
+   "speed": 0.85,
+   "capy": 210
+  },
+  {
+   "scene": "shadowfilm",
+   "say": "Then it looked, directly at me.",
+   "lead": 0.35,
+   "gap": 1,
+   "ends": 22,
+   "sfx": [
+    [
+     "creak",
+     0.2,
+     0.6
+    ],
+    [
+     "riser",
+     "end-1.3",
+     0.6
+    ],
+    [
+     "sting",
+     "end+0.25",
+     0.9
+    ],
+    [
+     "bang",
+     "end+0.2",
+     0.5
+    ]
+   ],
+   "speed": 0.8,
+   "caption": "Then it looked directly at me.",
+   "capy": 210
+  },
+  {
+   "scene": "shadowfilm",
+   "say": "When I got home, it started pointing at things.",
+   "lead": 0.75,
+   "gap": 1,
+   "ends": 27.8,
+   "sfx": [
+    [
+     "step",
+     0.15
+    ],
+    [
+     "step",
+     0.45
+    ],
+    [
+     "click",
+     1.5,
+     1.2
+    ],
+    [
+     "breath",
+     2.2,
+     0.5
+    ],
+    [
+     "hum",
+     3.4,
+     0.6
+    ]
+   ],
+   "speed": 0.93,
+   "capy": 1500
+  },
+  {
+   "scene": "shadowfilm",
+   "say": "First, my closet.",
+   "lead": 0.5,
+   "gap": 1,
+   "ends": 31.3,
+   "sfx": [
+    [
+     "rumble",
+     0.0,
+     0.4
+    ],
+    [
+     "creak",
+     1.9,
+     0.7
+    ]
+   ],
+   "speed": 0.8,
+   "capy": 1500
+  },
+  {
+   "scene": "shadowfilm",
+   "say": "Then, my bedroom door.",
+   "lead": 0.75,
+   "gap": 1,
+   "ends": 35,
+   "sfx": [
+    [
+     "creak",
+     0.3,
+     0.4
+    ],
+    [
+     "knock1",
+     2.75,
+     0.9
+    ]
+   ],
+   "speed": 0.8,
+   "caption": "Then my bedroom door.",
+   "capy": 1500
+  },
+  {
+   "scene": "shadowfilm",
+   "say": "",
+   "lead": 0.1,
+   "gap": 1,
+   "ends": 48,
+   "sfx": [
+    [
+     "hum",
+     0.0,
+     1
+    ],
+    [
+     "hum",
+     1.7,
+     1
+    ],
+    [
+     "scratch",
+     1.3,
+     1
+    ],
+    [
+     "hum",
+     3.6,
+     0.9
+    ],
+    [
+     "hrise",
+     3.2,
+     0.9
+    ],
+    [
+     "scrape",
+     2.4,
+     0.9
+    ],
+    [
+     "scrape",
+     5.2,
+     1.1
+    ],
+    [
+     "scrape",
+     8.4,
+     1.3
+    ],
+    [
+     "breath",
+     9.2,
+     0.9
+    ],
+    [
+     "riser",
+     10.0,
+     1
+    ],
+    [
+     "click",
+     12.55,
+     1.4
+    ]
+   ]
+  },
+  {
+   "scene": "shadowfilm",
+   "say": "I finally understood.",
+   "lead": 0.55,
+   "gap": 1,
+   "ends": 50.3,
+   "sfx": [
+    [
+     "breath",
+     0.1,
+     0.35
+    ]
+   ],
+   "speed": 0.82,
+   "hush": [
+    0,
+    2.3
+   ],
+   "capy": 1500
+  },
+  {
+   "scene": "shadowfilm",
+   "say": "It wasn't following me.",
+   "lead": 1.0,
+   "gap": 1,
+   "ends": 53.6,
+   "sfx": [
+    [
+     "click",
+     0.0,
+     1.2
+    ],
+    [
+     "hum",
+     0.05,
+     0.5
+    ],
+    [
+     "heart",
+     1.2,
+     0.6
+    ]
+   ],
+   "speed": 0.85,
+   "capy": 1500
+  },
+  {
+   "scene": "shadowfilm",
+   "say": "It was waiting, to replace me.",
+   "lead": 1.5,
+   "gap": 1,
+   "ends": 59.4,
+   "sfx": [
+    [
+     "scrape",
+     0.0,
+     0.5
+    ],
+    [
+     "rumble",
+     0.3,
+     0.5
+    ],
+    [
+     "riser",
+     1.5,
+     0.7
+    ],
+    [
+     "hum",
+     3.5,
+     1
+    ],
+    [
+     "sting",
+     3.75,
+     1
+    ],
+    [
+     "bang",
+     4.35,
+     1.1
+    ],
+    [
+     "scratch",
+     4.15,
+     1
+    ]
+   ],
+   "speed": 0.8,
+   "caption": "It was waiting to replace me.",
+   "hush": [
+    4.9,
+    6
+   ],
+   "capy": 1500
+  }
+ ]
+}

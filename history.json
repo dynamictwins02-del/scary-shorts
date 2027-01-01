@@ -497,5 +497,17 @@
    "bedroom"
   ],
   "script_by": "the owner"
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "my-shadow-kept-walking",
+  "title": "My shadow kept walking after I stopped",
+  "premise": "His shadow stops copying him, points at his closet and door, then peels off the wall.",
+  "twist": "it was waiting to replace him",
+  "sets": [
+   "street",
+   "bedroom"
+  ],
+  "script_by": "the owner"
  }
 ]
